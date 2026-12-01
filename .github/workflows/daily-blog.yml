@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "Ramam Blog Bot"
           git config user.email "bot@ramamtextiles.shop"
-          git add src/data/journal.ts DAILY_BLOG_CALENDAR.md public/sitemap.xml src/data/blogQueue.json
+          git add src/data/journal.ts DAILY_BLOG_CALENDAR.md public/sitemap.xml public/rss.xml src/data/blogQueue.json src/data/blogCalendarData.ts src/data/featuredJournal.ts
           git commit -m "Auto-publish daily SEO blog guide [skip ci]" || echo "No changes to commit"
           git push origin main || echo "Push skipped or up-to-date"
 

@@ -108,7 +108,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'organic kala cotton Gujarat',
     category: 'Sustainable Fashion',
     valueProp: 'Genetically pure Gossypium herbaceum, drought resistance, carbon footprint, and rustic handfeel.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'revival-of-kala-cotton-organic-rainfed'
   },
   {
@@ -118,8 +118,8 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'how to identify real hand block print',
     category: 'Authentication',
     valueProp: 'Checking the reverse strike-through, irregular chhapa joints, natural color bleeding, and scent.',
-    status: 'Queued',
-    linkedArticleId: 'identify-real-hand-block-print-vs-screen'
+    status: 'PUBLISHED',
+    linkedArticleId: 'how-to-tell-real-handblock-print-from-digital-screen'
   },
   {
     day: 13,
@@ -128,8 +128,8 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'kantha stitch history technique',
     category: 'Craft Heritage',
     valueProp: 'Running stitch density, layered batting choices, Bengal vs Rajasthani patchwork styles.',
-    status: 'Queued',
-    linkedArticleId: 'craft-of-kantha-quilting-repurposed-sarees'
+    status: 'PUBLISHED',
+    linkedArticleId: 'craft-of-kantha-quilting-history-technique'
   },
   {
     day: 14,

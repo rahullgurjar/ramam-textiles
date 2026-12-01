@@ -16,8 +16,8 @@
 
 import fs from 'fs';
 import path from 'path';
-import { execSync } from 'child_process';
 import { fileURLToPath } from 'url';
+import { getFormattedTodayIST, publishArticleToRepo } from './blog-sync-utils.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -44,7 +44,6 @@ if (fs.existsSync(envPath)) {
 const journalTsPath = path.join(rootDir, 'src/data/journal.ts');
 const queuePath = path.join(rootDir, 'src/data/blogQueue.json');
 const calendarPath = path.join(rootDir, 'DAILY_BLOG_CALENDAR.md');
-const sitemapScriptPath = path.join(rootDir, 'scripts/generate-sitemap.js');
 
 const CLAUDE_SYSTEM_PROMPT = `You are a Master Textile Historian, Ethical Dyehouse Chemist, and Generational Craft Guild Elder at Ramam Textiles in Jaipur, Rajasthan (ramamtextiles.shop).
 
@@ -203,13 +202,18 @@ function parseCalendarItem(dayNumber) {
 function findNextQueuedCalendarItem() {
   if (!fs.existsSync(calendarPath)) return null;
   const content = fs.readFileSync(calendarPath, 'utf-8');
-  const lines = content.split('\n');
+  const journalContent = fs.existsSync(journalTsPath) ? fs.readFileSync(journalTsPath, 'utf-8') : '';
+  const lines = content.split(/\r?\n/);
 
   for (const line of lines) {
     const dayMatch = line.match(/\|\s*\*\*Day\s*(\d+)\*\*/);
     if (dayMatch && line.includes('Queued')) {
       const dayNum = parseInt(dayMatch[1], 10);
-      return parseCalendarItem(dayNum);
+      const item = parseCalendarItem(dayNum);
+      if (item && item.title && journalContent.includes(item.title)) {
+        continue;
+      }
+      return item;
     }
   }
 
@@ -343,55 +347,10 @@ async function main() {
     console.log(`   [✓] Lead Gen CTA: "${article.leadCta?.title}" -> /contact`);
 
     if (opts.publish) {
-      // Inject into src/data/journal.ts
+      // Inject into src/data/journal.ts & sync calendars/feeds
       console.log(`\n🚀 Publishing article to src/data/journal.ts...`);
-      const journalContent = fs.readFileSync(journalTsPath, 'utf-8');
-      
-      const today = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
-      article.publishedDate = today;
-
-      let extraFields = '';
-      if (article.table) extraFields += `,\n    table: ${JSON.stringify(article.table, null, 6).replace(/"([^"]+)":/g, '$1:')}`;
-      if (article.infographic) extraFields += `,\n    infographic: ${JSON.stringify(article.infographic, null, 6).replace(/"([^"]+)":/g, '$1:')}`;
-      if (article.faqs) extraFields += `,\n    faqs: ${JSON.stringify(article.faqs, null, 6).replace(/"([^"]+)":/g, '$1:')}`;
-      if (article.leadCta) extraFields += `,\n    leadCta: ${JSON.stringify(article.leadCta, null, 6).replace(/"([^"]+)":/g, '$1:')}`;
-
-      const codeBlock = `  {\n` +
-        `    id: '${article.id}',\n` +
-        `    slug: '${article.slug}',\n` +
-        `    title: ${JSON.stringify(article.title)},\n` +
-        `    category: '${article.category}',\n` +
-        `    readTime: '${article.readTime}',\n` +
-        `    publishedDate: '${today}',\n` +
-        `    excerpt: ${JSON.stringify(article.excerpt)},\n` +
-        `    coverImage: '${article.coverImage}',\n` +
-        `    author: {\n` +
-        `      name: ${JSON.stringify(article.author.name)},\n` +
-        `      role: ${JSON.stringify(article.author.role)}${article.author.bio ? `,\n      bio: ${JSON.stringify(article.author.bio)}` : ''}\n` +
-        `    },\n` +
-        `    contentSections: ${JSON.stringify(article.contentSections, null, 6).replace(/"([^"]+)":/g, '$1:')},\n` +
-        `    tags: ${JSON.stringify(article.tags)}${extraFields}\n` +
-        `  },\n`;
-
-      const updatedJournal = journalContent.replace(
-        /export const JOURNAL_ARTICLES:\s*JournalArticle\[\]\s*=\s*\[\r?\n/,
-        `export const JOURNAL_ARTICLES: JournalArticle[] = [\n${codeBlock}`
-      );
-
-      fs.writeFileSync(journalTsPath, updatedJournal, 'utf-8');
-      console.log(`✅ Injected into src/data/journal.ts`);
-
-      // Update calendar
-      if (dayNum && fs.existsSync(calendarPath)) {
-        let cal = fs.readFileSync(calendarPath, 'utf-8');
-        cal = cal.replace(new RegExp(`(\\|\\s*\\*\\*Day ${dayNum}\\*\\*[\\s\\S]*?\\|\\s*)Queued(\\s*\\|)`), '$1**PUBLISHED**$2');
-        fs.writeFileSync(calendarPath, cal, 'utf-8');
-        console.log(`✅ Marked Day ${dayNum} as **PUBLISHED** in DAILY_BLOG_CALENDAR.md`);
-      }
-
-      // Rebuild sitemap
-      console.log(`🔄 Regenerating sitemap.xml...`);
-      execSync(`node "${sitemapScriptPath}"`, { stdio: 'inherit' });
+      article.publishedDate = getFormattedTodayIST();
+      publishArticleToRepo(article, { dayNum, rootDir });
 
       console.log(`\n🎉 Article published! URL: https://ramamtextiles.shop/blog/${article.slug}`);
     } else {
