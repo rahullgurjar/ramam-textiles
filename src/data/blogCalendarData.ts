@@ -138,7 +138,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'kalamkari block print vs hand painted',
     category: 'Craft Heritage',
     valueProp: 'Bamboo pen (kalam) drawing, milk treating to prevent ink spreading, and natural river washing.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'kalamkari-painting-block-vs-pen-art'
   },
   {

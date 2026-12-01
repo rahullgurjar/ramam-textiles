@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "kalamkari-painting-block-vs-pen-art",
+    slug: "kalamkari-painting-block-vs-pen-art",
+    title: "Kalamkari Painting: Machilipatnam Block Style vs Srikalahasti Pen Art",
+    category: "Craft Heritage",
+    readTime: "8 min read",
+    publishedDate: "December 1, 2026",
+    excerpt: "Compare Machilipatnam block-printed Kalamkari with Srikalahasti hand-drawn bamboo kalam art: milk priming, myrobalan mordants, and river washing.",
+    coverImage: "/products/laptop-sleeve-kalamkari.jpg",
+    author: {
+      name: "South & West Craft Archive Desk",
+      role: "Senior Textile Historian at Ramam Textiles",
+      bio: "Documenting Andhra Kalamkari dye baths alongside Rajasthani woodblock lineages for global fashion curators."
+    },
+    contentSections: [
+      {
+            heading: "Two Distinct Kalamkari Schools Born Along Indian Rivers",
+            subheading: "Woodblock Commercial Rhythms vs Sacred Narrative Scrollwork",
+            body: "The Persian-derived word Kalamkari combines kalam (pen) and kari (craftsmanship), yet two major coastal Andhra clusters practice it very differently.\n\nMachilipatnam relies on hand-carved wooden blocks for repeatable botanical yards suited to apparel and interiors.\n\nSrikalahasti preserves entirely freehand bamboo-pen drawing dedicated to temple hangings and mythological epics."
+      },
+      {
+            heading: "1. Why Buffalo Milk and Harda Priming Come First",
+            subheading: "Controlling Ink Capillary Bleed on Raw Unbleached Kora Cotton",
+            body: "Raw kora cotton wicks liquid dyes outward like blotting paper unless properly sized before drawing.\n\nArtisans soak cloth in a solution of crushed myrobalan (harda) buds blended with fatty buffalo milk.\n\nMilk proteins coat cotton cellulose fibrils, locking subsequent iron-vinegar black strokes into crisp razor-sharp lines."
+      },
+      {
+            heading: "2. Machilipatnam Blocks vs Srikalahasti Bamboo Kalam",
+            subheading: "Repeatable Print Geometry vs Expressive Calligraphic Strokes",
+            body: "Machilipatnam workshops use seasoned teak blocks for outlining followed by hand-filled botanical washes.\n\nSrikalahasti painters heat-char tamarind twigs for preliminary sketches, then trace every curve with sharpened bamboo pens wrapped in wool.",
+            bullets: [
+                  "Machilipatnam: Carved teak block outlines, geometric vines, ideal for running yardage",
+                  "Srikalahasti: Pure freehand bamboo reed pen, epic storytelling motifs, singular pieces",
+                  "Both traditions rely on alizarin boiling, pomegranate rinds, and fermented iron jaggery ink"
+            ]
+      },
+      {
+            heading: "3. Sourcing Authentic Kalamkari Prints for Modern Lines",
+            subheading: "Identifying True Natural Alum & Fermented Indigo Signatures",
+            body: "Genuine hand-dyed Kalamkari emits a faint sweet-earthy myrobalan scent on fresh bolts and displays gentle color overlap at petal edges.\n\nUniform flat neon shades with crisp plastic backs indicate synthetic screen imitations printed on bleached mill cloth."
+      },
+      {
+            quote: "Buffalo milk and myrobalan turn porous cotton canvas into living parchment that cradles natural black ink without feathering.",
+            body: "At Ramam Textiles, we pair coastal Kalamkari inspiration with Jaipur handblock precision across structured laptop sleeves and resort silhouettes."
+      }
+],
+    tags: ["Kalamkari Print","Machilipatnam","Srikalahasti","Natural Dyeing","Hand Block Print"],
+    table: {
+      caption: "Machilipatnam vs Srikalahasti Kalamkari Technical Matrix",
+      headers: [
+            "Attribute",
+            "Machilipatnam Style",
+            "Srikalahasti Style"
+      ],
+      rows: [
+            [
+                  "Primary Tool",
+                  "Hand-carved teak woodblocks + fill brush",
+                  "Sharpened bamboo reed pen wrapped in wool"
+            ],
+            [
+                  "Design Motif Focus",
+                  "Botanical creepers, paisleys, Mughal trees",
+                  "Epic temple narratives, deities, flora borders"
+            ],
+            [
+                  "Production Scale",
+                  "Repeat yardage for apparel & home furnishings",
+                  "One-of-a-kind wall hangings & heirloom textiles"
+            ],
+            [
+                  "Mordant & Sizing",
+                  "Buffalo milk + crushed harda (myrobalan)",
+                  "Buffalo milk + harda + burnt tamarind charcoal"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Why does authentic Kalamkari use buffalo milk instead of cow milk?",
+            answer: "Buffalo milk contains roughly double the fat and casein protein content of cow milk, forming a denser hydrophobic barrier that stops iron dye from bleeding on unbleached cloth."
+      },
+      {
+            question: "Can Machilipatnam Kalamkari be produced in consistent bolt lengths for wholesale apparel?",
+            answer: "Yes. Because outline contours are stamped with registered wooden blocks, workshops produce repeatable 44-inch wide yardage suited for dresses, jackets, and sleeves."
+      },
+      {
+            question: "How should buyers wash natural-dyed Kalamkari cotton?",
+            answer: "Wash separately in cool water using mild pH-neutral soap and dry exclusively in shaded open air to preserve natural madder reds and pomegranate yellows."
+      }
+],
+    leadCta: {
+      title: "Commission Heritage Block & Kalamkari-Inspired Textiles",
+      description: "Source small-batch pure cotton sleeves, apparel yardage, and custom carved woodblocks directly from our Jaipur craft atelier.",
+      primaryBtnText: "Contact Atelier / Start Sourcing (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: 'craft-of-kantha-quilting-history-technique',
     slug: 'craft-of-kantha-quilting-history-technique',
     title: "The Craft of Kantha Quilting: From Repurposed Sarees to Luxury Textiles",
