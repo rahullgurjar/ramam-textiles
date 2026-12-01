@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "verify-direct-textile-manufacturer-jaipur",
+    slug: "verify-direct-textile-manufacturer-jaipur",
+    title: "Manufacturer vs Trading Agent in Jaipur: How to Verify a Direct Block Print Factory",
+    category: "B2B Sourcing",
+    readTime: "8 min read",
+    publishedDate: "December 1, 2026",
+    excerpt: "Spot middlemen before wiring deposits: check live Chhaap printing tables, custom block storage vaults, GST/IEC codes, and in-house stitching lines.",
+    coverImage: "/products/sanganeri-vs-bagru.jpg",
+    author: {
+      name: "Jaipur Direct Sourcing Desk",
+      role: "Production Audit Lead at Ramam Textiles",
+      bio: "Advising international boutique founders on transparent factory verification and direct artisan cluster partnerships in Rajasthan."
+    },
+    contentSections: [
+      {
+            heading: "Why Export Brokers Hide Behind Stock Workshop Photos",
+            subheading: "Double Markups, Zero Quality Control & Broken Repeat Consistency",
+            body: "Search online for Jaipur block print suppliers, and dozens of glossy B2B broker sites claim to own sprawling heritage factories.\n\nIn reality, many middlemen operate from small city desks, outsourcing fabric to cheapest spot dye houses and stitching to random tailors.\n\nAsking four sharp verification questions protects your margins, design confidentiality, and delivery deadlines."
+      },
+      {
+            heading: "1. Request a Live Unedited Video Walk Past the Padded Printing Tables",
+            subheading: "Observing Real Brass Registration Pins and Wet Dye Trays Live",
+            body: "Stock photos are easy to download, whereas a three-minute live WhatsApp or Zoom walkthrough cannot be faked.\n\nAsk to see printers stamping woodblocks on padded jute-and-canvas tables alongside adjacent steam washers and fabric inspection counters.\n\nDirect manufacturers happily show active production floors, sewing lines, and finished swatch libraries in real time.",
+            bullets: [
+                  "Verify matching company signage or IEC export registration linked to the same business entity",
+                  "Ask where custom-carved client teak blocks are vaulted and maintained between seasonal re-orders",
+                  "Confirm whether washing, channel quilting, and garment stitching happen under coordinated supervision"
+            ]
+      },
+      {
+            heading: "2. Compare Response Depth on Technical Fabric Questions",
+            subheading: "Reed-Pick Counts, Shrinkage Percentages & Crocking Test Results",
+            body: "Pure trading brokers usually answer technical queries with vague \"best export quality cotton\" reassurances.\n\nDirect manufacturing desks quote exact yarn counts (60s x 60s), shrinkage tolerances, seam stitch counts per inch, and dye chemistry immediately."
+      },
+      {
+            heading: "3. Why Working Direct Cuts Minimums and Speeds Sample Corrections",
+            subheading: "Fast Strike-Off Loops Without Multi-Day Game-of-Telephone Delays",
+            body: "When buyers communicate straight with workshop pattern makers, shade adjustments and zipper swaps happen the same afternoon.\n\nAt Ramam Textiles, boutique founders collaborate directly with our Sanganer printing unit and Jaipur quilting atelier from initial sketch to air courier dispatch."
+      },
+      {
+            quote: "Direct sourcing replaces three layers of broker guesswork with clear GSM specs, stored blocks, and honest delivery dates.",
+            body: "Book a live virtual walkthrough of our Jaipur printing floor and swatch room before committing your next seasonal production budget."
+      }
+],
+    tags: ["Jaipur Manufacturer","Direct Sourcing","Block Print Factory","Wholesale Apparel","OEM Bags"],
+    table: {
+      caption: "Direct Jaipur Atelier vs Spot Trading Middleman Checklist",
+      headers: [
+            "Verification Signal",
+            "Direct Manufacturer (Ramam Textiles)",
+            "Typical Trading Broker / Agent"
+      ],
+      rows: [
+            [
+                  "Live Floor Video Call",
+                  "Walks directly onto active printing & stitching tables",
+                  "Delays call or shares generic cropped clips"
+            ],
+            [
+                  "Custom Block Storage",
+                  "Carves & catalogs exclusive blocks in client vault",
+                  "Outsources silently to random bazaar jobbers"
+            ],
+            [
+                  "Technical Spec Knowledge",
+                  "Quotes exact yarn count, GSM, shrinkage & dye class",
+                  "Uses vague \"pure export quality\" adjectives"
+            ],
+            [
+                  "Price Transparency",
+                  "Direct tier pricing from 25 pcs / 50m",
+                  "Hidden 20%–35% trading brokerage markup"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can overseas buyers request an Indian IEC (Import Export Code) and GST verification?",
+            answer: "Yes. Authentic export manufacturers openly share registered business credentials, commercial bank beneficiaries, and courier waybill tracks."
+      },
+      {
+            question: "Is a higher MOQ always proof that a supplier owns a factory?",
+            answer: "Not necessarily. Huge automated mills enforce high MOQs, while nimble craft-led manufacturers run agile 25-to-50 piece lines efficiently in-house."
+      },
+      {
+            question: "How do I verify my custom prints remain exclusive?",
+            answer: "Insist on written ownership terms storing your carved blocks exclusively under your brand code and never listing client repeats in public catalogs."
+      }
+],
+    leadCta: {
+      title: "Book a Live Video Tour of Our Jaipur Atelier",
+      description: "Inspect our hand-carved woodblock archives, quilted bag stitching lines, and pure cotton bolts directly with our production desk.",
+      primaryBtnText: "Schedule Atelier Walkthrough (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "kalamkari-painting-block-vs-pen-art",
     slug: "kalamkari-painting-block-vs-pen-art",
     title: "Kalamkari Painting: Machilipatnam Block Style vs Srikalahasti Pen Art",

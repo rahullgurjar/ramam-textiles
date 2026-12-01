@@ -300,6 +300,126 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     valueProp: 'Gen Z sustainability demand, fair trade artisan cooperatives, digital trace-backs, and luxury value.',
     status: 'Queued',
     linkedArticleId: 'future-of-indian-handcrafts-modern-design'
+  },
+  {
+    day: 31,
+    date: 'Dec 02, 2026',
+    title: 'Manufacturer vs Trading Agent in Jaipur: How to Verify a Direct Block Print Factory',
+    focusKeyword: 'how to verify direct textile manufacturer jaipur',
+    category: 'B2B Sourcing',
+    valueProp: 'Spotting middlemen, live printing table checks, block vaults, and factory direct pricing.',
+    status: 'PUBLISHED',
+    linkedArticleId: 'verify-direct-textile-manufacturer-jaipur'
+  },
+  {
+    day: 32,
+    date: 'Dec 03, 2026',
+    title: 'What Is Shade Variation in Hand Block Printing & What Tolerance Is Normal?',
+    focusKeyword: 'shade variation hand block printing tolerance',
+    category: 'Quality Control',
+    valueProp: 'Batch-to-batch variation in natural indigo vs reactive prints and cutting bundle control.',
+    status: 'Queued',
+    linkedArticleId: 'shade-variation-hand-block-printing-tolerance'
+  },
+  {
+    day: 33,
+    date: 'Dec 04, 2026',
+    title: 'Quilted Cotton Batting vs Poly-Fill Wadding: Which Is Better for Travel Duffles & Totes?',
+    focusKeyword: 'cotton batting vs polyfill quilted tote bags',
+    category: 'Fabric Sourcing',
+    valueProp: 'Biodegradable carded cotton padding vs synthetic poly-fill, stitch density, and steam iron safety.',
+    status: 'Queued',
+    linkedArticleId: 'cotton-batting-vs-polyfill-quilted-tote-bags'
+  },
+  {
+    day: 34,
+    date: 'Dec 05, 2026',
+    title: 'Can You Wash Quilted Block Print Bags in a Machine? Complete Buyer Care Guide',
+    focusKeyword: 'can you wash quilted cotton bags in washing machine',
+    category: 'Care & Maintenance',
+    valueProp: 'Spot cleaning vs cold mesh laundry cycles, preventing strap twisting, and shade drying.',
+    status: 'Queued',
+    linkedArticleId: 'can-you-wash-quilted-cotton-bags-in-washing-machine'
+  },
+  {
+    day: 35,
+    date: 'Dec 06, 2026',
+    title: 'How Much Does Custom Wooden Block Carving Cost & How Long Does It Last?',
+    focusKeyword: 'custom wooden printing block carving cost durability',
+    category: 'Design & Tech',
+    valueProp: 'Sheesham vs teak lifespan (3,000+ meters), sesame oil curing, and private block vaulting.',
+    status: 'Queued',
+    linkedArticleId: 'custom-wooden-printing-block-carving-cost-durability'
+  },
+  {
+    day: 36,
+    date: 'Dec 07, 2026',
+    title: 'What Size Quilted Pouches & Totes Sell Best? Wholesale Buyer Sizing Chart',
+    focusKeyword: 'best selling quilted cosmetic pouch tote sizes wholesale',
+    category: 'Fashion Business',
+    valueProp: 'Proven dimensions for 3-piece nesting vanity sets, cabin weekenders, and Airwrap cases.',
+    status: 'Queued',
+    linkedArticleId: 'best-selling-quilted-cosmetic-pouch-tote-sizes-wholesale'
+  },
+  {
+    day: 37,
+    date: 'Dec 08, 2026',
+    title: 'How Seasonal Weather & Monsoon Humidity Affect Jaipur Block Print Lead Times',
+    focusKeyword: 'jaipur block printing production lead time weather monsoon',
+    category: 'Logistics & Trade',
+    valueProp: 'Sun-curing cycles, July-August Dabu timing, Diwali schedules, and ready-bolt inventory.',
+    status: 'Queued',
+    linkedArticleId: 'jaipur-block-printing-production-lead-time-weather-monsoon'
+  },
+  {
+    day: 38,
+    date: 'Dec 09, 2026',
+    title: 'Pigment Print vs Reactive Dye Block Printing: Which Should Your Brand Order?',
+    focusKeyword: 'pigment print vs reactive dye block printing difference',
+    category: 'Natural Dyeing',
+    valueProp: 'Fiber-bonded soft reactive feel vs opaque surface pigment pastes, wash rub, and price tiers.',
+    status: 'Queued',
+    linkedArticleId: 'pigment-print-vs-reactive-dye-block-printing-difference'
+  },
+  {
+    day: 39,
+    date: 'Dec 10, 2026',
+    title: 'US Section 321, UK DCTS & EU Imports: Do Small Clothing Buyers Need an Import License?',
+    focusKeyword: 'import indian cotton clothing bags usa uk europe license',
+    category: 'Logistics & Trade',
+    valueProp: 'Navigating EIN/EORI, DCTS/ECTA tariff savings, and mandatory sewn origin care labels.',
+    status: 'Queued',
+    linkedArticleId: 'import-indian-cotton-clothing-bags-usa-uk-europe-license'
+  },
+  {
+    day: 40,
+    date: 'Dec 11, 2026',
+    title: 'What GSM & Batting Weight Protects Laptops & Hair Stylers Inside Cotton Cases?',
+    focusKeyword: 'padded cotton laptop sleeve airwrap case batting gsm',
+    category: 'Quality Control',
+    valueProp: 'Multi-layer shell GSM, 280 GSM cotton cushioning, zipper guards, and wipeable linings.',
+    status: 'Queued',
+    linkedArticleId: 'padded-cotton-laptop-sleeve-airwrap-case-batting-gsm'
+  },
+  {
+    day: 41,
+    date: 'Dec 12, 2026',
+    title: 'Should You Order Mixed-Print Trial Lots or Single-Print Containers First?',
+    focusKeyword: 'mixed print wholesale order trial batch textiles india',
+    category: 'B2B Sourcing',
+    valueProp: 'Validating customer winners on low-MOQ pilot drops before scaling deep single-print runs.',
+    status: 'Queued',
+    linkedArticleId: 'mixed-print-wholesale-order-trial-batch-textiles-india'
+  },
+  {
+    day: 42,
+    date: 'Dec 13, 2026',
+    title: '44-Inch vs 58-Inch Fabric Width: How Bolt Width Changes Apparel Costing',
+    focusKeyword: '44 inch vs 58 inch cotton fabric width costing',
+    category: 'Manufacturing',
+    valueProp: 'Selvedge cut widths, tiered dress marker consumption, and wide two-artisan bedding tables.',
+    status: 'Queued',
+    linkedArticleId: '44-inch-vs-58-inch-cotton-fabric-width-costing'
   }
 ];
 
