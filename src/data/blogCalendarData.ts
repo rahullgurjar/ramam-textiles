@@ -158,7 +158,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'natural yellow fabric dye turmeric pomegranate',
     category: 'Natural Dyeing',
     valueProp: 'Lightfastness challenges, harda mordanting, modifying yellow into moss greens with iron.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'botanical-yellows-turmeric-pomegranate-marigold'
   },
   {

@@ -2,6 +2,113 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "botanical-yellows-turmeric-pomegranate-marigold",
+    slug: "botanical-yellows-turmeric-pomegranate-marigold",
+    title: "Botanical Yellows: Dyeing with Turmeric, Pomegranate Peels, and Marigold",
+    category: "Natural Dyeing",
+    readTime: "8 min read",
+    publishedDate: "December 2, 2026",
+    excerpt: "Master natural yellow cotton dyeing: pomegranate rind tannins vs fugitive turmeric, alum mordanting, and iron shifting into heritage olive greens.",
+    coverImage: "/products/vanity-trio-marigold-cream.jpg",
+    author: {
+      name: "Jaipur Botanical Dyehouse Guild",
+      role: "Lead Natural Colorist at Ramam Textiles",
+      bio: "Formulating wash-fast plant dye recipes using sun-dried floral waste, harda tannins, and mineral salts in Sanganer."
+    },
+    contentSections: [
+      {
+            heading: "The Lightfastness Divide Among Botanical Yellows",
+            subheading: "Substantive Kitchen Dyes vs Mordant-Bonded Ochres",
+            body: "Every amateur dyer tries turmeric (Haldi) first because its curcumin pigment turns unmordanted cotton electric gold within minutes.\n\nYet pure turmeric is highly photosensitive, fading rapidly toward pale beige under direct retail lighting or tropical sunshine.\n\nProfessional Jaipur dyehouses balance brightness and permanence by blending harda, sun-dried pomegranate rinds, and upcycled temple marigold petals."
+      },
+      {
+            heading: "1. Pomegranate Rind (Anar Chilka): The Permanent Workhorse",
+            subheading: "High-Tannin Chemistry That Self-Mordants While Dyeing",
+            body: "Crushed sun-dried pomegranate skins hold nearly 28% ellagitannins alongside rich granatum yellow pigments.\n\nBecause tannins bond tightly with cellulose fibers, pomegranate yields warm mustard and ochre tones that resist both washing and UV fading.\n\nBoiled gently at 75°C after an alum pre-mordant bath, pomegranate rinds deliver commercial colorfastness rated ISO Grade 4."
+      },
+      {
+            heading: "2. Temple Marigold (Genda): Upcycled Saffron Gold",
+            subheading: "Closing the Floral Waste Loop Across Jaipur Shrines",
+            body: "Jaipur dye houses collect discarded orange and yellow Tagetes erecta blossoms from morning temple offerings.\n\nSimmered gently below boiling point to prevent dulling carotenoids, marigold extract creates sunny canary tones on alum-primed mulmul.",
+            bullets: [
+                  "Steep dried crushed petals overnight before extracting dye liquor at 65°C–80°C",
+                  "Pre-scour grey cotton cleanly with soda ash to prevent streaky yellow absorption",
+                  "Never boil turmeric alongside delicate mordanted batches to avoid fugitive rub-off"
+            ]
+      },
+      {
+            heading: "3. Shifting Botanical Yellows into Moss & Olive Greens",
+            subheading: "Ferrous Sulfate Post-Dipping and Double Indigo Baths",
+            body: "In natural dyeing, true single-plant green barely exists because green chlorophyll oxidizes rapidly into brown.\n\nTo achieve deep Mehndi olive, artisans over-dye pomegranate yellow with a fleeting 1% ferrous sulfate dip.\n\nFor vibrant jungle and meadow greens, cotton dyed in alum-bonded marigold is dipped gently into a fermented indigo vat."
+      },
+      {
+            quote: "Pomegranate skin remembers the desert sun; when shifted with a whisper of iron, golden ochre softens into timeless olive green.",
+            body: "Our Cream & Rust Marigold Genda collection celebrates these warm earth yellows crafted strictly with non-toxic, skin-safe plant chemistry."
+      }
+],
+    tags: ["Natural Yellow Dye","Pomegranate Dye","Marigold Dyeing","Harda Mordant","Sustainable Fashion"],
+    table: {
+      caption: "Botanical Yellow Dye Performance & Colorfastness Matrix",
+      headers: [
+            "Botanical Source",
+            "Mordant Required",
+            "Wash Fastness",
+            "UV Lightfastness",
+            "Iron Modifier Shift"
+      ],
+      rows: [
+            [
+                  "Pomegranate Rind (Anar)",
+                  "Harda + Alum (Self-tannin)",
+                  "Grade 4 (Excellent)",
+                  "Grade 4 (Very Good)",
+                  "Warm Moss & Khaki Olive"
+            ],
+            [
+                  "Temple Marigold (Genda)",
+                  "Alum + Soda Ash",
+                  "Grade 3–4 (Good)",
+                  "Grade 3 (Moderate)",
+                  "Deep Sage Green"
+            ],
+            [
+                  "Turmeric Root (Haldi)",
+                  "Substantive (No mordant)",
+                  "Grade 2–3 (Fair)",
+                  "Grade 1–2 (Fugitive)",
+                  "Burnt Rust / Cinnamon"
+            ],
+            [
+                  "Harda (Myrobalan)",
+                  "Alum Enhancer",
+                  "Grade 4–5 (Superior)",
+                  "Grade 4 (Very Good)",
+                  "Charcoal Slate Black"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Why does natural turmeric dye fade faster than pomegranate yellow?",
+            answer: "Turmeric relies on curcuminoid molecules that lack strong covalent or chelated bonds with cotton cellulose, breaking down quickly under UV light."
+      },
+      {
+            question: "How do Indian dyers create colorfast leaf green without synthetic pigments?",
+            answer: "Dyers top-dye alum-mordanted marigold or pomegranate yellow inside an alkaline natural indigo vat, layering blue and yellow optically."
+      },
+      {
+            question: "Can your atelier match warm Pantone mustard shades using plant dyes?",
+            answer: "Yes. We run lab-dip strike-offs calibrating pomegranate concentration, alum percentage, and warm water hardness to hit earthy mustard targets."
+      }
+],
+    leadCta: {
+      title: "Request Botanical Dye Swatch Cards & Lab-Dips",
+      description: "Test wash-fast pomegranate ochres, indigo greens, and AZO-free colorways across 60s mulmul and 40s cambric swatches.",
+      primaryBtnText: "Order Botanical Swatches (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "verify-direct-textile-manufacturer-jaipur",
     slug: "verify-direct-textile-manufacturer-jaipur",
     title: "Manufacturer vs Trading Agent in Jaipur: How to Verify a Direct Block Print Factory",
