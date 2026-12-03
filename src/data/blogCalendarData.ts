@@ -168,7 +168,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'textile export HS codes India',
     category: 'Logistics & Trade',
     valueProp: 'HS Code 4202 vs 6204, Certificate of Origin, fumigation, moisture barriers, and customs duties.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'textile-export-logistics-hs-codes-air-cargo'
   },
   {

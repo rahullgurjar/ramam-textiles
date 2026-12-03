@@ -2,6 +2,109 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "textile-export-logistics-hs-codes-air-cargo",
+    slug: "textile-export-logistics-hs-codes-air-cargo",
+    title: "Export Logistics 101: HS Codes, Commercial Invoices & Air Cargo for Textiles",
+    category: "Logistics & Trade",
+    readTime: "9 min read",
+    publishedDate: "December 3, 2026",
+    excerpt: "Navigate textile exports from Jaipur with confidence: HS codes 4202 vs 6204 vs 5208, Certificate of Origin duties, and monsoon moisture barriers.",
+    coverImage: "/products/duffle-kantha-patchwork.jpg",
+    author: {
+      name: "Jaipur International Trade Desk",
+      role: "Export Compliance Lead at Ramam Textiles",
+      bio: "Managing customs documentation, DGFT certificates, and DHL/FedEx air cargo dispatches from Jaipur to 40+ countries."
+    },
+    contentSections: [
+      {
+            heading: "Why Accurate Customs Paperwork Saves Weeks at Destination Borders",
+            subheading: "Eliminating Classification Holds in US, UK, and EU Ports",
+            body: "International wholesale buyers often worry more about customs delays and surprise duties than loom lead times.\n\nA single wrong Harmonized System (HS) digit can stall air cargo in Memphis or Rotterdam while import brokers wait for re-invoicing.\n\nAt Ramam Textiles, every commercial invoice pairs exact HS tariff codes with detailed fiber composition breakdowns before courier pickup."
+      },
+      {
+            heading: "1. Essential HS Codes for Cotton Fabrics, Bags & Apparel",
+            subheading: "Distinguishing HS 5208 Yardage, HS 4202 Bags, and HS 6204 Womenswear",
+            body: "Customs authorities classify woven fabrics, stitched travel luggage, and finished garments under distinct tariff chapters.\n\nQuilted cotton duffles and vanity pouches clear under Chapter 42 (Travel Goods), while woven cotton apparel clears under Chapter 62.\n\nDeclaring exact thread weave specs prevents punitive reclassification inspections.",
+            bullets: [
+                  "HS 5208.52: Woven cotton fabric (>=85% cotton, <=200 GSM, printed plain weave)",
+                  "HS 4202.92: Quilted textile travel bags, vanity cases, and canvas tote bags",
+                  "HS 6204.42: Women's and girls' pure cotton dresses and resort wear",
+                  "HS 6304.19: Hand-quilted cotton bedspreads, throws, and Jaipur Razais"
+            ]
+      },
+      {
+            heading: "2. Essential Export Documents for Smooth Duty Clearance",
+            subheading: "Commercial Invoice, Packing List, Certificate of Origin & AWB",
+            body: "Every international B2B consignment leaves Jaipur accompanied by four synchronized trade documents.\n\nCountries like the UK (DCTS), Australia (ECTA), and UAE (CEPA) offer reduced preferential tariffs when supported by an official Indian Certificate of Origin.\n\nWe issue digital and wet-stamped COO sets upon request for wholesale shipments."
+      },
+      {
+            heading: "3. Protecting Handloom Cargo with Export-Grade Moisture Barriers",
+            subheading: "Double Poly-Lining, Silica Desiccants & 5-Ply Corrugated Master Cartons",
+            body: "Air cargo holds and sea containers experience dramatic humidity swings from Rajasthan heat to freezing cruising altitudes.\n\nEach folded stack is sealed inside breathable moisture-proof sleeves paired with food-grade silica desiccant pouches.\n\nCartons are strapped in heavy 5-ply virgin kraft boxes sized cleanly to avoid volumetric airline weight surcharges."
+      },
+      {
+            quote: "Precision export packing preserves the crisp handfeel of ironed cotton from Sanganer printing tables straight to London or New York showroom racks.",
+            body: "Our Jaipur export desk handles commercial invoices, IEC compliance, and door-to-door air waybills for startups and established labels alike."
+      }
+],
+    tags: ["Textile Export India","HS Codes","Air Cargo Logistics","Certificate of Origin","Wholesale Shipping"],
+    table: {
+      caption: "Quick Reference Export HS Code & Duty Documentation Guide",
+      headers: [
+            "Product Category",
+            "Standard 6/8-Digit HS Code",
+            "Commercial Invoice Detail Required",
+            "Avg Air Express Transit"
+      ],
+      rows: [
+            [
+                  "Quilted Travel Duffles & Pouches",
+                  "4202.92.00",
+                  "Outer textile shell, cotton batting, zipper material",
+                  "4–6 Business Days (DHL/FedEx)"
+            ],
+            [
+                  "Printed Pure Cotton Yardage",
+                  "5208.52.10",
+                  "100% Cotton, GSM weight, width in inches/cm",
+                  "4–6 Business Days (DHL/FedEx)"
+            ],
+            [
+                  "Cotton Dresses & Tunics",
+                  "6204.42.20",
+                  "Woven (not knitted), 100% cotton, piece count",
+                  "4–7 Business Days (DHL/FedEx)"
+            ],
+            [
+                  "Quilted Throws & Bedding",
+                  "6304.19.10",
+                  "Shell fabric, filling composition, dimensions",
+                  "5–7 Business Days (Air / Courier)"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Do small low-MOQ orders require an import license in the US or Europe?",
+            answer: "For US shipments under USD 800 (Section 321 de minimis) or standard commercial B2B orders cleared via DHL/FedEx, your EIN/EORI number suffices."
+      },
+      {
+            question: "How are shipping rates calculated for lightweight quilted bags?",
+            answer: "Air couriers charge the higher of dead weight or volumetric weight (Length x Width x Height in cm / 5000). We gently vacuum-compress padded bags safely to save 30%+ freight."
+      },
+      {
+            question: "Can you deliver DDP (Delivered Duty Paid) or only EXW / FOB Jaipur?",
+            answer: "We ship flexibly under EXW, FOB Jaipur/Delhi Airport, DAP, or fully landed DDP door delivery for stress-free boutique receiving."
+      }
+],
+    leadCta: {
+      title: "Get a Landed Export Quote & Transit Estimate",
+      description: "Share your destination city and approximate piece count to receive transparent FOB pricing, HS code checklists, and DHL/FedEx air freight rates.",
+      primaryBtnText: "Request Export Logistics Desk (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "botanical-yellows-turmeric-pomegranate-marigold",
     slug: "botanical-yellows-turmeric-pomegranate-marigold",
     title: "Botanical Yellows: Dyeing with Turmeric, Pomegranate Peels, and Marigold",
