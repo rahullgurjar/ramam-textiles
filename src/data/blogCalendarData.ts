@@ -178,7 +178,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'microplastics in polyester vs cotton',
     category: 'Sustainable Fashion',
     valueProp: 'Microfiber pollution in waterways, lifecycle decomposition timelines, and circular fashion.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'environmental-toll-synthetic-vs-cotton'
   },
   {
