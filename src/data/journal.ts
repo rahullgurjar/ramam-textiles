@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "bandhani-vs-shibori-tie-dye-traditions",
+    slug: "bandhani-vs-shibori-tie-dye-traditions",
+    title: "Bandhani vs Shibori: Tie-Dye Traditions of India and Japan Compared",
+    category: "Craft Heritage",
+    readTime: "8 min read",
+    publishedDate: "December 5, 2026",
+    excerpt: "Explore the structural difference between Indian Bandhani fingernail pinch knots and Japanese Shibori wood-clamping, pleating, and stitch-resist arts.",
+    coverImage: "/products/vanity-trio-pink-paisley.jpg",
+    author: {
+      name: "Global Resist Traditions Desk",
+      role: "Senior Craft Researcher at Ramam Textiles",
+      bio: "Studying geometric resist-dye techniques connecting Gujarati-Rajasthani Bandhej artisans with Arimatsu Shibori masters."
+    },
+    contentSections: [
+      {
+            heading: "Two Ancient Resist Lineages Joined by Thread and Tension",
+            subheading: "From Indus Valley Bandhana Knots to Edo-Period Arimatsu Clamping",
+            body: "Bound-resist dyeing stands among humankind's oldest pattern languages, predating even carved wooden block printing across Asia.\n\nIn western India, Bandhani (derived from Sanskrit bandhana, meaning to bind) transforms fine cotton and silk into constellations of tiny glowing rings.\n\nAcross Japan, Shibori evolved into dozens of distinct mechanical folding, stitching, and clamping methods celebrated for serene indigo geometry."
+      },
+      {
+            heading: "1. How Indian Bandhani Artisans Pinch Tiny Bindi Dots",
+            subheading: "Long Thumbnail Skills, Shikari Rings, and Untying Reveals",
+            body: "In Kutch, Jamnagar, and Jaipur, skilled Bandhara women grow a pointed nail or slip a tiny brass thimble onto their pinky finger.\n\nThey lift millimeter-wide pinches of layered mulmul cloth and wind continuous cotton thread tightly without knotting each point individually.\n\nSubmerging the tied bundle first in saffron, then dark maroon or indigo, creates intricate multi-ring medallions."
+      },
+      {
+            heading: "2. Inside Japanese Shibori Techniques: Arashi, Itajime & Kumo",
+            subheading: "Pole-Wrapping, Wood-Block Clamping, and Stitch-Pulled Waves",
+            body: "Unlike Bandhani's dot-matrix focus, Shibori treats woven fabric geometrically through three-dimensional compression.\n\nArtisans wrap cloth diagonally around wooden pipes (Arashi), sandwich accordion folds between cedar triangles (Itajime), or sew tight basting stitches (Mokume).",
+            bullets: [
+                  "Bandhani (Bindi/Ek-dali): Thousands of pinpoint micro-knots bound by hand thread",
+                  "Itajime Shibori: Accordion-folded cotton clamped between carved wooden boards",
+                  "Arashi Shibori: Cloth compressed tightly onto cylindrical poles for diagonal storm waves"
+            ]
+      },
+      {
+            heading: "3. Pairing Resist Dye Traditions in Modern Capsule Apparel",
+            subheading: "Combining Rajasthani Leheriya Waves & Clamped Indigo Solids",
+            body: "Jaipur dye houses often pair Bandhani border panels with natural Dabu woodblock prints for resort tunics and lightweight scarves.\n\nBoth methods demand crisp, open-weave 60s cotton mulmul or pure georgette that lets dye liquor penetrate tightly bound folds cleanly."
+      },
+      {
+            quote: "Every untied Bandhani knot carries the physical rhythm of an artisan’s fingers measuring thousand-dot constellations across gossamer cotton.",
+            body: "Whether you seek playful Rajasthani dot medallions or architectural indigo folding, natural bound resist adds unmistakable handmade value."
+      }
+],
+    tags: ["Bandhani","Shibori","Tie Dye Heritage","Natural Indigo","Jaipur Crafts"],
+    table: {
+      caption: "Bandhani (India) vs Shibori (Japan) Artisan Comparison",
+      headers: [
+            "Craft Dimension",
+            "Indian Bandhani (Bandhej)",
+            "Japanese Shibori"
+      ],
+      rows: [
+            [
+                  "Primary Method",
+                  "Micro-pinching cloth bound with continuous cotton thread",
+                  "Wood clamping (Itajime), stitching (Nui), pole wrap (Arashi)"
+            ],
+            [
+                  "Signature Motif Style",
+                  "Concentric dots, Shikari grids, diamonds, Leheriya stripes",
+                  "Soft blurred watercolor bands, diagonal storm pleats, crisp grids"
+            ],
+            [
+                  "Traditional Base Fabric",
+                  "Fine cotton Mulmul, Chanderi silk, Gajji silk",
+                  "Handwoven hemp, organic cotton gauge, lightweight silk"
+            ],
+            [
+                  "Color Palette Heritage",
+                  "Crimson madder, saffron yellow, deep indigo, black",
+                  "Gradated fermented Sukumo botanical indigo blues & greys"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Should buyers untie Bandhani knots before washing for the first time?",
+            answer: "Bandhani garments arrive already untied or loosely bound to show crisp texture; simply pull diagonal corners gently apart to open soft crinkles without ironing flat."
+      },
+      {
+            question: "Why does real Bandhani fade gently near the white ring center?",
+            answer: "Thread wrapping creates slight capillary dye seepage at the binding edge, giving every handmade dot an organic soft halo impossible to replicate by screen printing."
+      },
+      {
+            question: "Can Bandhani fabrics be steam-ironed flat?",
+            answer: "We recommend steaming lightly from the reverse side if preserving the signature tactile bubble texture, or pressing lightly under a damp cloth when flat drape is desired."
+      }
+],
+    leadCta: {
+      title: "Commission Bound-Resist & Block-Printed Capsule Runs",
+      description: "Incorporate Jaipur Mulmul tie-dye panels and natural indigo prints into your upcoming boutique capsule starting from low 25m/piece MOQs.",
+      primaryBtnText: "Discuss Custom Textiles (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "environmental-toll-synthetic-vs-cotton",
     slug: "environmental-toll-synthetic-vs-cotton",
     title: "The Environmental Toll of Synthetic Fast Fashion vs Biodegradable Cottons",

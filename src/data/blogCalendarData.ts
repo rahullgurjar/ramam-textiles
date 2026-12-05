@@ -188,7 +188,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'bandhani tie dye vs japanese shibori',
     category: 'Craft Heritage',
     valueProp: 'Fine fingertip tied knots (bindi) vs folded clamping (itajime) and stitch resist (nui shibori).',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'bandhani-vs-shibori-tie-dye-traditions'
   },
   {
