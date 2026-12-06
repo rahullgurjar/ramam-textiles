@@ -198,7 +198,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'remove oil stains delicate cotton fabric',
     category: 'Care & Maintenance',
     valueProp: 'Baking soda, cold water soak, sun bleaching benefits, avoiding chlorine and harsh detergents.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'remove-stains-pure-handloom-cotton-safely'
   },
   {

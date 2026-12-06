@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "remove-stains-pure-handloom-cotton-safely",
+    slug: "remove-stains-pure-handloom-cotton-safely",
+    title: "How to Remove Stains from Pure Handloom Cottons Without Damaging Dyes",
+    category: "Care & Maintenance",
+    readTime: "7 min read",
+    publishedDate: "December 6, 2026",
+    excerpt: "Safely lift grease, coffee, and ink stains from hand-block printed Jaipur cottons using dry chalk, glycerin, and cold pH-neutral washes—zero chlorine.",
+    coverImage: "/products/vanity-trio-mint-lotus.jpg",
+    author: {
+      name: "Atelier Care & Conservation Desk",
+      role: "Textile Conservation Lead at Ramam Textiles",
+      bio: "Developing safe garment care manuals and gentle botanical stain protocols for global luxury boutique stockists."
+    },
+    contentSections: [
+      {
+            heading: "Why Commercial Stain Removers Strip Natural Block Dyes",
+            subheading: "Optical Brighteners, Oxygen Bleach & Alkaline pH Traps",
+            body: "Reaching for store-bought stain sprays on a hand-printed Bagru tunic often creates a harsh white halo far worse than the original spill.\n\nMost mainstream stain sticks pack sodium percarbonate oxygen bleach or fluorescent optical brighteners engineered for stark white synthetic shirts.\n\nGentle stain conservation separates oil, protein, and tannin chemistry before applying cool, dye-safe household lift agents."
+      },
+      {
+            heading: "1. Lifting Oil, Butter & Makeup Stains Without Leaving Rings",
+            subheading: "Talc Powder Absorption and Liquid Soap-Nut Emulsion",
+            body: "Oil and cosmetic stains lock tightly into raw cotton cellulose if soaked prematurely in hot water or rubbed aggressively.\n\nImmediately dust dry spills generously with plain cornstarch, talcum powder, or fuller's earth (Multani Mitti) for 30 minutes to wick grease upward.\n\nBrush powder off softly, massage one drop of clear liquid castile soap or Reetha soap-nut water into the spot, and rinse cold."
+      },
+      {
+            heading: "2. Clearing Coffee, Tea & Fruit Tannin Spills Safely",
+            subheading: "Cold Running Back-Flushing and Vegetable Glycerin Conditioning",
+            body: "Never rub tannin stains from the printed front face, which pushes pigment deeper into twisted cotton yarns.\n\nHold the stained section upside down under a gentle cold kitchen stream so water flushes pigments cleanly backward out of the cloth.",
+            bullets: [
+                  "Always blot gently with clean unbleached cotton cloth; never scrub across block outlines",
+                  "Soften dried coffee or tea rings with a dab of pure plant glycerin for 15 minutes before cool rinsing",
+                  "Avoid hot tumble dryers completely until every trace of stain disappears visually"
+            ]
+      },
+      {
+            heading: "3. Why Sun Bleaching Works on White Grounds—Not Dark Indigo",
+            subheading: "Protecting Botanical Pigments While Refreshing Ecru Canvas",
+            body: "Direct ultraviolet sunshine works wonders lifting organic stains from plain unprinted white Sanganeri backgrounds.\n\nHowever, never hang dark fermented indigo, black iron Syahi, or madder reds under harsh midday sun, which fades botanical chromophores over repeated exposure."
+      },
+      {
+            quote: "Patience and cold water outlast every harsh bottle on the laundry shelf; lift oils dry before water ever touches the cloth.",
+            body: "Include these exact care instructions on woven hangtags to reduce customer returns and double the wearable lifespan of heritage cotton pieces."
+      }
+],
+    tags: ["Cotton Care","Stain Removal","Indigo Care","Handloom Maintenance","Block Print Care"],
+    table: {
+      caption: "Dye-Safe Spot Treatment Guide for Hand Block Cottons",
+      headers: [
+            "Stain Category",
+            "Safe Lift Agent",
+            "Water Temperature",
+            "Strictly Forbidden Agent"
+      ],
+      rows: [
+            [
+                  "Cooking Oil / Butter",
+                  "Cornstarch or Multani Mitti + clear liquid soap",
+                  "Cool (20°C–25°C)",
+                  "Hot water or dry heat setting"
+            ],
+            [
+                  "Coffee / Tea / Wine",
+                  "Reverse cold tap flush + dab of plant glycerin",
+                  "Ice-Cold (15°C)",
+                  "Chlorine bleach / optical brighteners"
+            ],
+            [
+                  "Cosmetics / Sunscreen",
+                  "Dry blotting + mild castile soap dab",
+                  "Cool (20°C)",
+                  "Acetone nail polish remover or peroxide"
+            ],
+            [
+                  "Mud / Garden Dirt",
+                  "Allow to dry completely, brush off, cold soak",
+                  "Cold (20°C)",
+                  "Rubbing wet mud deeper into weave"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Is white vinegar safe for removing deodorant stains on hand-block cotton?",
+            answer: "Do not pour concentrated vinegar onto iron-mordanted black (Syahi) or natural indigo dyes, as strong acid shifts mineral bonds and causes patchy fading."
+      },
+      {
+            question: "Can quilted cotton duffle bags go into a gentle washing machine?",
+            answer: "Spot-cleaning with cold Reetha soap water is safest; if deep washing is needed, use a cold wool/delicate cycle inside a mesh laundry bag and air dry flat."
+      },
+      {
+            question: "Do Ramam Textiles garments include retail care hangtags?",
+            answer: "Yes. Custom private-label orders can include printed cotton or kraft hangtags customized with your brand care copy and origin story."
+      }
+],
+    leadCta: {
+      title: "Order Care-Ready Wholesale Textiles & Custom Hangtags",
+      description: "Equip your retail stock with colorfast Jaipur block prints, pre-washed yardage, and ready-to-sell woven care label packages.",
+      primaryBtnText: "Connect With Wholesale Desk (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "bandhani-vs-shibori-tie-dye-traditions",
     slug: "bandhani-vs-shibori-tie-dye-traditions",
     title: "Bandhani vs Shibori: Tie-Dye Traditions of India and Japan Compared",
