@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const distDir = 'D:/Ramam Textiles/dist';
+const distDir = path.resolve(__dirname, '../dist');
 const files = [];
 
 function getHtmlFiles(dir) {

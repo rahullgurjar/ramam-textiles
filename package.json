@@ -16,6 +16,7 @@
     "postbuild": "node scripts/generate-spa-routes.js",
     "test:seo": "npx tsx scripts/test-seo.js",
     "test:blog": "npx tsx scripts/test-blog-admin.ts",
+    "check:health": "node scripts/daily-health-check.cjs",
     "preview": "vite preview"
   },
   "dependencies": {
