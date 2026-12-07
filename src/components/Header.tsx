@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from 'react';
-import { 
-  Search, 
-  ShoppingBag, 
-  Menu, 
-  X, 
-  Globe, 
-  ChevronDown, 
-  Sparkles, 
-  FileText, 
-  Mail, 
+import {
+  Search,
+  ShoppingBag,
+  Menu,
+  X,
+  Globe,
+  ChevronDown,
+  Sparkles,
+  FileText,
+  Mail,
   Phone,
   ShieldCheck,
   Factory,
@@ -29,12 +29,12 @@ interface HeaderProps {
 }
 
 export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
-  const { 
-    inquiryItems, 
-    openInquiryDrawer, 
-    openSearch, 
+  const {
+    inquiryItems,
+    openInquiryDrawer,
+    openSearch,
     openQuickQuote,
-    currency, 
+    currency,
     setCurrencyCode,
     isB2BPriceUnlocked,
     isMobileMenuOpen,
@@ -76,16 +76,16 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
   return (
     <header className="sticky top-0 z-40 w-full transition-all duration-300">
       {/* MAIN LUXURY HEADER BAR */}
-      <div className={`w-full transition-all duration-300 bg-[#FAF5EE]/95 backdrop-blur-md ${
-        isScrolled 
-          ? 'shadow-sm border-b border-[#D4AF37]/35 py-2' 
-          : 'border-b border-[#D4AF37]/25 py-2.5 sm:py-3'
-      }`}>
+
+      <div className={`w-full transition-all duration-300 bg-[#FAF5EE]/95 backdrop-blur-md ${isScrolled
+        ? 'shadow-sm border-b border-[#D4AF37]/35 py-2'
+        : 'border-b border-[#D4AF37]/25 py-2.5 sm:py-3'
+        }`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 lg:gap-8 xl:gap-12">
-          
+
           {/* Left: Mobile Toggle & Brand Logo */}
           <div className="flex items-center gap-2.5 sm:gap-3 shrink-0 lg:mr-8 xl:mr-14">
-            <button 
+            <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="lg:hidden min-w-[44px] min-h-[44px] p-2 text-[#241A16] hover:text-[#9B332C] transition-colors rounded-lg hover:bg-[#FAF0EB] flex items-center justify-center touch-manipulation"
               aria-label="Toggle navigation menu"
@@ -94,7 +94,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
               {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6 text-[#241A16]" />}
             </button>
 
-            <a 
+            <a
               href="/"
               onClick={(e) => { e.preventDefault(); handleNav('/'); }}
               aria-label="Ramam Textiles Jaipur - Return to Homepage"
@@ -104,9 +104,9 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                 <picture className="w-full h-full block">
                   <source srcSet="/logo.avif?v=20261119" type="image/avif" />
                   <source srcSet="/logo.webp?v=20261119" type="image/webp" />
-                  <img 
-                    src="/logo.png?v=20261119" 
-                    alt="Ramam Textiles Jaipur" 
+                  <img
+                    src="/logo.png?v=20261119"
+                    alt="Ramam Textiles Jaipur"
                     width="48"
                     height="48"
                     decoding="async"
@@ -127,9 +127,9 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
 
           {/* Center: Refined Luxury Atelier Navigation Links */}
           <nav className="hidden lg:flex items-center gap-1.5 xl:gap-3 font-royal-body">
-            
+
             {/* Collection Dropdown */}
-            <div 
+            <div
               className="relative"
               onMouseEnter={() => {
                 setActiveMegaMenu('shop');
@@ -137,11 +137,10 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
               }}
               onMouseLeave={() => setActiveMegaMenu(null)}
             >
-              <button 
-                onClick={() => handleNav('/shop')} 
-                className={`nav-luxury-link ${
-                  currentPath.startsWith('/shop') || currentPath.startsWith('/category') ? 'active' : ''
-                }`}
+              <button
+                onClick={() => handleNav('/shop')}
+                className={`nav-luxury-link ${currentPath.startsWith('/shop') || currentPath.startsWith('/category') ? 'active' : ''
+                  }`}
               >
                 <span>COLLECTION</span>
                 <ChevronDown className="w-3 h-3 opacity-50" />
@@ -155,8 +154,8 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                         <span className="text-[11px] font-bold text-[#241A16] tracking-widest uppercase font-royal-title">
                           Curated Jaipur Product Lines
                         </span>
-                        <button 
-                          onClick={() => handleNav('/shop')} 
+                        <button
+                          onClick={() => handleNav('/shop')}
                           className="text-[11px] text-[#9B332C] hover:text-[#241A16] flex items-center gap-1 font-semibold"
                         >
                           <span>view full catalog</span>
@@ -165,7 +164,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                       </div>
                       <div className="grid grid-cols-2 gap-3">
                         {CATEGORIES.map(cat => (
-                          <div 
+                          <div
                             key={cat.id}
                             onMouseEnter={() => import('../pages/CategoryPage')}
                             onClick={() => handleNav(`/category/${cat.id}`)}
@@ -173,9 +172,9 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                           >
                             <picture className="w-12 h-12 rounded-lg shrink-0 overflow-hidden border border-[#D4AF37]/30 shadow-sm block">
                               <source srcSet={resolveWebpImage(cat.image)} type="image/webp" />
-                              <img 
-                                src={resolveProductImage(cat.image)} 
-                                alt={cat.name} 
+                              <img
+                                src={resolveProductImage(cat.image)}
+                                alt={cat.name}
                                 className="w-full h-full object-cover"
                               />
                             </picture>
@@ -219,7 +218,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             </div>
 
             {/* Curated Sets */}
-            <button 
+            <button
               onMouseEnter={() => import('../pages/CollectionsPage')}
               onClick={() => handleNav('/collections')}
               className={`nav-luxury-link ${currentPath === '/collections' ? 'active' : ''}`}
@@ -228,7 +227,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             </button>
 
             {/* Our Craft */}
-            <button 
+            <button
               onMouseEnter={() => import('../pages/CraftsmanshipPage')}
               onClick={() => handleNav('/craftsmanship')}
               className={`nav-luxury-link ${currentPath === '/craftsmanship' ? 'active' : ''}`}
@@ -237,7 +236,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             </button>
 
             {/* Lookbook */}
-            <button 
+            <button
               onMouseEnter={() => import('../pages/LookbookPage')}
               onClick={() => handleNav('/lookbook')}
               className={`nav-luxury-link ${currentPath === '/lookbook' ? 'active' : ''}`}
@@ -246,7 +245,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             </button>
 
             {/* Blog & Sourcing Journal Mega Dropdown */}
-            <div 
+            <div
               className="relative"
               onMouseEnter={() => {
                 setActiveMegaMenu('blog');
@@ -254,15 +253,14 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
               }}
               onMouseLeave={() => setActiveMegaMenu(null)}
             >
-              <a 
+              <a
                 href="/blog"
                 onClick={(e) => {
                   e.preventDefault();
                   handleNav('/blog');
-                }} 
-                className={`nav-luxury-link flex items-center gap-1 ${
-                  currentPath.startsWith('/blog') || currentPath.startsWith('/blogs') || currentPath.startsWith('/journal') ? 'active' : ''
-                }`}
+                }}
+                className={`nav-luxury-link flex items-center gap-1 ${currentPath.startsWith('/blog') || currentPath.startsWith('/blogs') || currentPath.startsWith('/journal') ? 'active' : ''
+                  }`}
               >
                 <span>BLOG</span>
                 <ChevronDown className="w-3 h-3 opacity-50" />
@@ -277,12 +275,12 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                         Jaipur Artisan Blog &amp; Sourcing Guides
                       </span>
                     </div>
-                    <a 
+                    <a
                       href="/blog"
                       onClick={(e) => {
                         e.preventDefault();
                         handleNav('/blog');
-                      }} 
+                      }}
                       className="text-[11px] text-[#9B332C] hover:text-[#241A16] flex items-center gap-1 font-semibold"
                     >
                       <span>view all {TOTAL_JOURNAL_COUNT} articles</span>
@@ -292,7 +290,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
 
                   <div className="space-y-2.5">
                     {FEATURED_JOURNAL_PREVIEWS.map(post => (
-                      <a 
+                      <a
                         key={post.id}
                         href={`/blog/${post.slug}`}
                         onClick={(e) => {
@@ -303,9 +301,9 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                       >
                         <picture className="w-12 h-12 rounded-lg shrink-0 overflow-hidden border border-[#D4AF37]/30 shadow-sm block">
                           <source srcSet={resolveWebpImage(post.image)} type="image/webp" />
-                          <img 
-                            src={resolveProductImage(post.image)} 
-                            alt={post.title} 
+                          <img
+                            src={resolveProductImage(post.image)}
+                            alt={post.title}
                             className="w-full h-full object-cover"
                           />
                         </picture>
@@ -324,7 +322,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                   </div>
 
                   <div className="mt-3 pt-3 border-t border-[#D4AF37]/20 flex items-center justify-end text-[11px]">
-                    <button 
+                    <button
                       onClick={() => handleNav('/blog')}
                       className="text-[#9B332C] font-bold hover:underline"
                     >
@@ -336,7 +334,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             </div>
 
             {/* About */}
-            <button 
+            <button
               onMouseEnter={() => import('../pages/AboutPage')}
               onClick={() => handleNav('/about')}
               className={`nav-luxury-link ${currentPath === '/about' ? 'active' : ''}`}
@@ -348,7 +346,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
 
           {/* Right Action Suite (Clean, Balanced & Organized) */}
           <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0 whitespace-nowrap">
-            
+
             {/* Search Quick Icon Button */}
             <button
               onClick={openSearch}
@@ -360,7 +358,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
 
             {/* Currency Selector */}
             <div className="relative hidden sm:block shrink-0">
-              <button 
+              <button
                 onClick={() => setIsCurrencyDropdownOpen(!isCurrencyDropdownOpen)}
                 className="flex items-center gap-1 text-[#241A16] hover:text-[#9B332C] transition-colors cursor-pointer py-1.5 px-2 text-xs font-semibold rounded-lg hover:bg-[#FAF0EB] whitespace-nowrap"
                 title="Select Currency"
@@ -371,7 +369,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
               </button>
 
               {isCurrencyDropdownOpen && (
-                <div 
+                <div
                   className="absolute right-0 mt-1 w-40 bg-[#FAF5EE] border border-[#D4AF37]/45 rounded-xl shadow-2xl py-1 z-50 animate-fade-in text-[#241A16]"
                   onMouseLeave={() => setIsCurrencyDropdownOpen(false)}
                 >
@@ -382,9 +380,8 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                         setCurrencyCode(code as any);
                         setIsCurrencyDropdownOpen(false);
                       }}
-                      className={`w-full text-left px-3.5 py-1.5 text-xs flex justify-between items-center transition-colors ${
-                        currency.code === code ? 'bg-[#FAF0EB] text-[#9B332C] font-bold' : 'hover:bg-[#F5EDE1]'
-                      }`}
+                      className={`w-full text-left px-3.5 py-1.5 text-xs flex justify-between items-center transition-colors ${currency.code === code ? 'bg-[#FAF0EB] text-[#9B332C] font-bold' : 'hover:bg-[#F5EDE1]'
+                        }`}
                     >
                       <span>{item.label}</span>
                       <span className="text-[#9B332C] font-semibold">{item.symbol}</span>
@@ -395,7 +392,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             </div>
 
             {/* BAG Icon with delicate ruby count badge */}
-            <button 
+            <button
               onClick={openInquiryDrawer}
               className="relative w-8 h-8 rounded-full text-[#241A16] hover:text-[#9B332C] hover:bg-[#FAF0EB] transition-colors flex items-center justify-center shrink-0 cursor-pointer"
               title="Open Bag / Inquiry Basket"
@@ -409,7 +406,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             </button>
 
             {/* Primary Bulk Orders CTA Button */}
-            <button 
+            <button
               type="button"
               onClick={() => handleNav('/bulk-enquiry')}
               className="nav-subtle-cta ml-1 hidden sm:inline-flex"
@@ -423,7 +420,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
 
       {/* Mobile Drawer Navigation Menu */}
       {isMobileMenuOpen && (
-        <div 
+        <div
           id="mobile-nav-drawer"
           role="dialog"
           aria-modal="true"
@@ -433,7 +430,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
           <div className="fixed inset-y-0 left-0 w-5/6 max-w-sm bg-[#F5EEE6] shadow-2xl flex flex-col justify-between overflow-y-auto p-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))] border-r border-[#D4AF37]/35 animate-fade-in text-[#241A16]">
             <div>
               <div className="flex items-center justify-between pb-4 border-b border-[#D4AF37]/30">
-                <a 
+                <a
                   href="/"
                   onClick={(e) => { e.preventDefault(); handleNav('/'); }}
                   aria-label="Ramam Textiles - Home"
@@ -455,7 +452,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                     </span>
                   </div>
                 </a>
-                <button 
+                <button
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="min-w-[40px] min-h-[40px] p-2 rounded-full text-[#241A16] hover:bg-[#FAF0EB] border border-[#D4AF37]/40 flex items-center justify-center touch-manipulation"
                   aria-label="Close menu"
@@ -480,13 +477,13 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
 
               {/* Mobile Navigation Links */}
               <div className="py-3 space-y-1 font-royal-body">
-                <button 
+                <button
                   onClick={() => handleNav('/')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Home
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/shop')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16] flex justify-between items-center"
                 >
@@ -507,45 +504,45 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                   ))}
                 </div>
 
-                <button 
+                <button
                   onClick={() => handleNav('/collections')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Curated Sets
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/bulk-enquiry')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider bg-[#FAF0EB] text-[#9B332C] flex items-center gap-2 border border-[#EACAC0]"
                 >
                   <Sparkles className="w-4 h-4 text-[#9B332C]" />
                   <span>Bulk Order &amp; Wholesale Enquiry</span>
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/custom-manufacturing')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Custom Manufacturing &amp; OEM
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/wholesale')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Wholesale Trade Portal
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/craftsmanship')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Our Craft &amp; Heritage
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/lookbook')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Editorial Lookbook
                 </button>
                 <div className="py-1">
-                  <button 
+                  <button
                     onClick={() => handleNav('/blog')}
                     className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider bg-[#FAF0EB] text-[#9B332C] border border-[#EACAC0] flex items-center justify-between shadow-sm"
                   >
@@ -573,25 +570,25 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                     </button>
                   </div>
                 </div>
-                <button 
+                <button
                   onClick={() => handleNav('/about')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   About Atelier
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/contact')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Contact Jaipur Workshop
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/track')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
                   Track Consignment
                 </button>
-                <button 
+                <button
                   onClick={() => handleNav('/faq')}
                   className="w-full text-left px-3.5 py-2 rounded-xl font-royal-title font-bold text-xs uppercase tracking-wider hover:bg-[#FAF0EB] text-[#241A16]"
                 >
@@ -603,15 +600,17 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
             {/* Mobile Footer CTAs & Direct Contact */}
             <div className="pt-3 border-t border-[#D4AF37]/30 space-y-2">
               <div className="grid grid-cols-2 gap-2 text-[11px] font-semibold">
-                <a 
-                  href="tel:+911412890000"
+                <a
+                  href="https://wa.me/917014305557"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center justify-center gap-1.5 py-2 px-2.5 bg-[#FAF5EE] border border-[#D4AF37]/35 rounded-xl text-[#241A16] hover:text-[#9B332C] transition-colors"
-                  title="Call Jaipur Atelier"
+                  title="WhatsApp Jaipur Atelier (+91 70143 05557)"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#9B332C]" />
-                  <span>Call Atelier</span>
+                  <span>WhatsApp Atelier</span>
                 </a>
-                <a 
+                <a
                   href="mailto:ramamtextiles@gmail.com"
                   className="flex items-center justify-center gap-1.5 py-2 px-2.5 bg-[#FAF5EE] border border-[#D4AF37]/35 rounded-xl text-[#241A16] hover:text-[#9B332C] transition-colors"
                   title="Email Ramam Textiles"
@@ -636,7 +635,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                 </select>
               </div>
 
-              <a 
+              <a
                 href="https://www.instagram.com/ramamtextiles"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -646,10 +645,10 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                 <span>Follow @ramamtextiles on Instagram</span>
               </a>
 
-              <button 
-                onClick={() => { 
-                  setIsMobileMenuOpen(false); 
-                  handleNav('/bulk-enquiry'); 
+              <button
+                onClick={() => {
+                  setIsMobileMenuOpen(false);
+                  handleNav('/bulk-enquiry');
                 }}
                 className="pill-btn-rose w-full py-2.5 text-xs font-bold uppercase rounded-xl flex items-center justify-center gap-2 shadow-lg"
               >

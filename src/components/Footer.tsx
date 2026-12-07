@@ -443,10 +443,19 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
                 <MapPin className="w-4 h-4 text-[#9B332C] shrink-0 mt-0.5" />
                 <span>Jaipur, Rajasthan 302020, India</span>
               </li>
-              <li className="flex items-center gap-2">
+              <li className="flex items-center gap-2 flex-wrap">
                 <Phone className="w-4 h-4 text-[#9B332C] shrink-0" />
-                <a href="tel:+911412890000" className="hover:text-[#9B332C] font-semibold text-[#241A16] transition-colors" title="Call Atelier">
-                  +91 141 289 0000
+                <a href="tel:+917014305557" className="hover:text-[#9B332C] font-semibold text-[#241A16] transition-colors" title="Call Atelier">
+                  +91 70143 05557
+                </a>
+                <a
+                  href="https://wa.me/917014305557"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-600 hover:text-white transition-colors"
+                  title="Chat on WhatsApp"
+                >
+                  WhatsApp
                 </a>
               </li>
               <li className="flex items-center gap-2">

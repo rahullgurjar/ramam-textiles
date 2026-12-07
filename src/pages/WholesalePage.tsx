@@ -11,6 +11,7 @@ import { submitToGoogleSheet } from '../utils/googleScript';
 import { validateComprehensiveLead } from '../utils/formValidation';
 import { CountrySelect } from '../components/CountrySelect';
 import { PhoneInputWithCountry } from '../components/PhoneInputWithCountry';
+import { ProductSelect } from '../components/ProductSelect';
 import { usePageSEO, DEFAULT_SEO } from '../utils/seo';
 
 interface WholesalePageProps {
@@ -30,6 +31,7 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
   const [targetVolume, setTargetVolume] = useState('25 - 200 pcs');
   const [country, setCountry] = useState('United States');
   const [address, setAddress] = useState('');
+  const [product, setProduct] = useState('');
   const [notes, setNotes] = useState('');
 
   const handleSwatchSubmit = (e: React.FormEvent) => {
@@ -41,6 +43,7 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
       email,
       phone,
       countryCode,
+      product,
       company,
       address,
     });
@@ -52,21 +55,15 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
       return;
     }
 
-    if (!country.trim()) {
-      const err = 'Please select your shipping destination country.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-
     submitToGoogleSheet({
       formType: 'Fabric Swatch Booklet Request',
       name,
-      company,
+      company: company || 'N/A',
       email,
       phone: `${countryCode} ${phone}`,
+      product,
       country,
-      address,
+      address: address || 'N/A',
       targetVolume,
       notes: notes || 'N/A',
     });
@@ -270,11 +267,10 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
 
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
-                      Boutique / Brand Name *
+                      Boutique / Brand Name <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                     </label>
                     <input
                       type="text"
-                      required
                       placeholder="e.g. Bloom &amp; Loom Sydney"
                       value={company}
                       onChange={e => setCompany(e.target.value)}
@@ -298,10 +294,9 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
 
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
-                      Target Order Volume *
+                      Target Order Volume <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                     </label>
                     <select
-                      required
                       value={targetVolume}
                       onChange={e => setTargetVolume(e.target.value)}
                       className="w-full px-3.5 py-2.5 bg-[#FAF5EE] border border-[#D4AF37]/35 rounded-xl text-xs focus:outline-none focus:border-[#9B332C] text-[#241A16]"
@@ -313,11 +308,22 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
                     </select>
                   </div>
 
+                  <div className="sm:col-span-2">
+                    <ProductSelect
+                      value={product}
+                      onChange={setProduct}
+                      required={true}
+                      label="Product / Swatch Collection of Interest *"
+                      selectClassName="bg-[#FAF5EE]"
+                    />
+                  </div>
+
                   <div>
                     <CountrySelect
                       value={country}
                       onChange={setCountry}
-                      label="Destination Country *"
+                      required={false}
+                      label="Destination Country (Optional)"
                       selectClassName="bg-[#FAF5EE]"
                     />
                   </div>
@@ -328,17 +334,17 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
                       countryCode={countryCode}
                       onPhoneChange={setPhone}
                       onCountryCodeChange={setCountryCode}
-                      label="WhatsApp / Phone Number (For courier tracking updates) *"
+                      required={true}
+                      label="WhatsApp / Contact Number *"
                     />
                   </div>
 
                   <div className="sm:col-span-2">
                     <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
-                      Studio / Boutique Courier Shipping Address *
+                      Studio / Boutique Courier Shipping Address <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                     </label>
                     <input
                       type="text"
-                      required
                       placeholder="Street address, Suite / Floor, City, State / Province & Postal PIN"
                       value={address}
                       onChange={e => setAddress(e.target.value)}

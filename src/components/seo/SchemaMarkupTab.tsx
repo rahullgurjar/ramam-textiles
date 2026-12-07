@@ -49,7 +49,7 @@ const TEMPLATES: Record<SchemaType, any> = {
     },
     'contactPoint': {
       '@type': 'ContactPoint',
-      'telephone': '+91-98290-00000',
+      'telephone': '+91-70143-05557',
       'contactType': 'wholesale sales',
       'areaServed': 'Worldwide',
       'availableLanguage': ['English', 'Hindi']

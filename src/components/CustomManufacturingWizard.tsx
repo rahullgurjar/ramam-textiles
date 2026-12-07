@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { submitToGoogleSheet } from '../utils/googleScript';
-import { validateComprehensiveLead, validateDetailedText } from '../utils/formValidation';
+import { validateComprehensiveLead } from '../utils/formValidation';
 import { CountrySelect } from './CountrySelect';
 import { PhoneInputWithCountry } from './PhoneInputWithCountry';
 
@@ -63,40 +63,16 @@ export const CustomManufacturingWizard: React.FC = () => {
     );
   };
 
-  const handleStep3Next = () => {
-    setFormError(null);
-    if (customServices.length === 0) {
-      const err = 'Please select at least one manufacturing add-on or finishing specification.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-    const notesRes = validateDetailedText(techPackNotes, 'Technical Brief & Sizing Details', 6);
-    if (!notesRes.isValid) {
-      const err = notesRes.error || 'Please enter your technical brief and sizing details.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-    setStep(4);
-  };
-
   const handleFinish = (e: React.FormEvent) => {
     e.preventDefault();
     setFormError(null);
-
-    if (customServices.length === 0) {
-      const err = 'Please select at least one manufacturing add-on or finishing specification.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
 
     const validation = validateComprehensiveLead({
       name: contactName,
       email,
       phone,
       countryCode,
+      product: category,
       company: brandName,
       message: techPackNotes,
     });
@@ -108,17 +84,10 @@ export const CustomManufacturingWizard: React.FC = () => {
       return;
     }
 
-    if (!country.trim()) {
-      const err = 'Please select your destination country.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-
     submitToGoogleSheet({
       formType: 'Custom Manufacturing Studio Brief',
       name: contactName,
-      brand: brandName,
+      brand: brandName || 'N/A',
       email,
       phone: `${countryCode} ${phone}`,
       country,
@@ -126,8 +95,8 @@ export const CustomManufacturingWizard: React.FC = () => {
       fabric,
       technique,
       quantity,
-      customServices: customServices.join(', '),
-      techPackNotes,
+      customServices: customServices.join(', ') || 'None specified',
+      techPackNotes: techPackNotes || 'N/A',
       submittedAt: new Date().toISOString()
     });
     setIsSubmitted(true);
@@ -405,35 +374,21 @@ export const CustomManufacturingWizard: React.FC = () => {
 
               <div>
                 <label className="block text-xs font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1.5">
-                  6. Technical Brief &amp; Sizing Details *
+                  6. Technical Brief &amp; Sizing Details (Optional)
                 </label>
                 <textarea
                   rows={3}
-                  required
                   value={techPackNotes}
-                  onChange={e => {
-                    setTechPackNotes(e.target.value);
-                    if (formError) setFormError(null);
-                  }}
+                  onChange={e => setTechPackNotes(e.target.value)}
                   placeholder="Describe your design inspirations, Pantone shade codes, sizing breakdown (XS to 3XL), or specific garment dimensions..."
                   className="w-full p-3.5 bg-[#FAF5EE] border border-[#D4AF37]/35 rounded-2xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C]"
                 />
               </div>
 
-              {formError && (
-                <div className="p-3 bg-red-50 border border-red-200 rounded-xl text-red-700 text-xs flex items-center gap-2">
-                  <AlertCircle className="w-4 h-4 shrink-0 text-red-600" />
-                  <span>{formError}</span>
-                </div>
-              )}
-
               <div className="flex justify-between pt-4">
                 <button
                   type="button"
-                  onClick={() => {
-                    setFormError(null);
-                    setStep(2);
-                  }}
+                  onClick={() => setStep(2)}
                   className="pill-btn-outline px-6 py-3 text-xs uppercase font-bold rounded-full flex items-center gap-2 text-[#241A16] border border-[#D4AF37]/45 bg-[#FAF5EE]"
                 >
                   <ArrowLeft className="w-4 h-4" />
@@ -441,7 +396,7 @@ export const CustomManufacturingWizard: React.FC = () => {
                 </button>
                 <button
                   type="button"
-                  onClick={handleStep3Next}
+                  onClick={() => setStep(4)}
                   className="pill-btn-rani px-7 py-3 text-xs font-bold uppercase tracking-widest rounded-full shadow-md flex items-center gap-2"
                 >
                   <span>Next: Contact Details &amp; Submit</span>
@@ -487,11 +442,10 @@ export const CustomManufacturingWizard: React.FC = () => {
 
                   <div>
                     <label className="block text-xs font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                      Brand / Studio Name *
+                      Brand / Studio Name <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                     </label>
                     <input
                       type="text"
-                      required
                       placeholder="e.g. Jaipur Indigo Co."
                       value={brandName}
                       onChange={e => setBrandName(e.target.value)}
@@ -517,7 +471,8 @@ export const CustomManufacturingWizard: React.FC = () => {
                     <CountrySelect
                       value={country}
                       onChange={setCountry}
-                      label="Destination Country *"
+                      required={false}
+                      label="Destination Country (Optional)"
                       selectClassName="bg-[#FAF5EE]"
                     />
                   </div>
@@ -529,7 +484,7 @@ export const CustomManufacturingWizard: React.FC = () => {
                       onPhoneChange={setPhone}
                       onCountryCodeChange={setCountryCode}
                       required={true}
-                      label="WhatsApp / Phone Number (For prototype videos & sampling updates) *"
+                      label="WhatsApp / Contact Number *"
                     />
                   </div>
                 </div>

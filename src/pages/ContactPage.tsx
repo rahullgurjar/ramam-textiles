@@ -9,6 +9,7 @@ import { submitToGoogleSheet } from '../utils/googleScript';
 import { validateComprehensiveLead } from '../utils/formValidation';
 import { CountrySelect } from '../components/CountrySelect';
 import { PhoneInputWithCountry } from '../components/PhoneInputWithCountry';
+import { ProductSelect } from '../components/ProductSelect';
 import { usePageSEO, DEFAULT_SEO } from '../utils/seo';
 import { resolveProductImage, resolveWebpImage } from '../utils/imageUtils';
 
@@ -26,6 +27,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
   const [country, setCountry] = useState('India');
   const [countryCode, setCountryCode] = useState('+91');
   const [phone, setPhone] = useState('');
+  const [product, setProduct] = useState('');
   const [inquiryType, setInquiryType] = useState('Wholesale Catalog & Pricing');
   const [message, setMessage] = useState('');
   const [botHoneypot, setBotHoneypot] = useState('');
@@ -40,6 +42,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
       email,
       phone,
       countryCode,
+      product,
       company,
       message,
       botHoneypot,
@@ -59,9 +62,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
       company: company || 'N/A',
       email,
       phone: phone.trim() ? `${countryCode} ${phone}` : 'N/A',
+      product,
       country,
       inquiryType,
-      message,
+      message: message || 'N/A',
     });
 
     setIsSubmitted(true);
@@ -120,9 +124,20 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                 </div>
                 <div>
                   <strong className="text-[#241A16] block font-royal-title text-sm">Direct Telephone &amp; WhatsApp:</strong>
-                  <a href="tel:+911412890000" className="text-[#9B332C] font-semibold hover:underline" title="Call Jaipur Workshop">
-                    +91 141 289 0000
-                  </a>
+                  <div className="flex flex-wrap items-center gap-2.5 mt-0.5">
+                    <a href="tel:+917014305557" className="text-[#9B332C] font-semibold hover:underline" title="Call Jaipur Workshop">
+                      +91 70143 05557
+                    </a>
+                    <a
+                      href="https://wa.me/917014305557"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold hover:bg-emerald-600 hover:text-white transition-colors"
+                      title="Chat on WhatsApp (+91 70143 05557)"
+                    >
+                      WhatsApp Chat <ExternalLink className="w-3 h-3" />
+                    </a>
+                  </div>
                 </div>
               </div>
 
@@ -259,11 +274,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
 
                 <div>
                   <label className="block text-xs font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                    Company / Boutique Name *
+                    Company / Boutique Name <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                   </label>
                   <input
                     type="text"
-                    required
                     placeholder="e.g. Atelier Jaipur Paris"
                     value={company}
                     onChange={e => setCompany(e.target.value)}
@@ -289,7 +303,18 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                   <CountrySelect
                     value={country}
                     onChange={setCountry}
-                    label="Buyer Country / Port *"
+                    required={false}
+                    label="Buyer Country / Port (Optional)"
+                    selectClassName="bg-[#F5EDE1]"
+                  />
+                </div>
+
+                <div className="sm:col-span-2">
+                  <ProductSelect
+                    value={product}
+                    onChange={setProduct}
+                    required={true}
+                    label="Product / Collection of Interest *"
                     selectClassName="bg-[#F5EDE1]"
                   />
                 </div>
@@ -301,17 +326,16 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                     onPhoneChange={setPhone}
                     onCountryCodeChange={setCountryCode}
                     required={true}
-                    label="WhatsApp / Phone Number (For video catalog proofs) *"
+                    label="WhatsApp / Contact Number *"
                   />
                 </div>
               </div>
 
               <div>
                 <label className="block text-xs font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                  Inquiry Purpose *
+                  Inquiry Purpose <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                 </label>
                 <select
-                  required
                   value={inquiryType}
                   onChange={e => setInquiryType(e.target.value)}
                   className="w-full px-3.5 py-2.5 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"
@@ -327,12 +351,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
 
               <div>
                 <label className="block text-xs font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                  Message / Specifications *
+                  Message / Specifications <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                 </label>
                 <textarea
                   rows={4}
-                  required
-                  placeholder="Describe your requirements, target product categories, estimated quantity, timeline, or destination country..."
+                  placeholder="Describe your requirements, estimated quantity, timeline, or custom notes..."
                   value={message}
                   onChange={e => setMessage(e.target.value)}
                   className="w-full p-3.5 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"

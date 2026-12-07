@@ -524,7 +524,7 @@ export const OrderDetailsModal: React.FC<OrderDetailsModalProps> = ({
                   <span className="text-[10px] uppercase font-bold text-stone-500 tracking-wider">Manufacturer / Exporter</span>
                   <p className="font-bold text-stone-900 text-sm mt-1">Ramam Textiles Atelier</p>
                   <p className="text-stone-600 mt-0.5">Sanganer Export Enclave, Jaipur, Rajasthan 302029</p>
-                  <p className="text-stone-600">Email: export@ramamtextiles.shop • Phone: +91 94140 00000</p>
+                  <p className="text-stone-600">Email: ramamtextiles@gmail.com • Phone / WhatsApp: +91 70143 05557</p>
                 </div>
 
                 <div className="bg-[#FAF5EE] p-4 rounded-xl border border-stone-200">

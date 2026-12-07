@@ -105,6 +105,7 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
       email,
       phone,
       countryCode,
+      product: selectedProducts,
       company: brandName,
       address,
       message: notes,
@@ -114,20 +115,6 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
     if (!validation.isValid) {
       const err = validation.error || 'Please provide genuine contact details.';
       setFormError({ field: validation.field, message: err });
-      showToast(err, 'error');
-      return;
-    }
-
-    if (selectedProducts.length === 0) {
-      const err = 'Please select at least one product of interest.';
-      setFormError({ field: 'products', message: err });
-      showToast(err, 'error');
-      return;
-    }
-
-    if (customizations.length === 0) {
-      const err = 'Please select at least one custom branding or packaging option.';
-      setFormError({ field: 'customizations', message: err });
       showToast(err, 'error');
       return;
     }
@@ -144,12 +131,12 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
       fullName,
       email,
       phone: `${countryCode} ${phone}`,
-      companyName: brandName,
-      address,
+      companyName: brandName || 'N/A',
+      address: address || 'N/A',
       selectedProducts: selectedProducts.join(', '),
       volumeTier,
-      customizations: customizations.join(', '),
-      notes,
+      customizations: customizations.join(', ') || 'None specified',
+      notes: notes || 'N/A',
     });
 
     // Display confirmation & Reference ID
@@ -426,11 +413,10 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
 
                   <div>
                     <label className="block text-[11px] font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                      Boutique / Brand Name *
+                      Boutique / Brand Name <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                     </label>
                     <input
                       type="text"
-                      required
                       placeholder="e.g. Atelier Botanica"
                       value={brandName}
                       onChange={e => setBrandName(e.target.value)}
@@ -461,11 +447,10 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
 
                   <div className="sm:col-span-2">
                     <label className="block text-[11px] font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                      Delivery / Shipping Address *
+                      Delivery / Shipping Address <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                     </label>
                     <input
                       type="text"
-                      required
                       placeholder="Complete courier shipping address with Street, City, State, Postal PIN & Country"
                       value={address}
                       onChange={e => setAddress(e.target.value)}
@@ -477,12 +462,14 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
 
               {/* Step 4: Specific Project Notes / Reference */}
               <div className="space-y-2">
-                <label className="block text-[11px] font-royal-title uppercase tracking-wider text-[#241A16] font-bold">
-                  Additional Specifications, Colorway or Reference Notes *
-                </label>
+                <div className="flex items-center justify-between">
+                  <label className="block text-[11px] font-royal-title uppercase tracking-wider text-[#241A16] font-bold">
+                    Additional Specifications, Colorway or Reference Notes
+                  </label>
+                  <span className="text-[10px] text-stone-500">Optional</span>
+                </div>
                 <textarea
                   rows={3}
-                  required
                   placeholder="Specify target prints (e.g. Kantha patchwork, marigold floral), lining requirements, zipper finishes, or custom dimensions..."
                   value={notes}
                   onChange={e => setNotes(e.target.value)}

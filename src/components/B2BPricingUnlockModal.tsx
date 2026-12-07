@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
-import { X, Lock, Unlock, ShieldCheck, Building2, Mail, Globe2, Sparkles, CheckCircle2, AlertTriangle } from 'lucide-react';
+import { X, Lock, Unlock, ShieldCheck, Building2, Mail, Globe2, Sparkles, CheckCircle2, AlertTriangle, User } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { submitToGoogleSheet } from '../utils/googleScript';
 import { validateComprehensiveLead } from '../utils/formValidation';
 import { CountrySelect } from './CountrySelect';
+import { PhoneInputWithCountry } from './PhoneInputWithCountry';
+import { ProductSelect } from './ProductSelect';
 
 interface B2BPricingUnlockModalProps {
   isOpen: boolean;
@@ -12,8 +14,12 @@ interface B2BPricingUnlockModalProps {
 
 export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ isOpen, onClose }) => {
   const { unlockB2BPricing, isB2BPriceUnlocked, buyerProfile, showToast } = useApp();
+  const [name, setName] = useState('');
   const [companyName, setCompanyName] = useState(buyerProfile?.companyName || '');
   const [email, setEmail] = useState(buyerProfile?.email || '');
+  const [countryCode, setCountryCode] = useState('+91');
+  const [phone, setPhone] = useState('');
+  const [product, setProduct] = useState('');
   const [country, setCountry] = useState(buyerProfile?.country || 'India');
   const [buyerType, setBuyerType] = useState('Boutique Owner');
   const [formError, setFormError] = useState('');
@@ -24,8 +30,12 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
     e.preventDefault();
 
     const validation = validateComprehensiveLead({
-      company: companyName,
+      name,
       email,
+      phone,
+      countryCode,
+      product,
+      company: companyName,
     });
     if (!validation.isValid) {
       const err = validation.error || 'Please provide your genuine business details.';
@@ -34,24 +44,20 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
       return;
     }
 
-    if (!buyerType.trim() || !country.trim()) {
-      const err = 'Please select both your business type and destination country.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-
     setFormError('');
     submitToGoogleSheet({
       formType: 'B2B Wholesale Price Tier Unlock',
-      company: companyName,
+      name,
+      company: companyName || 'N/A',
       email,
+      phone: `${countryCode} ${phone}`,
+      product,
       country,
       buyerType,
     });
 
     unlockB2BPricing({
-      companyName,
+      companyName: companyName.trim() || name.trim(),
       email,
       country
     });
@@ -120,17 +126,17 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
             )}
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
-                Company / Boutique Name *
+                Your Full Name *
               </label>
               <div className="relative">
-                <Building2 className="w-4 h-4 text-[#9B332C] absolute left-3 top-3" />
+                <User className="w-4 h-4 text-[#9B332C] absolute left-3 top-3" />
                 <input
                   type="text"
                   required
-                  placeholder="e.g. Amber & Indigo Boutique"
-                  value={companyName}
+                  placeholder="e.g. Radhika Sharma"
+                  value={name}
                   onChange={(e) => {
-                    setCompanyName(e.target.value);
+                    setName(e.target.value);
                     if (formError) setFormError('');
                   }}
                   className="w-full pl-10 pr-4 py-2.5 bg-[#F5EDE1] rounded-xl border border-[#D4AF37]/35 text-xs focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE] text-[#241A16]"
@@ -158,13 +164,54 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
               </div>
             </div>
 
+            <PhoneInputWithCountry
+              phone={phone}
+              countryCode={countryCode}
+              onPhoneChange={(val) => {
+                setPhone(val);
+                if (formError) setFormError('');
+              }}
+              onCountryCodeChange={setCountryCode}
+              required={true}
+              label="WhatsApp / Contact Number *"
+            />
+
+            <ProductSelect
+              value={product}
+              onChange={(val) => {
+                setProduct(val);
+                if (formError) setFormError('');
+              }}
+              required={true}
+              label="Product / Collection of Interest *"
+              selectClassName="bg-[#F5EDE1]"
+            />
+
+            <div>
+              <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
+                Company / Boutique Name <span className="text-stone-400 font-normal lowercase">(Optional)</span>
+              </label>
+              <div className="relative">
+                <Building2 className="w-4 h-4 text-[#9B332C] absolute left-3 top-3" />
+                <input
+                  type="text"
+                  placeholder="e.g. Amber & Indigo Boutique"
+                  value={companyName}
+                  onChange={(e) => {
+                    setCompanyName(e.target.value);
+                    if (formError) setFormError('');
+                  }}
+                  className="w-full pl-10 pr-4 py-2.5 bg-[#F5EDE1] rounded-xl border border-[#D4AF37]/35 text-xs focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE] text-[#241A16]"
+                />
+              </div>
+            </div>
+
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
-                  Business Type *
+                  Business Type (Optional)
                 </label>
                 <select
-                  required
                   value={buyerType}
                   onChange={(e) => setBuyerType(e.target.value)}
                   className="w-full px-3 py-2.5 bg-[#F5EDE1] rounded-xl border border-[#D4AF37]/35 text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"
@@ -182,7 +229,8 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
                 <CountrySelect
                   value={country}
                   onChange={setCountry}
-                  label="Country *"
+                  required={false}
+                  label="Country (Optional)"
                   selectClassName="bg-[#F5EDE1]"
                 />
               </div>

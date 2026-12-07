@@ -72,6 +72,7 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
       email,
       phone,
       countryCode,
+      product: inquiryItems.map(item => item.product.name),
       company: companyName,
       message: notes,
     });
@@ -83,24 +84,17 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
       return;
     }
 
-    if (!country.trim()) {
-      const err = 'Please select your destination country.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-
     setIsSubmitting(true);
     const generatedId = `RFQ-RT-${Math.floor(100000 + Math.random() * 900000)}`;
     submitToGoogleSheet({
       formType: 'Official Wholesale RFQ Drawer',
       rfqId: generatedId,
       name: contactName,
-      company: companyName,
+      company: companyName || 'N/A',
       email,
       phone: `${countryCode} ${phone}`,
       country,
-      notes,
+      notes: notes || 'N/A',
       totalQuantity,
       items: inquiryItems.map(item => ({
         id: item.product.id,
@@ -380,11 +374,10 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
 
                     <div>
                       <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">
-                        Company / Boutique Name *
+                        Company / Boutique Name <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                       </label>
                       <input 
                         type="text" 
-                        required
                         value={companyName}
                         onChange={e => setCompanyName(e.target.value)}
                         placeholder="e.g. Silk &amp; Sand Studios"
@@ -411,7 +404,8 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                     <CountrySelect
                       value={country}
                       onChange={setCountry}
-                      label="Destination Country *"
+                      required={false}
+                      label="Destination Country (Optional)"
                       selectClassName="bg-[#F5EDE1]"
                     />
                   </div>
@@ -423,17 +417,16 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                       onPhoneChange={setPhone}
                       onCountryCodeChange={setCountryCode}
                       required={true}
-                      label="WhatsApp / Phone Number (For quotation alerts) *"
+                      label="WhatsApp / Contact Number *"
                     />
                   </div>
 
                   <div>
                     <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">
-                      Specific Notes / Target Timeline *
+                      Specific Notes / Target Timeline <span className="text-stone-400 font-normal lowercase">(Optional)</span>
                     </label>
                     <textarea 
                       rows={2}
-                      required
                       value={notes}
                       onChange={e => setNotes(e.target.value)}
                       placeholder="Add specific color combinations, packaging instructions or target delivery dates..."

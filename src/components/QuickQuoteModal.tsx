@@ -34,27 +34,13 @@ export const QuickQuoteModal: React.FC = () => {
       email,
       phone,
       countryCode,
+      product: activeQuoteProduct.name,
       company,
       message: notes,
     });
 
     if (!validation.isValid) {
       const err = validation.error || 'Please provide genuine contact details.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-
-    if (!country.trim()) {
-      const err = 'Please select your destination country.';
-      setFormError(err);
-      showToast(err, 'error');
-      return;
-    }
-
-    const minAllowedQty = inquiryType === 'sample' ? 1 : activeQuoteProduct.moq;
-    if (!Number.isFinite(quantity) || quantity < minAllowedQty) {
-      const err = `Please enter a valid estimated quantity (minimum ${minAllowedQty} units).`;
       setFormError(err);
       showToast(err, 'error');
       return;
@@ -67,12 +53,12 @@ export const QuickQuoteModal: React.FC = () => {
       productSku: activeQuoteProduct.sku,
       productName: activeQuoteProduct.name,
       name,
-      company,
+      company: company || 'N/A',
       email,
       phone: `${countryCode} ${phone}`,
       country,
       quantity,
-      notes,
+      notes: notes || 'N/A',
       submittedAt: new Date().toISOString()
     });
     setIsSubmitted(true);
@@ -173,7 +159,7 @@ export const QuickQuoteModal: React.FC = () => {
                   />
                 </picture>
                 <div className="flex-1 text-xs">
-                  <span className="text-[10px] text-[#9B332C] font-bold uppercase font-royal-title">SKU: {activeQuoteProduct.sku}</span>
+                  <span className="text-[10px] text-[#9B332C] font-bold uppercase font-royal-title">Selected Product * • SKU: {activeQuoteProduct.sku}</span>
                   <h4 className="font-playfair font-bold text-[#241A16] line-clamp-1">{activeQuoteProduct.name}</h4>
                   <p className="text-[11px] text-stone-600 font-light">{activeQuoteProduct.fabric}</p>
                   <div className="mt-1 flex items-center gap-2 text-[10px] text-stone-600 font-bold">
@@ -243,10 +229,9 @@ export const QuickQuoteModal: React.FC = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Company / Label Name *</label>
+                  <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Company / Label Name <span className="text-stone-400 font-normal lowercase">(Optional)</span></label>
                   <input 
                     type="text" 
-                    required
                     value={company} 
                     onChange={e => setCompanyName(e.target.value)} 
                     placeholder="e.g. Jaipur Indigo Boutique" 
@@ -268,10 +253,9 @@ export const QuickQuoteModal: React.FC = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Estimated Quantity (Units) *</label>
+                  <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Estimated Quantity (Units) <span className="text-stone-400 font-normal lowercase">(Optional)</span></label>
                   <input 
                     type="number" 
-                    required
                     min={inquiryType === 'sample' ? 1 : activeQuoteProduct.moq} 
                     value={quantity} 
                     onChange={e => setQuantity(Number(e.target.value))} 
@@ -282,7 +266,8 @@ export const QuickQuoteModal: React.FC = () => {
                   <CountrySelect
                     value={country}
                     onChange={setCountry}
-                    label="Destination Country *"
+                    required={false}
+                    label="Destination Country (Optional)"
                     selectClassName="bg-[#F5EDE1]"
                   />
                 </div>
@@ -293,16 +278,15 @@ export const QuickQuoteModal: React.FC = () => {
                     onPhoneChange={setPhone}
                     onCountryCodeChange={setCountryCode}
                     required={true}
-                    label="WhatsApp / Phone Number (For faster quote dispatch) *"
+                    label="WhatsApp / Contact Number *"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Specific Requirements *</label>
+                <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Specific Requirements <span className="text-stone-400 font-normal lowercase">(Optional)</span></label>
                 <textarea 
                   rows={2} 
-                  required
                   value={notes} 
                   onChange={e => setNotes(e.target.value)} 
                   placeholder="Mention custom colors, custom batch requirements, target FOB pricing..."

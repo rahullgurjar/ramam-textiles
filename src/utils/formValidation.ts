@@ -260,13 +260,7 @@ export function validatePhoneNumber(phone: string, countryCode = ''): Validation
  */
 export function validateCompanyName(company: string): ValidationResult {
   const trimmed = (company || '').trim();
-  if (!trimmed) {
-    return { isValid: false, error: 'Please enter your company, boutique, or brand name.', field: 'company' };
-  }
-
-  if (trimmed.length < 2) {
-    return { isValid: false, error: 'Company or brand name must be at least 2 characters.', field: 'company' };
-  }
+  if (!trimmed) return { isValid: true }; // Optional field unless explicitly entered
 
   if (trimmed.length > 80) {
     return { isValid: false, error: 'Company name is unusually long.', field: 'company' };
@@ -318,11 +312,26 @@ export function validateDetailedText(text: string, fieldLabel = 'Address', minLe
 /**
  * Master validator for complete forms
  */
+export function validateProductSelection(product: string | string[]): ValidationResult {
+  if (Array.isArray(product)) {
+    if (product.length === 0) {
+      return { isValid: false, error: 'Please select at least one product of interest.', field: 'product' };
+    }
+    return { isValid: true };
+  }
+  const trimmed = (product || '').trim();
+  if (!trimmed || trimmed.length < 2) {
+    return { isValid: false, error: 'Please select the product or collection of interest.', field: 'product' };
+  }
+  return { isValid: true };
+}
+
 export function validateComprehensiveLead(data: {
   name?: string;
   email?: string;
   phone?: string;
   countryCode?: string;
+  product?: string | string[];
   company?: string;
   address?: string;
   message?: string;
@@ -337,38 +346,44 @@ export function validateComprehensiveLead(data: {
     };
   }
 
-  // 2. Name check
+  // 2. Name check (compulsory)
   if (data.name !== undefined) {
     const nameRes = validateContactName(data.name);
     if (!nameRes.isValid) return nameRes;
   }
 
-  // 3. Email check
+  // 3. Email check (compulsory)
   if (data.email !== undefined) {
     const emailRes = validateEmailAddress(data.email);
     if (!emailRes.isValid) return emailRes;
   }
 
-  // 4. Phone check
+  // 4. Phone / Contact Number check (compulsory)
   if (data.phone !== undefined) {
     const phoneRes = validatePhoneNumber(data.phone, data.countryCode);
     if (!phoneRes.isValid) return phoneRes;
   }
 
-  // 5. Company check
-  if (data.company !== undefined) {
+  // 5. Product selection check (compulsory)
+  if (data.product !== undefined) {
+    const prodRes = validateProductSelection(data.product);
+    if (!prodRes.isValid) return prodRes;
+  }
+
+  // 6. Company check (optional; validate quality if provided)
+  if (data.company !== undefined && data.company.trim().length > 0) {
     const compRes = validateCompanyName(data.company);
     if (!compRes.isValid) return compRes;
   }
 
-  // 6. Address check
-  if (data.address !== undefined) {
+  // 7. Address check (optional; validate quality if provided)
+  if (data.address !== undefined && data.address.trim().length > 0) {
     const addrRes = validateDetailedText(data.address, 'Shipping Address', 8);
     if (!addrRes.isValid) return addrRes;
   }
 
-  // 7. Message check
-  if (data.message !== undefined) {
+  // 8. Message check (optional; validate quality if provided)
+  if (data.message !== undefined && data.message.trim().length > 0) {
     const msgRes = validateDetailedText(data.message, 'Inquiry Message', 6);
     if (!msgRes.isValid) return msgRes;
   }

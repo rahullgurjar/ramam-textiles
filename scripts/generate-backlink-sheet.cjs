@@ -117,7 +117,7 @@ const payloadsData = [
   ['Official Website URL', 'https://ramamtextiles.shop/'],
   ['Wholesale Portal URL', 'https://ramamtextiles.shop/wholesale'],
   ['Contact Email', 'ramamtextiles@gmail.com'],
-  ['Contact Phone / WhatsApp', '[To be updated: Please provide your official phone/WhatsApp number]'],
+  ['Contact Phone / WhatsApp', '+91 70143 05557 (https://wa.me/917014305557)'],
   ['Physical Workshop Address', '[To be updated: Please provide your exact street address & PIN code in Jaipur]'],
   ['Operating Hours', 'Monday – Saturday: 09:30 AM – 06:30 PM IST (GMT +5:30)'],
   ['Short Bio (50 Words - Directories)', 'Ramam Textiles is an authentic Jaipur artisan atelier specializing in luxury hand block prints, Bagru Dabu mud-resist, and natural botanical dyes. We craft premium quilted cotton duffle bags, toiletry kits, and export-grade pure mulmul and cambric fabrics by the meter for boutique designers and global wholesale partners worldwide. Contact: ramamtextiles@gmail.com'],
