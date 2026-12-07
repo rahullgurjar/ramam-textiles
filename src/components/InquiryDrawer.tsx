@@ -13,7 +13,8 @@ import {
   User, 
   ArrowRight, 
   ShieldCheck,
-  Sparkles
+  Sparkles,
+  AlertCircle
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { InstagramIcon } from './InstagramIcon';
@@ -42,6 +43,7 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
   const [countryCode, setCountryCode] = useState('+91');
   const [phone, setPhone] = useState('');
   const [notes, setNotes] = useState('');
+  const [formError, setFormError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [rfqSubmittedId, setRfqSubmittedId] = useState<string | null>(null);
 
@@ -63,18 +65,28 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
 
   const handleSubmitOfficialRfq = (e: React.FormEvent) => {
     e.preventDefault();
+    setFormError(null);
 
     const validation = validateComprehensiveLead({
       name: contactName,
       email,
-      phone: phone.trim() ? phone : undefined,
-      countryCode: phone.trim() ? countryCode : undefined,
+      phone,
+      countryCode,
       company: companyName,
       message: notes,
     });
 
     if (!validation.isValid) {
-      showToast(validation.error || 'Please provide genuine contact details.', 'error');
+      const err = validation.error || 'Please provide genuine contact details.';
+      setFormError(err);
+      showToast(err, 'error');
+      return;
+    }
+
+    if (!country.trim()) {
+      const err = 'Please select your destination country.';
+      setFormError(err);
+      showToast(err, 'error');
       return;
     }
 
@@ -86,7 +98,7 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
       name: contactName,
       company: companyName,
       email,
-      phone: phone.trim() ? `${countryCode} ${phone}` : 'N/A',
+      phone: `${countryCode} ${phone}`,
       country,
       notes,
       totalQuantity,
@@ -344,6 +356,13 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                     </span>
                   </div>
 
+                  {formError && (
+                    <div className="p-3 bg-red-50 border border-red-200 rounded-xl flex items-start gap-2 text-xs text-red-700">
+                      <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-red-600" />
+                      <span>{formError}</span>
+                    </div>
+                  )}
+
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     <div>
                       <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">
@@ -361,10 +380,11 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
 
                     <div>
                       <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">
-                        Company / Boutique Name
+                        Company / Boutique Name *
                       </label>
                       <input 
                         type="text" 
+                        required
                         value={companyName}
                         onChange={e => setCompanyName(e.target.value)}
                         placeholder="e.g. Silk &amp; Sand Studios"
@@ -402,17 +422,18 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                       countryCode={countryCode}
                       onPhoneChange={setPhone}
                       onCountryCodeChange={setCountryCode}
-                      required={false}
-                      label="WhatsApp / Phone Number (Optional - for quotation alerts)"
+                      required={true}
+                      label="WhatsApp / Phone Number (For quotation alerts) *"
                     />
                   </div>
 
                   <div>
                     <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">
-                      Specific Notes / Target Timeline
+                      Specific Notes / Target Timeline *
                     </label>
                     <textarea 
                       rows={2}
+                      required
                       value={notes}
                       onChange={e => setNotes(e.target.value)}
                       placeholder="Add specific color combinations, packaging instructions or target delivery dates..."

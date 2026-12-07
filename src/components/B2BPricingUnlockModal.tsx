@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { X, Lock, Unlock, ShieldCheck, Building2, Mail, Globe2, Sparkles, CheckCircle2, AlertTriangle } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { submitToGoogleSheet } from '../utils/googleScript';
-import { validateCompanyName, validateEmailAddress } from '../utils/formValidation';
+import { validateComprehensiveLead } from '../utils/formValidation';
 import { CountrySelect } from './CountrySelect';
 
 interface B2BPricingUnlockModalProps {
@@ -23,17 +23,19 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
   const handleUnlock = (e: React.FormEvent) => {
     e.preventDefault();
 
-    const compRes = validateCompanyName(companyName);
-    if (!compRes.isValid || !companyName.trim()) {
-      const err = compRes.error || 'Please enter your genuine company or boutique name.';
+    const validation = validateComprehensiveLead({
+      company: companyName,
+      email,
+    });
+    if (!validation.isValid) {
+      const err = validation.error || 'Please provide your genuine business details.';
       setFormError(err);
       showToast(err, 'error');
       return;
     }
 
-    const emailRes = validateEmailAddress(email);
-    if (!emailRes.isValid) {
-      const err = emailRes.error || 'Please provide your official business email.';
+    if (!buyerType.trim() || !country.trim()) {
+      const err = 'Please select both your business type and destination country.';
       setFormError(err);
       showToast(err, 'error');
       return;
@@ -159,9 +161,10 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
-                  Business Type
+                  Business Type *
                 </label>
                 <select
+                  required
                   value={buyerType}
                   onChange={(e) => setBuyerType(e.target.value)}
                   className="w-full px-3 py-2.5 bg-[#F5EDE1] rounded-xl border border-[#D4AF37]/35 text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"

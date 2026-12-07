@@ -38,8 +38,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
     const validation = validateComprehensiveLead({
       name,
       email,
-      phone: phone.trim() ? phone : undefined,
-      countryCode: phone.trim() ? countryCode : undefined,
+      phone,
+      countryCode,
       company,
       message,
       botHoneypot,
@@ -259,10 +259,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
 
                 <div>
                   <label className="block text-xs font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                    Company / Boutique Name
+                    Company / Boutique Name *
                   </label>
                   <input
                     type="text"
+                    required
                     placeholder="e.g. Atelier Jaipur Paris"
                     value={company}
                     onChange={e => setCompany(e.target.value)}
@@ -299,17 +300,18 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                     countryCode={countryCode}
                     onPhoneChange={setPhone}
                     onCountryCodeChange={setCountryCode}
-                    required={false}
-                    label="WhatsApp / Phone Number (For video catalog proofs)"
+                    required={true}
+                    label="WhatsApp / Phone Number (For video catalog proofs) *"
                   />
                 </div>
               </div>
 
               <div>
                 <label className="block text-xs font-royal-title uppercase tracking-wider text-[#241A16] font-bold mb-1">
-                  Inquiry Purpose
+                  Inquiry Purpose *
                 </label>
                 <select
+                  required
                   value={inquiryType}
                   onChange={e => setInquiryType(e.target.value)}
                   className="w-full px-3.5 py-2.5 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"

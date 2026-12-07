@@ -260,7 +260,13 @@ export function validatePhoneNumber(phone: string, countryCode = ''): Validation
  */
 export function validateCompanyName(company: string): ValidationResult {
   const trimmed = (company || '').trim();
-  if (!trimmed) return { isValid: true }; // Company is often optional
+  if (!trimmed) {
+    return { isValid: false, error: 'Please enter your company, boutique, or brand name.', field: 'company' };
+  }
+
+  if (trimmed.length < 2) {
+    return { isValid: false, error: 'Company or brand name must be at least 2 characters.', field: 'company' };
+  }
 
   if (trimmed.length > 80) {
     return { isValid: false, error: 'Company name is unusually long.', field: 'company' };
@@ -350,7 +356,7 @@ export function validateComprehensiveLead(data: {
   }
 
   // 5. Company check
-  if (data.company !== undefined && data.company.trim().length > 0) {
+  if (data.company !== undefined) {
     const compRes = validateCompanyName(data.company);
     if (!compRes.isValid) return compRes;
   }
@@ -362,7 +368,7 @@ export function validateComprehensiveLead(data: {
   }
 
   // 7. Message check
-  if (data.message !== undefined && data.message.trim().length > 0) {
+  if (data.message !== undefined) {
     const msgRes = validateDetailedText(data.message, 'Inquiry Message', 6);
     if (!msgRes.isValid) return msgRes;
   }

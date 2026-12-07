@@ -39,11 +39,10 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
     const validation = validateComprehensiveLead({
       name,
       email,
-      phone: phone.trim() ? phone : undefined,
-      countryCode: phone.trim() ? countryCode : undefined,
+      phone,
+      countryCode,
       company,
       address,
-      message: notes,
     });
 
     if (!validation.isValid) {
@@ -63,9 +62,9 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
     submitToGoogleSheet({
       formType: 'Fabric Swatch Booklet Request',
       name,
-      company: company || 'N/A',
+      company,
       email,
-      phone: phone.trim() ? `${countryCode} ${phone}` : 'N/A',
+      phone: `${countryCode} ${phone}`,
       country,
       address,
       targetVolume,
@@ -299,9 +298,10 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
 
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-[#241A16] mb-1 font-royal-title">
-                      Target Order Volume
+                      Target Order Volume *
                     </label>
                     <select
+                      required
                       value={targetVolume}
                       onChange={e => setTargetVolume(e.target.value)}
                       className="w-full px-3.5 py-2.5 bg-[#FAF5EE] border border-[#D4AF37]/35 rounded-xl text-xs focus:outline-none focus:border-[#9B332C] text-[#241A16]"
