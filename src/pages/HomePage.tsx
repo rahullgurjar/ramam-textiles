@@ -81,16 +81,15 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
 
             {/* Right Column: Clean Artisan Card */}
             <div className="lg:col-span-6 xl:col-span-5">
-              <div className="relative bg-[#FAF0EB] rounded-[36px] p-5 sm:p-7 border border-[#E8CECA] shadow-xl overflow-hidden">
+              <div className="relative bg-[#FAF0EB] rounded-[28px] sm:rounded-[36px] p-4 sm:p-7 border border-[#E8CECA] shadow-xl overflow-hidden">
                 
-                {/* Clean Top-Left Tag */}
-                <div className="absolute top-6 left-6 z-20 bg-[#FAF5EE]/95 backdrop-blur-md px-4 py-1.5 rounded-full shadow-md border border-[#D4AF37]/40 flex items-center gap-2 text-xs font-bold text-[#241A16]">
-                  <span className="font-royal-title tracking-wider text-[11px]">Artisan Kantha Quilting</span>
-                </div>
+                {/* Top Tags Container (Responsive wrap so tags never collide on 320px screens) */}
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-0 sm:absolute sm:top-5 sm:inset-x-5 z-20 pointer-events-none">
+                  <div className="bg-[#FAF5EE]/95 backdrop-blur-md px-3 sm:px-4 py-1.5 rounded-full shadow-md border border-[#D4AF37]/40 flex items-center gap-1.5 text-xs font-bold text-[#241A16]">
+                    <span className="font-royal-title tracking-wider text-[10px] sm:text-[11px]">Artisan Kantha Quilting</span>
+                  </div>
 
-                {/* Static Professional Badge */}
-                <div className="absolute top-5 right-5 z-20">
-                  <div className="px-3.5 py-1.5 rounded-full bg-[#9B332C] text-white flex items-center gap-1.5 shadow-md border border-[#D4AF37]/40 text-[10px] font-bold uppercase tracking-wider font-royal-title">
+                  <div className="px-3 sm:px-3.5 py-1.5 rounded-full bg-[#9B332C] text-white flex items-center gap-1.5 shadow-md border border-[#D4AF37]/40 text-[10px] font-bold uppercase tracking-wider font-royal-title">
                     <span>100% Handblock Cotton</span>
                   </div>
                 </div>
@@ -555,7 +554,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             <button
               onMouseEnter={() => import('./ShopPage')}
               onClick={() => onNavigate('/shop')}
-              className="pill-btn-rose inline-flex items-center gap-3 px-8 py-4 text-xs uppercase tracking-wider rounded-full shadow-xl"
+              className="pill-btn-rose inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-8 py-4 text-xs uppercase tracking-wider rounded-full shadow-xl w-full sm:w-auto text-center"
             >
               <span>Explore Complete Jaipur Wholesale Catalog ({PRODUCTS.length} SKUs)</span>
               <ArrowRight className="w-4 h-4" />

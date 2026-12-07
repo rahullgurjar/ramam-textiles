@@ -55,24 +55,24 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({
       <div className="absolute inset-0" onClick={onClose} />
 
       {/* Modal Dialog Card */}
-      <div className="relative z-10 flex h-[92vh] max-h-[820px] w-full max-w-4xl flex-col overflow-hidden rounded-[32px] bg-[#FAF5EE] border border-[#D4AF37]/40 shadow-2xl font-royal-body">
+      <div className="relative z-10 flex h-[92vh] max-h-[820px] w-full max-w-4xl flex-col overflow-hidden rounded-2xl sm:rounded-[32px] bg-[#FAF5EE] border border-[#D4AF37]/40 shadow-2xl font-royal-body">
         
         {/* Modal Top Header */}
-        <div className="flex items-center justify-between border-b border-[#D4AF37]/35 bg-[#FAF0EB] text-[#241A16] px-6 py-4.5">
-          <div className="flex items-center gap-3">
-            <div className="grid h-10 w-10 place-items-center rounded-2xl bg-[#9B332C] text-white shadow-sm">
+        <div className="flex items-start sm:items-center justify-between gap-3 border-b border-[#D4AF37]/35 bg-[#FAF0EB] text-[#241A16] px-4 sm:px-6 py-4">
+          <div className="flex items-start sm:items-center gap-3 min-w-0">
+            <div className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-[#9B332C] text-white shadow-sm">
               <ShieldCheck className="w-5 h-5 text-white" />
             </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <h2 id="policy-modal-title" className="font-playfair text-xl sm:text-2xl font-bold text-[#241A16]">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <h2 id="policy-modal-title" className="font-playfair text-lg sm:text-2xl font-bold text-[#241A16]">
                   Ramam Textiles Jaipur
                 </h2>
                 <span className="rounded-full bg-[#FAF0EB] text-[#9B332C] border border-[#EACAC0] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider font-royal-title">
                   Official Store Policies
                 </span>
               </div>
-              <p className="text-xs text-stone-600">
+              <p className="text-xs text-stone-600 mt-0.5">
                 Direct artisan textile atelier &amp; export desk • Jaipur, Rajasthan 302020
               </p>
             </div>
@@ -81,7 +81,7 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="grid h-9 w-9 place-items-center rounded-full bg-[#FAF0EB] border border-[#EACAC0] text-[#9B332C] transition-colors hover:bg-[#9B332C] hover:text-white cursor-pointer"
+            className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#FAF0EB] border border-[#EACAC0] text-[#9B332C] transition-colors hover:bg-[#9B332C] hover:text-white cursor-pointer"
             aria-label="Close modal"
           >
             <X className="w-4 h-4" />
@@ -89,7 +89,7 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({
         </div>
 
         {/* Tab Selection Bar */}
-        <div className="flex border-b border-[#D4AF37]/25 bg-[#FAF0EB] px-6 overflow-x-auto scrollbar-none gap-2 py-2.5">
+        <div className="flex border-b border-[#D4AF37]/25 bg-[#FAF0EB] px-4 sm:px-6 overflow-x-auto scrollbar-none gap-2 py-2.5">
           {TABS.map(tab => {
             const Icon = tab.icon;
             const isActive = activeTab === tab.id;

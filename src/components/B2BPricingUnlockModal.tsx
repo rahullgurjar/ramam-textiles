@@ -62,14 +62,15 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
       role="dialog"
       aria-modal="true"
       aria-labelledby="b2b-pricing-modal-title"
-      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 p-4 flex items-center justify-center animate-fade-in"
+      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 p-3 sm:p-4 flex items-center justify-center animate-fade-in"
     >
-      <div className="w-full max-w-lg bg-[#FAF5EE] rounded-3xl shadow-2xl border border-[#D4AF37]/50 overflow-hidden text-[#241A16]">
+      <div className="w-full max-w-lg bg-[#FAF5EE] rounded-2xl sm:rounded-3xl shadow-2xl border border-[#D4AF37]/50 overflow-hidden text-[#241A16] max-h-[92vh] flex flex-col">
         {/* Header */}
-        <div className="bg-[#FAF0EB] text-[#241A16] p-6 relative border-b border-[#D4AF37]/35 shadow-sm">
+        <div className="bg-[#FAF0EB] text-[#241A16] p-5 sm:p-6 pr-12 relative border-b border-[#D4AF37]/35 shadow-sm shrink-0">
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 p-2 text-stone-600 hover:text-white rounded-full hover:bg-[#9B332C] transition-colors"
+            aria-label="Close wholesale modal"
+            className="absolute top-4 right-4 min-w-[40px] min-h-[40px] flex items-center justify-center text-stone-600 hover:text-white rounded-full hover:bg-[#9B332C] transition-colors"
           >
             <X className="w-5 h-5" />
           </button>
@@ -89,7 +90,7 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
 
         {/* Body */}
         {isB2BPriceUnlocked ? (
-          <div className="p-6 text-center space-y-4">
+          <div className="p-5 sm:p-6 text-center space-y-4 overflow-y-auto flex-1">
             <div className="w-16 h-16 bg-[#FAF0EB] border border-[#EACAC0] text-[#9B332C] rounded-full flex items-center justify-center mx-auto shadow-md">
               <CheckCircle2 className="w-9 h-9 text-[#9B332C]" />
             </div>
@@ -108,7 +109,7 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
             </div>
           </div>
         ) : (
-          <form onSubmit={handleUnlock} className="p-6 space-y-4 font-royal-body">
+          <form onSubmit={handleUnlock} className="p-5 sm:p-6 space-y-4 font-royal-body overflow-y-auto flex-1">
             {formError && (
               <div className="p-3 bg-red-50 border border-red-300 rounded-xl text-xs text-red-800 flex items-start gap-2">
                 <AlertTriangle className="w-4 h-4 text-red-600 shrink-0 mt-0.5" />

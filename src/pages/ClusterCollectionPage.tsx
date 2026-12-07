@@ -77,7 +77,7 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12 font-royal-body">
       {/* 1. Breadcrumb Navigation */}
-      <nav aria-label="Breadcrumb" className="text-xs text-stone-500 flex items-center gap-2 font-royal-title">
+      <nav aria-label="Breadcrumb" className="text-xs text-stone-500 flex flex-wrap items-center gap-1.5 sm:gap-2 font-royal-title">
         <button 
           onClick={() => onNavigate('/')} 
           className="hover:text-[#9B332C] transition-colors uppercase tracking-wider font-semibold"
@@ -248,7 +248,7 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
             </div>
 
             {/* Keyword Live Search Bar */}
-            <div className="relative min-w-[260px] sm:min-w-[320px]">
+            <div className="relative w-full md:w-auto md:min-w-[300px]">
               <Search className="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
                 type="text"

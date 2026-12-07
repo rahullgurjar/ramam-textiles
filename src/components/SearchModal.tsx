@@ -55,12 +55,12 @@ export const SearchModal: React.FC<{ onNavigate: (path: string) => void }> = ({ 
       role="dialog"
       aria-modal="true"
       aria-label="Search Catalog Modal"
-      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 p-4 sm:p-6 md:p-12 animate-fade-in flex items-start justify-center font-royal-body"
+      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 p-2.5 sm:p-6 md:p-12 animate-fade-in flex items-start justify-center font-royal-body"
     >
-      <div className="w-full max-w-3xl bg-[#FAF5EE] rounded-3xl shadow-2xl border border-[#D4AF37]/45 overflow-hidden flex flex-col max-h-[85vh]">
+      <div className="w-full max-w-3xl bg-[#FAF5EE] rounded-2xl sm:rounded-3xl shadow-2xl border border-[#D4AF37]/45 overflow-hidden flex flex-col max-h-[90vh]">
         
         {/* Search Input Bar */}
-        <div className="p-4 sm:p-5 bg-[#FAF5EE] border-b border-[#D4AF37]/30 flex items-center gap-3">
+        <div className="p-3.5 sm:p-5 bg-[#FAF5EE] border-b border-[#D4AF37]/30 flex items-center gap-2.5 sm:gap-3">
           <Search className="w-5 h-5 text-[#9B332C] shrink-0" />
           <input 
             ref={inputRef}
@@ -68,19 +68,21 @@ export const SearchModal: React.FC<{ onNavigate: (path: string) => void }> = ({ 
             value={searchQuery}
             onChange={e => setSearchQuery(e.target.value)}
             placeholder="Search Jaipur hand block prints, quilted duffles, vanity cases, SKUs..."
-            className="w-full bg-transparent border-none outline-none text-sm sm:text-base font-medium text-[#241A16] placeholder:text-stone-500"
+            className="flex-1 min-w-0 bg-transparent border-none outline-none text-sm sm:text-base font-medium text-[#241A16] placeholder:text-stone-500"
           />
           {searchQuery && (
             <button 
               onClick={() => setSearchQuery('')}
-              className="text-stone-500 hover:text-[#241A16] p-1"
+              aria-label="Clear search query"
+              className="text-stone-500 hover:text-[#241A16] min-w-[36px] min-h-[36px] flex items-center justify-center rounded-full"
             >
               <X className="w-4 h-4" />
             </button>
           )}
           <button 
             onClick={closeSearch}
-            className="p-1.5 rounded-full hover:bg-[#FAF0EB] text-stone-600 hover:text-[#241A16] transition-colors"
+            aria-label="Close search modal"
+            className="min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full hover:bg-[#FAF0EB] text-stone-600 hover:text-[#241A16] transition-colors shrink-0"
           >
             <X className="w-5 h-5" />
           </button>

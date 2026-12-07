@@ -88,10 +88,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
   );
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12 font-royal-body pb-24 lg:pb-12">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-10 sm:space-y-12 font-royal-body pb-20 md:pb-24 lg:pb-12">
       
       {/* Breadcrumb Navigation */}
-      <nav className="flex items-center gap-2 text-xs text-stone-500 tracking-wider">
+      <nav className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs text-stone-500 tracking-wider">
         <button 
           onClick={() => { onNavigate('/'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
           className="hover:text-[#C8376B] hover:underline transition-colors"
@@ -113,7 +113,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
           {product.category}
         </button>
         <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-        <span className="text-[#1F1612] font-bold truncate max-w-xs">{product.name}</span>
+        <span className="text-[#1F1612] font-bold truncate max-w-[160px] sm:max-w-xs">{product.name}</span>
       </nav>
 
       {/* Main Product Showcase Section */}
@@ -189,7 +189,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
             </div>
 
             {/* Bottom SKU and Provenance Bar */}
-            <div className="absolute bottom-4 left-4 right-4 bg-[#FAF5EE]/95 backdrop-blur-md text-[#241A16] p-3.5 rounded-2xl flex items-center justify-between text-xs border border-[#D4AF37]/45 shadow-lg">
+            <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 bg-[#FAF5EE]/95 backdrop-blur-md text-[#241A16] p-3 sm:p-3.5 rounded-2xl flex flex-wrap items-center justify-between gap-2 text-xs border border-[#D4AF37]/45 shadow-lg">
               <div className="flex items-center gap-2 font-mono">
                 <span className="text-[#9B332C] font-royal-title font-bold">SKU:</span>
                 <span className="font-semibold text-[#241A16]">{product.sku}</span>
@@ -738,23 +738,23 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
         </div>
       )}
 
-      {/* Sticky Mobile Bottom Action Bar */}
-      <div className="lg:hidden fixed bottom-0 inset-x-0 bg-[#FAF5EE]/95 backdrop-blur-md border-t border-[#D4AF37]/35 p-3 z-40 shadow-lg flex items-center gap-2">
+      {/* Sticky Mobile Bottom Action Bar (positioned cleanly above MobileBottomBar on phones) */}
+      <div className="lg:hidden fixed bottom-[calc(4.15rem+env(safe-area-inset-bottom))] md:bottom-0 inset-x-0 bg-[#FAF5EE]/95 backdrop-blur-md border-t border-[#D4AF37]/35 px-3 py-2.5 md:pb-[max(0.75rem,env(safe-area-inset-bottom))] z-30 shadow-lg flex items-center gap-2">
         <a
           href="https://www.instagram.com/ramamtextiles"
           target="_blank"
           rel="noopener noreferrer"
-          className="p-3 rounded-full bg-[#9B332C] text-white shrink-0 shadow flex items-center justify-center hover:scale-105 transition-all"
+          className="min-w-[44px] min-h-[44px] p-2.5 rounded-full bg-[#9B332C] text-white shrink-0 shadow flex items-center justify-center hover:scale-105 transition-all touch-manipulation"
           title="Instagram Direct Inquiry"
         >
           <InstagramIcon className="w-4 h-4 text-white" />
         </a>
         <button
           onClick={handleAddToBasket}
-          className="flex-1 pill-btn-rani py-3 text-xs font-bold uppercase rounded-full shadow-md flex items-center justify-center gap-1.5"
+          className="flex-1 min-h-[44px] pill-btn-rani py-2.5 px-3 text-xs font-bold uppercase rounded-full shadow-md flex items-center justify-center gap-1.5 touch-manipulation"
         >
-          <Package className="w-4 h-4" />
-          <span>Add to RFQ ({formatPrice(currentUnitPrice)})</span>
+          <Package className="w-4 h-4 shrink-0" />
+          <span className="truncate">Add to RFQ ({formatPrice(currentUnitPrice)})</span>
         </button>
       </div>
 

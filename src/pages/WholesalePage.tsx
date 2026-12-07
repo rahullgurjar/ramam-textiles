@@ -101,10 +101,10 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
             Direct-from-source artisan wholesale pricing for boutiques, department stores, and international fashion brands. Low MOQs from 25 pieces, certified colorfast pure cotton, and reliable worldwide logistics.
           </p>
 
-          <div className="flex flex-wrap gap-3.5 pt-2">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3.5 pt-2">
             <button
               onClick={() => { onNavigate('/shop'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-              className="pill-btn-rose inline-flex items-center gap-2 shadow-xl px-7 py-3.5 text-xs font-bold uppercase rounded-full"
+              className="pill-btn-rose inline-flex items-center justify-center gap-2 shadow-xl px-7 py-3.5 text-xs font-bold uppercase rounded-full w-full sm:w-auto"
             >
               <span>Explore Wholesale Ready Catalog</span>
               <ArrowRight className="w-4 h-4" />
@@ -114,7 +114,7 @@ export const WholesalePage: React.FC<WholesalePageProps> = ({ onNavigate }) => {
               href="https://www.instagram.com/ramamtextiles"
               target="_blank"
               rel="noopener noreferrer"
-              className="pill-btn-outline inline-flex items-center gap-2 px-6 py-3.5 text-xs font-bold uppercase rounded-full bg-[#FAF5EE] text-[#241A16] border border-[#D4AF37]/45"
+              className="pill-btn-outline inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs font-bold uppercase rounded-full bg-[#FAF5EE] text-[#241A16] border border-[#D4AF37]/45 w-full sm:w-auto"
             >
               <InstagramIcon className="w-4 h-4 text-[#9B332C]" />
               <span>DM on Instagram @ramamtextiles</span>

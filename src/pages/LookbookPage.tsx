@@ -45,7 +45,7 @@ export const LookbookPage: React.FC<LookbookPageProps> = ({ onNavigate }) => {
       </div>
 
       {/* Season Filters */}
-      <div className="flex items-center justify-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+      <div className="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-2 scrollbar-none">
         {seasons.map((s, sIdx) => {
           const isSelected = selectedSeason === s;
           const activeBg = 
@@ -59,7 +59,7 @@ export const LookbookPage: React.FC<LookbookPageProps> = ({ onNavigate }) => {
             <button
               key={s}
               onClick={() => setSelectedSeason(s)}
-              className={`px-4 py-2 rounded-full text-xs font-royal-title font-bold uppercase tracking-wider transition-all whitespace-nowrap shadow-sm ${
+              className={`px-4 py-2.5 min-h-[40px] shrink-0 rounded-full text-xs font-royal-title font-bold uppercase tracking-wider transition-all whitespace-nowrap shadow-sm ${
                 isSelected
                   ? `${activeBg} shadow-md`
                   : 'bg-[#FAF5EE] text-[#241A16] hover:bg-[#F5EDE1] border border-[#D4AF37]/35'

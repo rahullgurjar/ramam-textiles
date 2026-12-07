@@ -47,21 +47,21 @@ export const TrackOrderPage: React.FC = () => {
       </div>
 
       {/* Search Input Box */}
-      <form onSubmit={handleSearch} className="max-w-xl mx-auto flex gap-2">
-        <div className="relative flex-1">
-          <Package className="w-4 h-4 absolute left-4 top-4 text-[#9B332C]" />
+      <form onSubmit={handleSearch} className="max-w-xl mx-auto flex flex-col sm:flex-row gap-2.5">
+        <div className="relative flex-1 min-w-0">
+          <Package className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-[#9B332C]" />
           <input
             type="text"
             required
             placeholder="Enter Order # or Tracking Code (e.g. RAMAM-2026-8941)"
             value={trackingNumber}
             onChange={e => setTrackingNumber(e.target.value)}
-            className="w-full pl-11 pr-3 py-3.5 bg-[#FAF5EE] border border-[#D4AF37]/35 rounded-2xl text-xs text-[#241A16] font-royal-body focus:outline-none focus:border-[#9B332C] shadow-sm"
+            className="w-full min-h-[44px] pl-11 pr-3 py-3.5 bg-[#FAF5EE] border border-[#D4AF37]/35 rounded-2xl text-xs text-[#241A16] font-royal-body focus:outline-none focus:border-[#9B332C] shadow-sm"
           />
         </div>
         <button
           type="submit"
-          className="pill-btn-rani px-7 py-3 text-xs font-bold uppercase tracking-wider rounded-2xl shadow-md flex items-center gap-2 cursor-pointer"
+          className="pill-btn-rani min-h-[44px] px-7 py-3 text-xs font-bold uppercase tracking-wider rounded-2xl shadow-md flex items-center justify-center gap-2 cursor-pointer w-full sm:w-auto"
         >
           <Search className="w-4 h-4" />
           <span>Track</span>

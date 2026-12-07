@@ -70,8 +70,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
       </div>
 
       {/* Instagram Studio Showcase Card */}
-      <div className="bg-[#FAF0EB] text-[#241A16] p-8 sm:p-12 rounded-[32px] border border-[#D4AF37]/40 flex flex-col md:flex-row items-center justify-between gap-8 shadow-sm relative overflow-hidden">
-        <div className="space-y-3 max-w-xl relative z-10">
+      <div className="bg-[#FAF0EB] text-[#241A16] p-6 sm:p-12 rounded-[28px] sm:rounded-[32px] border border-[#D4AF37]/40 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 shadow-sm relative overflow-hidden">
+        <div className="space-y-3 max-w-xl relative z-10 text-center md:text-left">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FAF0EB] border border-[#EACAC0] text-[#9B332C] text-xs font-royal-title font-bold uppercase tracking-wider">
             <InstagramIcon className="w-3.5 h-3.5 text-[#9B332C]" />
             <span>Artisan Studio Stories</span>
@@ -88,7 +88,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           href="https://www.instagram.com/ramamtextiles"
           target="_blank"
           rel="noopener noreferrer"
-          className="pill-btn-rani px-7 py-3.5 text-xs font-bold uppercase tracking-widest whitespace-nowrap shadow-md flex items-center gap-2 relative z-10"
+          className="pill-btn-rani px-7 py-3.5 text-xs font-bold uppercase tracking-widest w-full md:w-auto justify-center shadow-md flex items-center gap-2 relative z-10"
         >
           <InstagramIcon className="w-4 h-4 text-white" />
           <span>Follow @ramamtextiles</span>
@@ -97,9 +97,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
       </div>
 
       {/* Jaipur Presence */}
-      <div className="bg-[#FAF5EE] p-8 sm:p-12 rounded-[32px] border border-[#D4AF37]/35 flex flex-col md:flex-row items-center justify-between gap-8 shadow-sm">
-        <div className="space-y-3 max-w-xl">
-          <div className="flex items-center gap-2 text-xs font-royal-title font-bold uppercase tracking-widest text-[#9B332C]">
+      <div className="bg-[#FAF5EE] p-6 sm:p-12 rounded-[28px] sm:rounded-[32px] border border-[#D4AF37]/35 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 shadow-sm">
+        <div className="space-y-3 max-w-xl text-center md:text-left">
+          <div className="inline-flex md:flex items-center justify-center md:justify-start gap-2 text-xs font-royal-title font-bold uppercase tracking-widest text-[#9B332C]">
             <MapPin className="w-4 h-4 text-[#9B332C]" />
             <span>Jaipur Studio &amp; Manufacturing Units</span>
           </div>
@@ -113,7 +113,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
         <button
           onClick={() => { onNavigate('/contact'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-          className="pill-btn-rani px-8 py-3.5 text-xs font-bold uppercase tracking-widest whitespace-nowrap shadow-md"
+          className="pill-btn-rani px-8 py-3.5 text-xs font-bold uppercase tracking-widest w-full md:w-auto justify-center flex items-center shadow-md"
         >
           Schedule Studio Visit
         </button>

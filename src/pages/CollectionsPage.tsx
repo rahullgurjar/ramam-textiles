@@ -134,7 +134,7 @@ export const CollectionsPage: React.FC<CollectionsPageProps> = ({ onNavigate }) 
                     />
                   </picture>
                   <div className="absolute inset-0 bg-gradient-to-t from-[#6B2824]/80 via-transparent to-transparent opacity-65" />
-                  <div className="absolute bottom-4 left-4 text-[#241A16] font-royal-title text-xs uppercase tracking-widest bg-[#FAF5EE]/95 backdrop-blur-md border border-[#D4AF37]/50 px-3.5 py-1.5 rounded-full shadow-md font-bold">
+                  <div className="absolute bottom-3 left-3 right-3 sm:right-auto sm:bottom-4 sm:left-4 text-[#241A16] font-royal-title text-[11px] sm:text-xs uppercase tracking-widest bg-[#FAF5EE]/95 backdrop-blur-md border border-[#D4AF37]/50 px-3.5 py-1.5 rounded-2xl sm:rounded-full shadow-md font-bold">
                     {collection.tagline}
                   </div>
                 </div>

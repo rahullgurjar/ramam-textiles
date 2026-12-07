@@ -413,11 +413,11 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
 
       {/* Mobile Filters Slide-over Modal */}
       {isMobileFilterOpen && (
-        <div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 p-4 flex items-end sm:items-center justify-center animate-fade-in lg:hidden">
-          <div className="w-full max-w-md bg-[#FAF5EE] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-[#D4AF37]/40 max-h-[85vh] overflow-y-auto p-6 space-y-6 text-[#1F1612]">
+        <div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 p-0 sm:p-4 flex items-end sm:items-center justify-center animate-fade-in lg:hidden">
+          <div className="w-full max-w-md bg-[#FAF5EE] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-[#D4AF37]/40 max-h-[88vh] overflow-y-auto p-5 sm:p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] space-y-5 text-[#1F1612]">
             <div className="flex items-center justify-between pb-4 border-b border-[#D4AF37]/30">
               <h3 className="font-playfair text-lg font-bold text-[#1F1612]">Filter Products</h3>
-              <button onClick={() => setIsMobileFilterOpen(false)} className="p-2 text-stone-500 hover:text-[#1F1612]">
+              <button onClick={() => setIsMobileFilterOpen(false)} aria-label="Close filters" className="min-w-[40px] min-h-[40px] flex items-center justify-center text-stone-500 hover:text-[#1F1612] rounded-full">
                 <X className="w-5 h-5" />
               </button>
             </div>

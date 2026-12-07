@@ -66,10 +66,10 @@ export const CustomManufacturingPage: React.FC<CustomManufacturingPageProps> = (
             From custom wooden block carving to full-scale garment manufacturing, we partner with emerging fashion labels, luxury boutiques, and global retailers. Low minimums, certified eco dyes, and reliable turnaround.
           </p>
 
-          <div className="flex flex-wrap gap-4 pt-2">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3.5 pt-2">
             <a
               href="#wizard"
-              className="pill-btn-rani inline-flex items-center gap-2 shadow-md px-7 py-3.5 text-xs font-bold uppercase rounded-full"
+              className="pill-btn-rani inline-flex items-center justify-center gap-2 shadow-md px-7 py-3.5 text-xs font-bold uppercase rounded-full w-full sm:w-auto"
             >
               <span>Build Your Custom Brief</span>
               <ArrowRight className="w-4 h-4" />
@@ -80,7 +80,7 @@ export const CustomManufacturingPage: React.FC<CustomManufacturingPageProps> = (
                 onNavigate('/contact');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="pill-btn-outline inline-flex items-center gap-2 px-7 py-3.5 text-xs font-bold uppercase rounded-full bg-[#FAF5EE] text-[#241A16] border border-[#D4AF37]/45"
+              className="pill-btn-outline inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-bold uppercase rounded-full bg-[#FAF5EE] text-[#241A16] border border-[#D4AF37]/45 w-full sm:w-auto"
             >
               <span>Contact Merchandising Desk</span>
             </button>
@@ -109,7 +109,7 @@ export const CustomManufacturingPage: React.FC<CustomManufacturingPageProps> = (
       </div>
 
       {/* Interactive Wizard Section */}
-      <div id="wizard" className="bg-[#FAF0EB] text-[#241A16] p-8 sm:p-12 rounded-[32px] border border-[#D4AF37]/40 shadow-sm relative overflow-hidden">
+      <div id="wizard" className="bg-[#FAF0EB] text-[#241A16] p-5 sm:p-12 rounded-[28px] sm:rounded-[32px] border border-[#D4AF37]/40 shadow-sm relative overflow-hidden">
         <div className="absolute inset-0 bg-jaipur-jaali opacity-30 pointer-events-none" />
         <div className="max-w-4xl mx-auto relative z-10 space-y-6">
           <div className="text-center space-y-2">

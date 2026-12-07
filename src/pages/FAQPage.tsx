@@ -67,12 +67,12 @@ export const FAQPage: React.FC<FAQPageProps> = ({ onNavigate }) => {
       </div>
 
       {/* Category Filter Pills */}
-      <div className="flex items-center justify-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+      <div className="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-2 scrollbar-none">
         {categories.map(cat => (
           <button
             key={cat}
             onClick={() => setSelectedCategory(cat)}
-            className={`pill-nav-btn text-xs ${
+            className={`pill-nav-btn shrink-0 text-xs ${
               selectedCategory === cat
                 ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
                 : ''
@@ -127,7 +127,7 @@ export const FAQPage: React.FC<FAQPageProps> = ({ onNavigate }) => {
           href="https://www.instagram.com/ramamtextiles"
           target="_blank"
           rel="noopener noreferrer"
-          className="pill-btn-rani px-7 py-3.5 text-xs font-bold uppercase tracking-wider rounded-full shadow-md whitespace-nowrap flex items-center gap-2 relative z-10"
+          className="pill-btn-rani px-7 py-3.5 text-xs font-bold uppercase tracking-wider rounded-full shadow-md w-full sm:w-auto justify-center flex items-center gap-2 relative z-10"
         >
           <InstagramIcon className="w-4 h-4 text-white" />
           <span>DM @ramamtextiles</span>

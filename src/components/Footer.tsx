@@ -248,7 +248,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
                 </div>
               ) : (
                 <div>
-                  <form onSubmit={handleCatalogSubscribe} className="flex gap-2">
+                  <form onSubmit={handleCatalogSubscribe} className="flex flex-col sm:flex-row gap-2">
                     <input 
                       type="email" 
                       value={catalogEmail}
@@ -257,12 +257,12 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
                         if (catalogError) setCatalogError('');
                       }}
                       placeholder="Enter your business email..."
-                      className={`flex-1 px-4 py-2 bg-white border ${catalogError ? 'border-red-500' : 'border-[#D4AF37]/40'} rounded-full text-xs text-[#241A16] placeholder-stone-400 focus:outline-none focus:border-[#9B332C]`}
+                      className={`flex-1 min-w-0 min-h-[42px] px-4 py-2 bg-white border ${catalogError ? 'border-red-500' : 'border-[#D4AF37]/40'} rounded-full text-xs text-[#241A16] placeholder-stone-400 focus:outline-none focus:border-[#9B332C]`}
                       required
                     />
                     <button 
                       type="submit"
-                      className="pill-btn-rani px-4 py-2 text-xs font-bold uppercase rounded-full shrink-0 shadow-md"
+                      className="pill-btn-rani min-h-[42px] px-5 py-2 text-xs font-bold uppercase rounded-full shrink-0 shadow-md w-full sm:w-auto justify-center"
                     >
                       Send PDF
                     </button>
