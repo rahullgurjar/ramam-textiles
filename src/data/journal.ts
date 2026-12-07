@@ -2,6 +2,113 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "thread-count-myth-cotton-fabric-truth",
+    slug: "thread-count-myth-cotton-fabric-truth",
+    title: "Understanding Thread Count: Why 300 TC is Not Always Better than 60 TC",
+    category: "Fabric Sourcing",
+    readTime: "8 min read",
+    publishedDate: "December 7, 2026",
+    excerpt: "Expose multi-ply thread count inflation in textile sourcing: single-ply 60s cotton breathability, yarn staple length, and true weave density specs.",
+    coverImage: "/products/tote-sanganeri-ruffle-lifestyle.jpg",
+    author: {
+      name: "Weave & Yarn Testing Lab",
+      role: "Quality Control Lead at Ramam Textiles",
+      bio: "Conducting pick-glass reed-pick inspections, yarn strength tests, and fiber staple audits across Jaipur mill and handloom lots."
+    },
+    contentSections: [
+      {
+            heading: "How Marketing Invented Inflated Four-Digit Thread Counts",
+            subheading: "Counting Twisted Plies Twice to Manipulate Buyer Perception",
+            body: "For decades, big-box retail trained consumers to believe higher thread counts guarantee finer, longer-lasting cotton.\n\nOn a standard physical weaving loom, only roughly 200 to 300 single-ply fine yarns fit side by side per square inch comfortably.\n\nTo advertise 600 TC or 1000 TC sheets cheaply, mills twist cheap short fibers into multi-ply cords and count each twisted strand separately."
+      },
+      {
+            heading: "1. Single-Ply Long Staple vs Multi-Ply Inflated Counts",
+            subheading: "Why Heavy Multi-Ply Twists Block Airflow and Pill Fast",
+            body: "Twisting three brittle short-staple strands together artificially triples the declared thread count while producing a stiff, heavy, heat-trapping board.\n\nConversely, a genuine single-ply 60s x 60s Jaipur cotton cambric (around 160–180 total TC) drapes fluidly, breathes effortlessly in summer heat, and softens every wash.\n\nShort-staple multi-ply yarns also fray and pill rapidly along high-friction collar and tote strap seams."
+      },
+      {
+            heading: "2. Reading Real Yarn Count (Ne) and Reed-Pick Density",
+            subheading: "Decoding 60s x 60s / 92 x 88 Specifications Like an Apparel Buyer",
+            body: "Professional fashion buyers rarely ask for \"Thread Count\" when sourcing wholesale apparel yardage or quilted bags.\n\nInstead, factories quote Yarn Fineness (Ne count like 40s, 60s, or 80s) paired with Reed x Pick density per inch.",
+            bullets: [
+                  "60s x 60s Mulmul (72x64 Reed-Pick): Cloud-soft voile ideal for summer linings, scarves, and airy resort dresses",
+                  "60s x 60s Cambric (92x88 Reed-Pick): Balanced opaque shirting crisp enough for fine block-print registration",
+                  "20s x 20s Canvas (60x56 Reed-Pick): Rugged, thick single/double yarn base ideal for structured tote and duffle shells"
+            ]
+      },
+      {
+            heading: "3. Match Yarn Fineness to Print Block Relief Depth",
+            subheading: "Why Overly Tight High-TC Sateen Repels Natural Block Ink",
+            body: "Dense high-thread-count mercerized sateen creates a slick barrier where hand-carved woodblock pigment pools unevenly along the surface.\n\nModerately packed plain-weave cambrics and organic handlooms give botanical dyes crisp capillary channels to bite deep into the core yarn."
+      },
+      {
+            quote: "True textile luxury lives in long-staple single-ply softness and honest loom airflow—never in inflated multi-ply marketing numbers.",
+            body: "At Ramam Textiles, every fabric quote states honest yarn counts, reed-pick weaves, and verified GSM weights upfront."
+      }
+],
+    tags: ["Thread Count Myth","Yarn Count 60s","Cotton Cambric","Fabric Sourcing","Textile QA"],
+    table: {
+      caption: "Honest Apparel & Home Textile Weave Specifications vs Thread Count Myths",
+      headers: [
+            "Fabric Grade",
+            "Yarn Count (Ne)",
+            "Reed x Pick / Inch",
+            "Actual Single-Ply TC",
+            "Best Commercial Use"
+      ],
+      rows: [
+            [
+                  "Jaipur 60s Mulmul",
+                  "60s x 60s",
+                  "72 x 64",
+                  "~136 Single-Ply TC",
+                  "Airy dresses, dupattas, soft quilt linings"
+            ],
+            [
+                  "Fine 60s Cambric",
+                  "60s x 60s",
+                  "92 x 88",
+                  "~180 Single-Ply TC",
+                  "Block-printed kurtas, blouses, structured shirts"
+            ],
+            [
+                  "Organic 40s Poplin",
+                  "40s x 40s",
+                  "110 x 80",
+                  "~190 Single-Ply TC",
+                  "Crisp resortwear, cosmetic pouches, duffle shells"
+            ],
+            [
+                  "Inflated \"800 TC\" Twill",
+                  "3-Ply Weak Carded",
+                  "140 x 120 (x3)",
+                  "~260 Actual Picks",
+                  "Heavy, stiff, traps body heat & pills early"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "In Ne yarn counts, is 60s thinner or thicker than 20s cotton?",
+            answer: "60s is significantly finer and softer than 20s. Indirect cotton numbering measures how many 840-yard hanks weigh one pound—higher numbers equal thinner yarn."
+      },
+      {
+            question: "What is the ideal fabric density for Jaipur hand-block printed dresses?",
+            answer: "60s x 60s Cambric with 92 x 88 reed-pick density (approx. 95–105 GSM) offers complete opacity without lining while taking crystal-clear floral block impressions."
+      },
+      {
+            question: "Can Ramam Textiles supply woven lab specifications on bulk orders?",
+            answer: "Yes. Every wholesale fabric bolt comes documented with yarn count, GSM tolerance, width, and shrinkage test results."
+      }
+],
+    leadCta: {
+      title: "Order Tactile Swatch Books Across 40s, 60s & 80s Weaves",
+      description: "Compare genuine single-ply Jaipur mulmul, cambric, poplin, and heavyweight canvas hands-on in your own studio before placing bulk yardage orders.",
+      primaryBtnText: "Request Technical Fabric Swatches (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "remove-stains-pure-handloom-cotton-safely",
     slug: "remove-stains-pure-handloom-cotton-safely",
     title: "How to Remove Stains from Pure Handloom Cottons Without Damaging Dyes",

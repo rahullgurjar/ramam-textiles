@@ -208,7 +208,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'thread count myth in cotton fabric',
     category: 'Fabric Sourcing',
     valueProp: 'Single ply vs multi-ply yarns, fiber staple length (ELS), breathability, and deceptive marketing.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'thread-count-myth-cotton-fabric-truth'
   },
   {
