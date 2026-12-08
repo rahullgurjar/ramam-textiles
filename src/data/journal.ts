@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "madder-root-manjistha-natural-red-dye",
+    slug: "madder-root-manjistha-natural-red-dye",
+    title: "The Story of Madder Root (Manjistha): How Nature Produces Regal Rubies",
+    category: "Natural Dyeing",
+    readTime: "8 min read",
+    publishedDate: "December 8, 2026",
+    excerpt: "Discover Indian madder root (Rubia cordifolia) dye chemistry: why copper cauldrons stop at 70°C, hard-water calcium brilliance, and deep alizarin reds.",
+    coverImage: "/products/duffle-pink-botanical.jpg",
+    author: {
+      name: "Chippa Alizarin Vat Guild",
+      role: "Senior Botanical Dyer at Ramam Textiles",
+      bio: "Practicing heritage copper-cauldron temperature control and calcium-tuned madder dyeing across Sanganer and Bagru."
+    },
+    contentSections: [
+      {
+            heading: "From Himalayan Roots to India's Legendary Madder Reds",
+            subheading: "Rubia Cordifolia Chemistry That Dressed Ancient Trade Routes",
+            body: "Long before synthetic magenta existed, Indian chintz weavers astonished European courts with cotton reds that brightened rather than faded over years.\n\nThat mythic ruby brilliance came primarily from Manjistha (Indian Madder, Rubia cordifolia), harvested from deep subterranean roots rich in purpurin and alizarin compounds.\n\nUnlike fragile flower petals, slow-matured roots yield complex reds ranging from terracotta coral to deep regal garnet."
+      },
+      {
+            heading: "1. Why Boiling Water Ruins Real Manjistha Ruby Shades",
+            subheading: "Keeping Copper Cauldrons Strictly Between 60°C and 72°C",
+            body: "Inexperienced dyers who boil chopped madder roots at 100°C discover their red batch turns flat, muddy terracotta brown.\n\nHigh boiling extracts dark brownish root tannins faster than pure crimson anthraquinones can bond with alum-mordanted cloth.\n\nMaster Jaipur dyers carefully regulate wood-fired copper cauldrons right around 68°C using bare hands and steam rhythm."
+      },
+      {
+            heading: "2. Why Hard Calcium-Rich Rajasthan Water Fuels Brighter Reds",
+            subheading: "How Trace Calcium Carbonate Brightens Alum-Madder Chelation",
+            body: "Soft distilled rainwater actually yields dull coral shades in madder dye vats unless chalk is added deliberately.\n\nNatural alizarin relies on trace calcium ions to complete a rock-solid three-way molecular bridge linking cotton cellulose, aluminum salts, and red pigment.",
+            bullets: [
+                  "Steep crushed Manjistha root chips overnight in cool water before gentle cauldron heating",
+                  "Add crushed limestone chalk (calcium carbonate) if working with overly soft water supplies",
+                  "Combine small amounts of Dhai (Woodfordia fruticosa) flowers to stabilize cauldron foaming cleanly"
+            ]
+      },
+      {
+            heading: "3. Two-Tone Printing: Alizarin Red Beside Iron Rust Black",
+            subheading: "How One Copper Boiler Develops Two Different Colors Simultaneously",
+            body: "When cloth printed side by side with alum paste (Chhapa) and fermented iron Syahi enters a single hot madder cauldron, visual magic happens.\n\nThe alum-printed florals blossom into rich crimson ruby, while adjacent iron lines turn deep plum-violet black inside the exact same dye bath."
+      },
+      {
+            quote: "A copper boiler never forgives impatience; drop below seventy degrees to catch crimson ruby, boil past it and catch earth.",
+            body: "Notice these warm crimson-and-black floral contrasts across Ramam Textiles' Sanganeri blossom duffle and cosmetic organizer collections."
+      }
+],
+    tags: ["Manjistha Red","Madder Root Dye","Alizarin Dyeing","Copper Cauldron","Bagru Printing"],
+    table: {
+      caption: "Madder Root (Manjistha) Temperature & Mordant Outcome Matrix",
+      headers: [
+            "Dye Vat Variable",
+            "Optimal Setting",
+            "Resulting Shade on Cotton",
+            "Common Workshop Mistake"
+      ],
+      rows: [
+            [
+                  "Bath Temperature",
+                  "62°C – 72°C Gentle Simmer",
+                  "Bright Brick Red to Regal Crimson",
+                  "Hard boiling (>90°C) dulls cloth to mud brown"
+            ],
+            [
+                  "Alum Mordant Ratio",
+                  "12%–15% Weight of Fabric",
+                  "Rich saturated botanical red",
+                  "Uneven rinsing leaves patchy dye mottling"
+            ],
+            [
+                  "Water Alkalinity",
+                  "Moderately Hard (Calcium-rich)",
+                  "Clear deep alizarin jewel tone",
+                  "Soft acidic water turns reds flat orange"
+            ],
+            [
+                  "Iron Syahi Overprint",
+                  "Fermented Iron + Madder Cauldron",
+                  "Deep aubergine black-plum",
+                  "Excess iron weakens local cotton fibers"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Does Manjistha natural red dye rub off onto lighter clothes?",
+            answer: "Properly scoured, harda-mordanted, and solar-cured madder cotton achieves Grade 4 wet-wash fastness without bleeding onto white cotton."
+      },
+      {
+            question: "What is the visual difference between Manjistha (Indian Madder) and European Madder?",
+            answer: "Indian Manjistha (Rubia cordifolia) contains higher purpurin ratios, leaning slightly warmer coral-terracotta compared to cooler bluish European Rubia tinctorum."
+      },
+      {
+            question: "Are Dhawai flowers always needed alongside Madder root?",
+            answer: "Woodfordia (Dhai) flowers supply gentle natural acidity and tannin balance that brighten madder pigments and prevent pale spots during vat stirring."
+      }
+],
+    leadCta: {
+      title: "Explore Regal Madder & Sanganeri Red Collections",
+      description: "Commission small-batch crimson botanical prints, rose paisley organizers, and pure cotton fabrics dyed with earth-safe craft chemistry.",
+      primaryBtnText: "Start Custom Sourcing (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "thread-count-myth-cotton-fabric-truth",
     slug: "thread-count-myth-cotton-fabric-truth",
     title: "Understanding Thread Count: Why 300 TC is Not Always Better than 60 TC",

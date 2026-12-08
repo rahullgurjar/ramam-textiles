@@ -218,7 +218,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'manjistha natural red dye cotton',
     category: 'Natural Dyeing',
     valueProp: 'Rubia cordifolia roots, calcium-rich water boiling, temperature thresholds, and earthy red hues.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'madder-root-manjistha-natural-red-dye'
   },
   {
