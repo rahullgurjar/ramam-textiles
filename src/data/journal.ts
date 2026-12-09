@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "custom-pattern-repeats-block-printing",
+    slug: "custom-pattern-repeats-block-printing",
+    title: "Designing Custom Repeats for Hand Block Printing: Grids and Trapping",
+    category: "Design & Tech",
+    readTime: "9 min read",
+    publishedDate: "December 9, 2026",
+    excerpt: "Technical prepress blueprint for converting Illustrator artwork into carved wooden blocks: max 8x10 inch block limits, half-drop grids, and 1mm color trapping.",
+    coverImage: "/products/sanganeri-vs-bagru.jpg",
+    author: {
+      name: "Woodblock CAD & Carving Desk",
+      role: "Custom Print Engineer at Ramam Textiles",
+      bio: "Translating digital surface vectors from global designers into precision-registered multi-block teakwood printing sets."
+    },
+    contentSections: [
+      {
+            heading: "Why Digital Repeat Vectors Fail on Hand-Carved Wood Without Adjustments",
+            subheading: "Respecting Wood Grain Limits, Chisel Thickness & Wrist Pressure",
+            body: "Surface pattern designers accustomed to limitless 24-inch digital inkjet printers often hit surprises when converting patterns for physical woodblocks.\n\nUnlike seamless screen cylinders, every wooden block must be lifted comfortably by one artisan wrist thousands of times a day.\n\nOptimizing vector repeats upfront avoids broken thin lines, clumsy alignment seams, and unexpected extra color block carving fees."
+      },
+      {
+            heading: "1. Physical Size Rules: Why Most Blocks Stay Under 8x10 Inches",
+            subheading: "Even Stamping Pressure, Wood Warping Prevention & Drying Speed",
+            body: "If a single wooden block spans wider than 9 x 11 inches, uneven human hand pressure leaves pale hollow centers in large petals.\n\nMost master carvers cut repeating units between 5x5 inches and 8x10 inches, drilled with air vents inside solid shapes to prevent vacuum suction.",
+            bullets: [
+                  "Minimum positive line width: 1.2mm to 1.5mm so fine raised teak ridges never snap under mallet strikes",
+                  "Maximum seamless repeat block footprint: Keep under 8 x 10 inches (20 x 25 cm) per tile",
+                  "Limit color counts to 1–4 blocks per colorway to control setup costs and printing alignment errors"
+            ]
+      },
+      {
+            heading: "2. Half-Drop vs Straight Grid Repeats for Organic Disguise",
+            subheading: "Hiding Block Join Lines Behind Leaf Curvature and Vine Breaks",
+            body: "Straight grid squares align like visible bathroom tiles unless motifs break cleanly across staggered edges.\n\nHalf-drop repeats step each alternate vertical stamp down by 50% of block height, scattering eye focus naturally across billowing dresses.\n\nCarvers also place tiny triangular brass or carved wood registration notches at block corners so printers land adjacent stamps accurately."
+      },
+      {
+            heading: "3. Color Separation & 1mm Registration Trapping Allowances",
+            subheading: "Why Wet Cotton Expands Between Rekh, Datta & Gadh Stamps",
+            body: "Every distinct ink shade requires its own carved block: Rekh (fine outline), Gadh (solid background fill), and Datta (inner motif details).\n\nBecause cotton shifts millimeters under damp dye saturation, strict pixel-kissing vector edges often leave harsh white slivers.\n\nOur pre-carving engineers overlap fill layers cleanly by 0.5mm to 1mm underneath dark outline blocks for rich artisanal registration."
+      },
+      {
+            quote: "Good block design lets the chisel breathe; carve clean strokes at least a millimeter wide, and a single block set will print crisp yards for decades.",
+            body: "At Ramam Textiles, send us your PNG, AI, or hand-sketched motif—we handle color separation, grid scaling, and teak carving in 5–7 days."
+      }
+],
+    tags: ["Block Print Design","Surface Pattern Repeat","Custom Woodblock","Trapping Design","OEM Textiles"],
+    table: {
+      caption: "Technical File Prep Guidelines for Custom Woodblock Carving",
+      headers: [
+            "Design Parameter",
+            "Recommended Specification",
+            "Reason in Physical Printing"
+      ],
+      rows: [
+            [
+                  "Repeat Tile Size",
+                  "5x5 in to 8x10 in (12–25 cm)",
+                  "Prevents wrist fatigue and hollow ink centers"
+            ],
+            [
+                  "Minimum Line Weight",
+                  "1.2mm – 1.5mm+",
+                  "Ensures raised teak wood ridges withstand stamping"
+            ],
+            [
+                  "Color Separation",
+                  "Max 1–4 Flat Spot Colors (No gradients)",
+                  "1 carved block required per separate dye shade"
+            ],
+            [
+                  "Trapping / Overlap",
+                  "0.5mm – 1.0mm bleed under outlines",
+                  "Covers natural cloth stretch while stamping wet"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can hand-carved woodblocks print smooth color gradients or shading?",
+            answer: "Woodblocks stamp solid spot colors rather than smooth digital airbrush gradients. Texture shading is created through carved dot stippling or tiny hatch lines."
+      },
+      {
+            question: "How long does custom wooden block carving take at Ramam Textiles?",
+            answer: "Carvers season and hand-chisel custom 2-to-3-color Sheesham or Teak block sets from approved vector files within 5 to 7 working days."
+      },
+      {
+            question: "Who owns the custom carved printing blocks after production?",
+            answer: "All custom-commissioned wooden blocks remain exclusively stored in our private client vault solely for your brand's re-orders."
+      }
+],
+    leadCta: {
+      title: "Send Your Pattern Vector for Custom Carving & Strike-Offs",
+      description: "Upload your seamless AI, PSD, or hand-drawn motif to carve bespoke Jaipur printing blocks and receive sample yardage within 10 days.",
+      primaryBtnText: "Start Custom Block Print Run (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "madder-root-manjistha-natural-red-dye",
     slug: "madder-root-manjistha-natural-red-dye",
     title: "The Story of Madder Root (Manjistha): How Nature Produces Regal Rubies",

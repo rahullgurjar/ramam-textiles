@@ -228,7 +228,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'pattern design repeat for block printing',
     category: 'Design & Tech',
     valueProp: 'Half-drop repeats, seamless tiling, trap margins for wood shrinkage, and block dimension limits.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'custom-pattern-repeats-block-printing'
   },
   {
