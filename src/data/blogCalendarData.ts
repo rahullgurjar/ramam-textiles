@@ -238,7 +238,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'what is GOTS certification cotton',
     category: 'Sustainable Fashion',
     valueProp: 'Strict chemical restrictions, fair wage audit standards, water treatment plants, and chain of custody.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'gots-certified-organic-cotton-buyer-guide'
   },
   {

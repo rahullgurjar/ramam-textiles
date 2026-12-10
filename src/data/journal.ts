@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "gots-certified-organic-cotton-buyer-guide",
+    slug: "gots-certified-organic-cotton-buyer-guide",
+    title: "GOTS Certified Organic Cotton: What the Label Actually Means for Buyers",
+    category: "Sustainable Fashion",
+    readTime: "8 min read",
+    publishedDate: "December 11, 2026",
+    excerpt: "Avoid organic greenwashing in cotton sourcing: understand GOTS >=95% vs >=70% labels, mandatory dye chemical bans, fair wages, and Transaction Certificates.",
+    coverImage: "/products/vanity-trio-meadow-green.jpg",
+    author: {
+      name: "Compliance & Ethical Sourcing Desk",
+      role: "Audit Compliance Advisor at Ramam Textiles",
+      bio: "Guiding US, UK, and European sustainable fashion labels through textile certifications, AZO-free labs, and transparent supply chains."
+    },
+    contentSections: [
+      {
+            heading: "Why \"Made with Organic Cotton\" Often Hides Toxic Finishing Dyes",
+            subheading: "Separating Farm-Only Labels (OCS) from Full-Supply Chain GOTS",
+            body: "Many commercial fabrics tout \"100% Organic Cotton\" simply because raw cotton bolls were harvested on pesticide-free farmland.\n\nIf that same organic cloth subsequently enters a conventional factory for chlorine bleaching, heavy-metal printing, and formaldehyde resin finishing, the final shirt is scarcely clean.\n\nThe Global Organic Textile Standard (GOTS) exists specifically to audit every single step from field ginning down to finished sewing thread."
+      },
+      {
+            heading: "1. Decoding the Two Official GOTS Label Tiers",
+            subheading: "\"Organic\" (95%+) versus \"Made with Organic Materials\" (70%+)",
+            body: "GOTS separates certified products strictly into two clear fiber composition grades printed legally beside the green shirt logo.\n\nProducts bearing the \"Organic\" grade must contain at least 95% certified organic natural fiber.\n\nThe secondary \"Made with Organic\" label permits minimum 70% organic content, strictly capping synthetic elastane allowances for stretch trims.",
+            bullets: [
+                  "Bans all toxic heavy metals, formaldehyde, aromatic solvents, GMO inputs, and carcinogenic azo dyes",
+                  "Mandates functional effluent water treatment plants at every certified wet dye house",
+                  "Enforces living wage frameworks, safe workspace ventilation, and zero forced or child labor"
+            ]
+      },
+      {
+            heading: "2. Why Scope Certificates Alone Are Never Enough Proof",
+            subheading: "Always Verify Lot-Specific Transaction Certificates (TC)",
+            body: "A supplier showing an expired or generic factory Scope Certificate (SC) only proves their facility passed an annual inspection once.\n\nTo verify that the specific batch you actually paid for is certified, buyers must request an official lot-level Transaction Certificate (TC) tracing weight and invoice numbers."
+      },
+      {
+            heading: "3. How Low-MOQ Artisan Labels Balance Certifications & Authenticity",
+            subheading: "Working with Heritage AZO-Free Clusters vs Full Mill Lot Minimums",
+            body: "Full chain-of-custody GOTS certification requires hefty minimum dye runs (often 1,000+ meters per print) across big automated mills.\n\nIndependent boutiques launching 50-piece artisan collections can source verified unbleached handloom organic cottons paired cleanly with certified AZO-free reactive and botanical dyes."
+      },
+      {
+            quote: "True sustainability inspects both what grows in the farm soil and what leaves the dyehouse water pipe.",
+            body: "At Ramam Textiles, transparency comes first—whether verifying AZO-free colorfastness or advising founders on honest green marketing claims."
+      }
+],
+    tags: ["GOTS Cotton","Organic Textiles","Ethical Manufacturing","AZO-Free Dyes","Sustainable Sourcing"],
+    table: {
+      caption: "Textile Sustainability Certifications Compared for Global Buyers",
+      headers: [
+            "Standard Name",
+            "Scope Audited",
+            "Chemical / Dye Rules",
+            "Min Order Reality"
+      ],
+      rows: [
+            [
+                  "GOTS (Global Organic Textile Standard)",
+                  "Farm, Ginning, Spinning, Dyeing, Sewing & Social",
+                  "Strictest ban on toxins, azo, chlorine, heavy metals",
+                  "High mill MOQs (typically 500–1,000m+)"
+            ],
+            [
+                  "OEKO-TEX Standard 100",
+                  "Final Finished Textile Chemical Safety",
+                  "Tests 100+ harmful chemical residues strictly",
+                  "Available across certified dye houses"
+            ],
+            [
+                  "OCS (Organic Content Standard)",
+                  "Tracks physical organic fiber percentage only",
+                  "Does NOT restrict wet-processing dyes or chemicals",
+                  "Moderate mill MOQs"
+            ],
+            [
+                  "Jaipur AZO-Free Handblock Craft",
+                  "Small-batch artisan block & natural dye clusters",
+                  "Zero carcinogenic azo amines; plant/low-impact dyes",
+                  "Low MOQs starting at 25–50m"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can a small startup order 30 GOTS-certified custom dresses directly from an artisan unit?",
+            answer: "Obtaining an end-to-end Transaction Certificate (TC) at every custom-printed 30-piece step is usually cost-prohibitive; using GOTS-certified greige base fabric or AZO-free tested printing is a practical alternative."
+      },
+      {
+            question: "What is the difference between GOTS and OEKO-TEX Standard 100?",
+            answer: "GOTS mandates organic agriculture plus clean processing and fair labor, whereas OEKO-TEX Standard 100 certifies only that finished textiles contain zero unsafe chemical residues (even on virgin cotton or synthetics)."
+      },
+      {
+            question: "Does Ramam Textiles avoid toxic azo dyes across low-MOQ custom orders?",
+            answer: "Yes. Every craft batch printed in our Sanganer and Bagru units uses strictly AZO-free reactive pigments or natural botanical extracts."
+      }
+],
+    leadCta: {
+      title: "Source Clean, AZO-Free Organic & Heritage Cottons",
+      description: "Connect with our Jaipur sourcing specialists to select ethical low-MOQ fabrics backed by transparent chemical compliance.",
+      primaryBtnText: "Verify Compliance & Swatches (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "custom-pattern-repeats-block-printing",
     slug: "custom-pattern-repeats-block-printing",
     title: "Designing Custom Repeats for Hand Block Printing: Grids and Trapping",
