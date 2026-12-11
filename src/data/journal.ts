@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "bagru-fermented-iron-syahi-black-ink",
+    slug: "bagru-fermented-iron-syahi-black-ink",
+    title: "The Living Colors of Bagru: How Chippa Artisans Brew Black Ink from Iron",
+    category: "Craft Heritage",
+    readTime: "8 min read",
+    publishedDate: "December 12, 2026",
+    excerpt: "Inside Bagru's living Syahi fermentation vats: brewing discarded horseshoes, natural cane jaggery, and anaerobic microbes into permanent jet-black cotton ink.",
+    coverImage: "/products/duffle-indigo.jpg",
+    author: {
+      name: "Bagru Vat & Fermentation Guild",
+      role: "Senior Master Printer at Ramam Textiles",
+      bio: "Sustaining ancient iron-acetate fermentation recipes and natural harda tannin dyeing techniques passed down in Chippa Mohalla, Bagru."
+    },
+    contentSections: [
+      {
+            heading: "How Discarded Scrap Iron Becomes Crisp Botanical Black Lines",
+            subheading: "No Carbon Soot, No Petroleum Pigments—Pure Bio-Fermentation",
+            body: "Most visitors standing beside a Bagru printing table assume the jet-black outline paste in the tray comes from charcoal or black synthetic paste.\n\nInstead, Chippa printers brew living Syahi ink inside buried earthen jars packed with rusted horseshoes, old farm iron nails, water, and coarse sugarcane jaggery.\n\nTwo to three weeks beneath Rajasthan desert heat turns sugary water into natural iron-acetate liquor."
+      },
+      {
+            heading: "1. The 21-Day Recipe Inside an Earthen Syahi Vat",
+            subheading: "Natural Yeast, Acetobacter & Ferrous Oxidation Chemistry",
+            body: "Master dyers never rush a Syahi barrel because premature iron liquor prints washed-out pale grey instead of crisp black.\n\nWild yeasts convert dark jaggery sugars into alcohol before Acetobacter microbes oxidize that alcohol into gentle acetic acid.\n\nThat slow biogenic acid dissolves flakes of red iron rust cleanly into deep brown ferrous acetate."
+      },
+      {
+            heading: "2. Why Syahi Remains Transparent Until It Touches Harda-Primed Cloth",
+            subheading: "The Chemical Bond Linking Tannin and Iron Into Permanent Charcoal Black",
+            body: "Poured onto plain scoured white cotton, fermented iron liquor dries a faint rusty tan rather than bold black.\n\nBlackness awakens instantaneously when iron molecules touch crushed Myrobalan (Harda) tannins waiting inside the primed yellow cloth.",
+            bullets: [
+                  "Boiled Guar gum or Kachuka (tamarind seed flour) thickens watery Syahi liquor into smooth stamping ink",
+                  "Never print excess iron density over heavy folds, as extreme iron concentrations can slowly weaken dry cellulose",
+                  "Keep Syahi vats covered lightly away from heavy rain dilution during monsoon months"
+            ]
+      },
+      {
+            heading: "3. Layering Syahi Outlines With Red Alum & Blue Indigo",
+            subheading: "Building Multi-Color Heritage Prints Without Toxic Chromes",
+            body: "Once delicate iron outlines stamp sharply across harda-yellow cloth, printers follow cleanly with white alum paste for Bagru red motifs.\n\nTogether, fermented black, madder red, and mud-resisted indigo compose Rajasthan's iconic earthy tri-color harmony."
+      },
+      {
+            quote: "Out of rusted iron and sweet country jaggery, living microbes paint lines that stay fast across generations of desert washing.",
+            body: "Discover the crisp charcoal outlines and authentic indigo contrast brewed fresh across Ramam Textiles' Bagru collections."
+      }
+],
+    tags: ["Syahi Ink","Bagru Craft","Iron Mordant","Natural Black Dye","Chippa Artisans"],
+    table: {
+      caption: "Bagru Fermented Syahi Brewing & Thickening Stages",
+      headers: [
+            "Vat Stage",
+            "Timeline",
+            "Key Ingredients",
+            "Chemical Transformation"
+      ],
+      rows: [
+            [
+                  "Sugar Fermentation",
+                  "Days 1–6",
+                  "Water + Crushed Jaggery + Gram Flour",
+                  "Wild yeast generates mild ethanol solution"
+            ],
+            [
+                  "Acidic Oxidation",
+                  "Days 7–14",
+                  "Acetobacter + Old Rusted Iron / Nails",
+                  "Bacteria create acetic acid dissolving iron"
+            ],
+            [
+                  "Thickener Cooking",
+                  "Day 15–21",
+                  "Strained Iron Liquor + Kachuka Seed Flour",
+                  "Smooth print paste viscosity achieved cleanly"
+            ],
+            [
+                  "Tannin Reaction",
+                  "Printing Day",
+                  "Stamped onto Harda-Primed Cotton",
+                  "Iron reacts with tannins forming jet-black complex"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Why do natural printers prefer fermented iron jaggery over commercial iron sulfate?",
+            answer: "Harsh industrial ferrous sulfate can burn or embrittle thin cotton yarns over time, whereas gentle bio-fermented organic iron acetate prints velvety black safely."
+      },
+      {
+            question: "Does fermented Syahi smell when garments arrive?",
+            answer: "No. After printing, every cloth undergoes thorough washing, madder boiling, and desert sun drying, leaving crisp soft cotton free of sour odors."
+      },
+      {
+            question: "Can your Bagru workshop brew black Syahi prints for private-label textiles?",
+            answer: "Yes. We run authentic iron-fermented outline printing alongside madder reds and Dabu indigo across custom designer orders."
+      }
+],
+    leadCta: {
+      title: "Commission Authentic Fermented Bagru Prints",
+      description: "Sample living Syahi outlines and botanical indigo textiles crafted directly inside Bagru heritage workshops.",
+      primaryBtnText: "Order Bagru Heritage Samples (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "gots-certified-organic-cotton-buyer-guide",
     slug: "gots-certified-organic-cotton-buyer-guide",
     title: "GOTS Certified Organic Cotton: What the Label Actually Means for Buyers",

@@ -248,7 +248,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'syahi fermented iron black dye',
     category: 'Craft Heritage',
     valueProp: 'Fermenting molasses (jaggery) and rusted nails, microbial fermentation, and jet black tannin bond.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'bagru-fermented-iron-syahi-black-ink'
   },
   {
