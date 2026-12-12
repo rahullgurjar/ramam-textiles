@@ -258,7 +258,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'capsule collection fabric sourcing plan',
     category: 'Fashion Business',
     valueProp: '70/20/10 print-to-solid ratio, anchor neutrals, accent pop prints, and versatile core silhouettes.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'cohesive-seasonal-capsule-collection-guide'
   },
   {

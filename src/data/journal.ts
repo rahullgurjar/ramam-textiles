@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "cohesive-seasonal-capsule-collection-guide",
+    slug: "cohesive-seasonal-capsule-collection-guide",
+    title: "How to Build a Cohesive Seasonal Capsule Collection with Heritage Prints",
+    category: "Fashion Business",
+    readTime: "8 min read",
+    publishedDate: "December 13, 2026",
+    excerpt: "Structure profitable seasonal capsule lines using the 70/20/10 print-to-solid ratio, shared dye families, and cross-matching quilted bags and resortwear.",
+    coverImage: "/products/tote-pink-ruffle.jpg",
+    author: {
+      name: "Collection Merchandising Desk",
+      role: "Boutique Product Strategist at Ramam Textiles",
+      bio: "Advising emerging slow-fashion founders across the US, UK, and Australia on SKU architecture, colorway balancing, and low-MOQ inventory."
+    },
+    contentSections: [
+      {
+            heading: "Why Buying Random Pretty Prints Hurts Boutique Sell-Through",
+            subheading: "Building Visual Rhythm Instead of Competing Pattern Clutter",
+            body: "First-time fashion founders regularly fall in love with ten disparate Jaipur prints and order them all simultaneously.\n\nWhen stock hits retail racks or Shopify lookbooks without tonal unity, hero dresses fight each other visually instead of styling effortlessly together.\n\nCurating a tight seasonal capsule around shared dye pigments multiplies outfit combinations while trimming upfront fabric MOQs."
+      },
+      {
+            heading: "1. The Golden 70 / 20 / 10 Merchandising Allocation Rule",
+            subheading: "Anchoring Bold Hero Block Prints With Versatile Neutrals & Borders",
+            body: "A commercially balanced 10-to-12 SKU spring/summer launch rarely makes every single garment a busy all-over floral print.\n\nDedicate 60–70% of your mix to hero scalable staples anchored by subtle ditsy prints, striped bindings, or clean dyed solids.\n\nReserve high-impact Mughal florals and complex patchwork accessories as eye-catching centerpiece hooks.",
+            bullets: [
+                  "70% Core Easy-Wear Signatures: Mid-scale florals, crisp stripes, and versatile matching cotton bottoms",
+                  "20% Grounded Solids & Subtle Textures: Plain vat-dyed indigo, unbleached ecru, or minimalist tone-on-tone prints",
+                  "10% Statement Heroes: Vibrant Kantha patchworks, quilted weekender bags, and statement reversible jackets"
+            ]
+      },
+      {
+            heading: "2. Sharing Three Master Dye Baths Across Six Distinct Woodblocks",
+            subheading: "Unifying Visual Brand Language While Hitting Supplier Minimums",
+            body: "The cleverest way to look expansive on a lean startup budget is anchoring your capsule to one unified dye palette.\n\nPrinting a bold floral block, a tiny trailing booti, and a candy border strip using identical Indigo and Marigold vats guarantees seamless pairing.\n\nBonus advantage: shared dye batches let our printing floor combine runs gracefully across garments and matching vanity bags."
+      },
+      {
+            heading: "3. Extending Average Order Value With Cross-Matched Quilted Accessories",
+            subheading: "Turning Scrap Cutting Offcuts Into High-Margin Travel Pouches",
+            body: "Accessories unlock effortless upsells for online shoppers hesitant to guess dress sizing on a first visit.\n\nPartner matching ruffle totes, laptop sleeves, and three-piece vanity pouch trios sewn directly from your capsule's hero floral bolts."
+      },
+      {
+            quote: "When three woodblock scales share one botanical dye bath, every single piece in your store speaks like one unmistakable luxury brand.",
+            body: "Let our Jaipur merchandising desk help balance scale ratios, fabric weights, and complementary accessory pairings before cutting bulk orders."
+      }
+],
+    tags: ["Capsule Collection","Fashion Merchandising","Boutique Sourcing","Print Mixing","Low MOQ Fashion"],
+    table: {
+      caption: "10-SKU Seasonal Heritage Capsule Blueprint (Low-MOQ Strategy)",
+      headers: [
+            "Capsule Tier",
+            "SKU Share",
+            "Print Scale & Weave",
+            "Suggested Product Mix"
+      ],
+      rows: [
+            [
+                  "Core Staples",
+                  "4–5 SKUs",
+                  "Medium floral / ditsy stripe on 60s Cambric",
+                  "Midi tiered dresses, camp shirts, resort kurtas"
+            ],
+            [
+                  "Tonal Anchors",
+                  "2–3 SKUs",
+                  "Solid natural indigo, ecru, or minimal booti",
+                  "Relaxed trousers, reversible vests, slip linings"
+            ],
+            [
+                  "High-Margin Add-Ons",
+                  "2 SKUs",
+                  "Matched hero print quilted in 40s cotton",
+                  "Weekender duffles, vanity trios, ruffle totes"
+            ],
+            [
+                  "Statement Hook",
+                  "1 SKU",
+                  "Multi-block patchwork / bold Kantha textile",
+                  "Editorial hero jacket or limited-run carryall"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "How many total SKUs should a new slow-fashion boutique launch with first?",
+            answer: "Launch lean with 6 to 10 focused, interlocking SKUs across one unified color story so customers can layer tops, dresses, and quilted accessories cleanly."
+      },
+      {
+            question: "Can you match quilted bag trims to the exact fabric print used in my clothing line?",
+            answer: "Yes. Because we print yardage and stitch both apparel and quilted bags in-house, leftover dress fabric can match tote handles or vanity linings seamlessly."
+      },
+      {
+            question: "What is the minimum order quantity per style for a coordinated capsule?",
+            answer: "Our boutique capsule tier starts cleanly at 25 pieces per silhouette or 50 meters per custom print colorway."
+      }
+],
+    leadCta: {
+      title: "Co-Design Your Next Seasonal Capsule in Jaipur",
+      description: "Share your moodboard or Pinterest links with our merchandising team for coordinated print recommendations, fabric pairings, and capsule costings.",
+      primaryBtnText: "Plan Your Capsule Collection (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "bagru-fermented-iron-syahi-black-ink",
     slug: "bagru-fermented-iron-syahi-black-ink",
     title: "The Living Colors of Bagru: How Chippa Artisans Brew Black Ink from Iron",
