@@ -268,7 +268,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'difference between khadi and handloom cotton',
     category: 'Fabric Sourcing',
     valueProp: 'Handspun charkha yarn vs machine yarn, spinning twist irregularities, and summer thermal regulation.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'khadi-vs-handloom-vs-mill-cotton-comparison'
   },
   {

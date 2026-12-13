@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "khadi-vs-handloom-vs-mill-cotton-comparison",
+    slug: "khadi-vs-handloom-vs-mill-cotton-comparison",
+    title: "Khadi vs Handloom vs Mill Cotton: The Ultimate Fabric Comparison",
+    category: "Fabric Sourcing",
+    readTime: "8 min read",
+    publishedDate: "December 13, 2026",
+    excerpt: "Compare handspun Khadi, handwoven Handloom cotton, and high-speed Mill cotton by slub irregularity, breathability, shrinkage, and pricing.",
+    coverImage: "/products/duffle-kantha-patchwork.jpg",
+    author: {
+      name: "Weaving Heritage & Fiber Desk",
+      role: "Senior Textile Technologist at Ramam Textiles",
+      bio: "Advising designers across India and Europe on pairing handspun, handloom, and crisp mill-woven cotton bases to exact silhouette needs."
+    },
+    contentSections: [
+      {
+            heading: "Stopping the Common Confusion Between Handspun and Handwoven Cloth",
+            subheading: "Two Different Production Steps: Spinning the Yarn vs Weaving the Loom",
+            body: "Many retail shoppers and junior buyers use the terms \"Khadi\" and \"Handloom\" interchangeably when sourcing sustainable Indian cottons.\n\nIn textile engineering, yarn spinning and cloth weaving are two completely separate operations.\n\nUnderstanding whether human hands spun the thread or threw the shuttle lets you forecast fabric texture, shrinkage, and retail margins accurately."
+      },
+      {
+            heading: "1. Pure Khadi: Handspun on Charkha AND Handwoven on Pit Looms",
+            subheading: "Zero-Electricity Slubs That Naturally Regulate Summer & Winter Warmth",
+            body: "Authentic certified Khadi requires cotton fibers first to be handspun by spinners on a manual Charkha before weavers load it onto wooden handlooms.\n\nSlight hand-twist variations create thicker and thinner sections along every yarn, trapping tiny microscopic air pockets inside the finished cloth.\n\nThose natural air pockets breathe cool under scorching Rajasthan summer winds yet insulate warmly under crisp autumn evenings."
+      },
+      {
+            heading: "2. Handloom Cotton: Mill-Spun Uniform Yarn Woven Manually",
+            subheading: "Consistent Tensile Strength Paired With Soft Wooden Shuttle Drape",
+            body: "Most commercial \"Handloom Cotton\" weaves machine-spun mill cones (ensuring zero sudden yarn breaks) slowly across manual fly-shuttle wooden looms.\n\nHandlooms stretch warp threads far more gently than high-speed industrial air-jet powerlooms.\n\nAs a result, handloom cloth keeps lively fabric grain, relaxed organic handfeel, and clean architectural structure.",
+            bullets: [
+                  "True Khadi: Handspun + Handwoven; irregular tactile slubs, zero electricity, highest prestige cost",
+                  "Handloom: Mill-spun + Handwoven; balanced durability, gentle drape, crisp selvedges, ideal for tailored slow fashion",
+                  "Mill / Powerloom Cambric: Mill-spun + Power-woven; tightest uniformity, lowest cost, best for razor-sharp Sanganeri micro-florals"
+            ]
+      },
+      {
+            heading: "3. Matching the Right Loom Base to Fine Woodblock Detail",
+            subheading: "Why Delicate Floral Outlines Need Tightly Packed Plain Weaves",
+            body: "Ultra-tiny Sanganeri floral vines stamped onto bumpy heavy Khadi can skip ink across uneven thick-and-thin yarn intersections.\n\nSave coarse handspun Khadi for bold geometric Dabu motifs and clean solids, while choosing fine 60s handloom or mill cambric for crisp botanical prints."
+      },
+      {
+            quote: "Handspun Khadi holds the heartbeat of the spinner’s wheel; smooth 60s cambric holds the razor edge of a Jaipur carver’s knife.",
+            body: "Choosing the right cotton weave upfront ensures your hand-block prints stamp razor sharp and wear cleanly for years."
+      }
+],
+    tags: ["Khadi Cotton","Handloom vs Mill","Cotton Weaves","Indian Cotton","Apparel Sourcing"],
+    table: {
+      caption: "Khadi vs Handloom vs Powerloom Mill Cotton Comparison",
+      headers: [
+            "Criterion",
+            "Pure Khadi Cotton",
+            "Handloom Cotton",
+            "Fine Mill / Powerloom Cambric"
+      ],
+      rows: [
+            [
+                  "Yarn Origin",
+                  "100% Handspun on Charkha",
+                  "Uniform machine mill-spun",
+                  "High-twist uniform mill-spun"
+            ],
+            [
+                  "Weaving Method",
+                  "Manual wooden handloom",
+                  "Manual fly/throw-shuttle loom",
+                  "Automated air-jet / rapier loom"
+            ],
+            [
+                  "Visual & Tactile Feel",
+                  "Visible slubs, earthy, raw luxury",
+                  "Balanced softness with gentle grain",
+                  "Smooth, sleek, crisp uniform surface"
+            ],
+            [
+                  "Fine Block Print Clarity",
+                  "Moderate (best for bold/solid dyes)",
+                  "Good (medium-bold block motifs)",
+                  "Superior (razor-fine Sanganeri florals)"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Why does genuine Khadi cost significantly more than handloom cotton?",
+            answer: "One skilled spinner produces limited meters of yarn daily on a manual Charkha before weaving even begins, demanding higher artisan labor hours per meter."
+      },
+      {
+            question: "Does Khadi shrink more after washing than pre-sanforized mill cambric?",
+            answer: "Yes. Handspun yarns relax notably in first washes (up to 6%); always request full pre-washed fabric yardage before grading commercial apparel."
+      },
+      {
+            question: "Which base cloth is best for quilted cotton travel bags and laptop cases?",
+            answer: "Tightly woven 40s cambric and 20s canvas provide superior puncture strength and crisp seam integrity over delicate loose handspun weaves."
+      }
+],
+    leadCta: {
+      title: "Compare Handloom, Canvas & Cambric Swatches First-Hand",
+      description: "Order a curated Jaipur sourcing pack covering mulmul, cambric, canvas, and textured cotton weaves tailored to your collection needs.",
+      primaryBtnText: "Order Swatch Comparison Pack (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "cohesive-seasonal-capsule-collection-guide",
     slug: "cohesive-seasonal-capsule-collection-guide",
     title: "How to Build a Cohesive Seasonal Capsule Collection with Heritage Prints",
