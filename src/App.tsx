@@ -1,4 +1,4 @@
-import React, { useState, useEffect, Suspense, lazy } from 'react';
+import React, { useState, useEffect, useRef, Suspense, lazy } from 'react';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { Toast } from './components/Toast';
@@ -73,7 +73,7 @@ const PageLoadingFallback: React.FC = () => (
 
 const getNormalizedPath = (): string => {
   if (typeof window === 'undefined') return '/';
-  
+
   // 1. Check hash route first (e.g. #/product/slug, #/admin, #admin, #staff)
   if (window.location.hash) {
     const rawHash = window.location.hash;
@@ -111,10 +111,10 @@ export const App: React.FC = () => {
 
   const [isB2BUnlockModalOpen, setIsB2BUnlockModalOpen] = useState(false);
   const [isSecretAdminModalOpen, setIsSecretAdminModalOpen] = useState(false);
-  const { 
-    isPolicyModalOpen, 
-    policyModalTab, 
-    closePolicyModal, 
+  const {
+    isPolicyModalOpen,
+    policyModalTab,
+    closePolicyModal,
     openPolicyModal,
     isInquiryDrawerOpen,
     isQuickQuoteOpen,
@@ -125,7 +125,7 @@ export const App: React.FC = () => {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.ctrlKey && e.shiftKey && (e.key === 'A' || e.key === 'a')) ||
-          (e.altKey && (e.key === 'a' || e.key === 'A'))) {
+        (e.altKey && (e.key === 'a' || e.key === 'A'))) {
         e.preventDefault();
         setIsSecretAdminModalOpen(prev => !prev);
       }
@@ -186,12 +186,15 @@ export const App: React.FC = () => {
     };
   }, []);
 
+  // Track subsequent SPA route transitions for Meta Pixel (initial load is fired in index.html)
+  const hasTrackedInitialFbqRef = useRef(false);
+
   // Synchronize canonical tag, OpenGraph URL, and analytics on every SPA route transition
   useEffect(() => {
     // 1. Maintain technically perfect, self-referencing canonical tag across SPA route changes
     updateCanonicalTag(currentPath);
 
-    // 2. Track SPA route transition in Google Tag Manager dataLayer & Google Analytics (gtag.js)
+    // 2. Track SPA route transition in Google Tag Manager dataLayer, GA4 (gtag.js), and Meta Pixel
     if (typeof window !== 'undefined') {
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
@@ -207,6 +210,12 @@ export const App: React.FC = () => {
           page_location: window.location.href,
           page_title: document.title,
         });
+      }
+
+      if (hasTrackedInitialFbqRef.current && typeof window.fbq === 'function') {
+        window.fbq('track', 'PageView');
+      } else {
+        hasTrackedInitialFbqRef.current = true;
       }
     }
   }, [currentPath]);
@@ -377,13 +386,13 @@ export const App: React.FC = () => {
         {isQuickQuoteOpen && <QuickQuoteModal />}
         {isSearchModalOpen && <SearchModal onNavigate={navigate} />}
         {isB2BUnlockModalOpen && (
-          <B2BPricingUnlockModal 
-            isOpen={isB2BUnlockModalOpen} 
-            onClose={() => setIsB2BUnlockModalOpen(false)} 
+          <B2BPricingUnlockModal
+            isOpen={isB2BUnlockModalOpen}
+            onClose={() => setIsB2BUnlockModalOpen(false)}
           />
         )}
         {isPolicyModalOpen && (
-          <PolicyModal 
+          <PolicyModal
             isOpen={isPolicyModalOpen}
             initialTab={policyModalTab}
             onClose={closePolicyModal}
