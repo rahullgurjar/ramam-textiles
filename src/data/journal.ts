@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "desert-climate-shapes-rajasthan-textiles",
+    slug: "desert-climate-shapes-rajasthan-textiles",
+    title: "Sun Curing & River Washing: Why Rajasthan's Desert Climate Shapes Textiles",
+    category: "Craft Heritage",
+    readTime: "7 min read",
+    publishedDate: "December 15, 2026",
+    excerpt: "Explore why arid Jaipur winds, calcareous desert riverbeds, and natural UV sun-bleaching turn Sanganer and Bagru into irreplaceable natural dye capitals.",
+    coverImage: "/products/vanity-trio-turquoise.jpg",
+    author: {
+      name: "Jaipur Ecology & Craft Desk",
+      role: "Heritage Environment Specialist",
+      bio: "Researching seasonal solar UV curing, mineral water chemistry, and dry desert airflow dynamics in Rajasthan textile clusters."
+    },
+    contentSections: [
+      {
+            heading: "Geography Is the Silent Co-Author Inside Every Rajasthani Print",
+            subheading: "Why Natural Indigo & Mud Resist Thrive Under 10% Desert Humidity",
+            body: "Designers often wonder why centuries-old block printing ateliers thrived specifically around dry desert towns like Jaipur, Bagru, and Barmer rather than humid coastal metros.\n\nThe answer lies directly in Rajasthan's extreme sunshine, crisp low humidity, and mineral-rich alluvial sands.\n\nAttempting thick mud-resist printing in damp coastal air ruins edges and breeds grey mildew before patterns ever dry."
+      },
+      {
+            heading: "1. Flash-Drying Wet Mud Paste (Dabu) Before Smudging Occurs",
+            subheading: "Zero Artificial Ovens—Dry Desert Breezes Lock Sharp Motifs",
+            body: "In Bagru, printers dust fresh river-clay patterns with wood sawdust so long yardages dry intact outdoors in minutes.\n\nLow atmospheric humidity seals wet Dabu clay firmly into cotton fibers without cracking or bleeding underneath subsequent printing passes.\n\nDuring monsoon showers, true natural Dabu production slows down automatically until crisp blue skies return."
+      },
+      {
+            heading: "2. Solar UV Exposure: Nature's Gentle Optical Bleach & Red Fixer",
+            subheading: "Tapping Open Sunlight to Brighten Ecru Grounds After Copper Boiling",
+            body: "Wait until boiled madder cotton leaves the copper vat, and printers lay endless moist colorful bolts across sunny gravel fields.\n\nAlternating natural cold misting with intense Rajasthan UV radiation gently bleaches background cotton crisp while deepening bonded reds.",
+            bullets: [
+                  "Zero harsh chlorine chemical bleaches required to brighten Sanganeri cream grounds",
+                  "Warm sun rays stabilize mordant-dye bonds, raising wash fastness naturally",
+                  "Arid dry breezes prevent damp stack mildew across hundreds of folded production meters"
+            ]
+      },
+      {
+            heading: "3. Mineral-Rich Local Groundwater & Alluvial Riverbed Clay",
+            subheading: "Natural Calcium Hardness That Unlocks Deep Alizarin Crimson",
+            body: "Even Rajasthan's calcareous groundwater contributes silently to craft brilliance.\n\nTrace dissolved calcium minerals strengthen chemical chelation bonds linking natural root dyes directly onto pure plant cotton."
+      },
+      {
+            quote: "Dry winds dry the river mud crisp, and Rajasthan sunshine finishes what the copper cauldron started—without burning one watt of grid power.",
+            body: "Every Sanganer floral scarf and Bagru duffle bag from Ramam Textiles carries the natural chemistry of desert light and wind."
+      }
+],
+    tags: ["Rajasthan Textiles","Sun Curing","Sanganer Print","Bagru Heritage","Eco Printing"],
+    table: {
+      caption: "Environmental Craft Advantages of Rajasthan's Arid Climate",
+      headers: [
+            "Climate Element",
+            "Traditional Workshop Role",
+            "Industrial Alternative Avoided"
+      ],
+      rows: [
+            [
+                  "Intense Desert UV Sunlight",
+                  "Brightens cream backgrounds & fixes botanical reds",
+                  "Chlorine bleaching & fossil tumble dryers"
+            ],
+            [
+                  "Low Dry Humidity (10%–30%)",
+                  "Flash-sets Dabu clay & keeps fine lines crisp",
+                  "Gas-fired conveyor drying chambers"
+            ],
+            [
+                  "Calcareous Desert Water",
+                  "Supplies essential calcium for Manjistha crimson",
+                  "Heavy artificial chemical dye fixatives"
+            ],
+            [
+                  "Open Riverbed Sands",
+                  "Supplies smooth kaali mitti clay for mud resist",
+                  "Petroleum paraffin & synthetic resist pastes"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Does Rajasthan's monsoon season affect wholesale lead times for mud-resist orders?",
+            answer: "Heavy July–August rains slow sun-dependent Dabu mud drying slightly; ordering fall collections by April–May or picking fast pigment/indigo blocks avoids rain delays."
+      },
+      {
+            question: "Why are prints made indoors in humid cities often duller than Sanganer outdoor prints?",
+            answer: "Without sunny curing and natural aerated washings, excess unfixed tannins cling to plain backgrounds, dulling overall contrast."
+      },
+      {
+            question: "How does Ramam Textiles ensure winter production remains on schedule?",
+            answer: "Rajasthan enjoys bright cool sunshine across 300+ days a year, keeping winter indigo and Sanganeri production brisk and consistent."
+      }
+],
+    leadCta: {
+      title: "Source Sun-Cured Jaipur Textiles Direct From the Cluster",
+      description: "Book reliable production slots for spring/summer Sanganeri prints and authentic winter Bagru indigo collections.",
+      primaryBtnText: "Reserve Workshop Production (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "khadi-vs-handloom-vs-mill-cotton-comparison",
     slug: "khadi-vs-handloom-vs-mill-cotton-comparison",
     title: "Khadi vs Handloom vs Mill Cotton: The Ultimate Fabric Comparison",

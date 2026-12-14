@@ -278,7 +278,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'sun bleaching fabric rajasthan climate',
     category: 'Craft Heritage',
     valueProp: 'Solar UV fixation of alizarin reds, flash drying mud paste, and dry air curing preventing mildew.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'desert-climate-shapes-rajasthan-textiles'
   },
   {
