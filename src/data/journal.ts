@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "textile-colorfastness-iso-standards-guide",
+    slug: "textile-colorfastness-iso-standards-guide",
+    title: "Textile Colorfastness Standards: ISO 105 Ratings for Wash, Rub & Light",
+    category: "Quality Control",
+    readTime: "8 min read",
+    publishedDate: "December 16, 2026",
+    excerpt: "Decode ISO 105 and AATCC colorfastness lab grades (1–5 grey scale): wet vs dry crocking ratings, wash bleeding, and realistic tolerances for natural indigo.",
+    coverImage: "/products/vanity-trio-mint-lotus.jpg",
+    author: {
+      name: "QA & Testing Compliance Desk",
+      role: "Quality Control Engineer at Ramam Textiles",
+      bio: "Performing crockmeter rub tests, grey-scale wash staining evaluations, and export quality audits on Jaipur cotton batches."
+    },
+    contentSections: [
+      {
+            heading: "Speaking Lab Language When Qualifying Overseas Textile Suppliers",
+            subheading: "Replacing Vague \"Color Won't Fade\" Promises With Grade 1–5 Metrics",
+            body: "Ask an unverified vendor if their dark indigo fabric bleeds, and almost all will quickly answer \"100% colorfast\".\n\nIn export apparel and accessories, qualitative promises fail the moment rain soaks a customer's white tee beneath a dark blue tote.\n\nInternational buyers rely on ISO 105 (and parallel AATCC) numeric testing protocols rated cleanly from Grade 1 to Grade 5."
+      },
+      {
+            heading: "1. Understanding the Universal Grey Scale (Grade 1 to Grade 5)",
+            subheading: "Decoding Both Shade Change and Adjacent Fabric Staining",
+            body: "Standard testing measures two distinct hazards during laundering: how much original color fades, and how much migrates onto adjacent white cloth.\n\nGrade 1 signals catastrophic bleed or fade, whereas Grade 5 indicates zero perceptible color loss or staining under controlled washing.\n\nMost reputable retail buyers set Grade 4 (or Grade 3–4 on deep artisanal indigo) as their pass threshold."
+      },
+      {
+            heading: "2. Dry Crocking vs Wet Crocking (ISO 105 X12 Rub Test)",
+            subheading: "Why Bags & Duffles Must Pass Wet Friction Checks",
+            body: "Crockmeters mount a crisp white test swatch onto an acrylic finger rubbed forcefully across fabric ten times dry, then ten times damp.\n\nQuilted bags and backpack straps suffer wet abrasion whenever damp rain or perspiration meets fabric.",
+            bullets: [
+                  "ISO 105 C06 (Wash Fastness): Checks soap laundering durability and multi-fiber staining at 40°C",
+                  "ISO 105 X12 (Rub / Crock Fastness): Evaluates dry vs wet friction dye transfer onto white fabric",
+                  "ISO 105 B02 (Xenon Light Fastness): Rated 1–8 against standardized blue wool light exposure scales"
+            ]
+      },
+      {
+            heading: "3. Setting Fair Real-World Expectations for Natural Indigo vs AZO-Free Reactive",
+            subheading: "Why Natural Fermentation Crooks Slightly While Reactive Locks Chemically",
+            body: "Natural indigo dye molecules sit physically stacked inside yarn exteriors rather than forming rigid covalent plastic links.\n\nWhile AZO-free reactive dyes hit effortless Grade 4.5 wet rub ratings, genuine fermented natural indigo typically hits Grade 2.5–3 wet rub and ages gracefully like raw selvedge denim.\n\nDisclosing realistic care expectations upfront builds lifelong trust with discerning slow-fashion customers."
+      },
+      {
+            quote: "Measure wet crocking on dark prints before sewing a thousand bags; ten seconds on a crockmeter protects your brand reputation globally.",
+            body: "At Ramam Textiles, every reactive AZO-free lot and quilted bag shell undergoes wash and rub verification prior to final packing."
+      }
+],
+    tags: ["Colorfastness Testing","ISO 105","Wet Crocking","Quality Control","Textile Exports"],
+    table: {
+      caption: "Commercial Export Colorfastness Benchmarks (ISO 105 & AATCC)",
+      headers: [
+            "Test Standard",
+            "Property Checked",
+            "AZO-Free Reactive Target",
+            "Natural Plant / Indigo Target"
+      ],
+      rows: [
+            [
+                  "ISO 105 C06",
+                  "40°C Domestic Wash Change",
+                  "Grade 4 – 4.5",
+                  "Grade 3.5 – 4"
+            ],
+            [
+                  "ISO 105 C06",
+                  "Adjacent White Fabric Staining",
+                  "Grade 4 – 4.5",
+                  "Grade 3 – 4 (Wash darks cold)"
+            ],
+            [
+                  "ISO 105 X12",
+                  "Dry Rub / Crocking Transfer",
+                  "Grade 4.5",
+                  "Grade 3.5 – 4"
+            ],
+            [
+                  "ISO 105 X12",
+                  "Wet Rub / Crocking Transfer",
+                  "Grade 4",
+                  "Grade 2.5 – 3 (Surface patina natural)"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can dark natural indigo pass a strict Grade 4.5 wet crocking test?",
+            answer: "Rarely without synthetic plastic binders. Pure botanical vat indigo naturally exhibits slight surface rub (Grade 2.5–3), similar to high-grade Japanese raw denim."
+      },
+      {
+            question: "What dye option should I choose for children's wear or white-trimmed canvas totes?",
+            answer: "Specify certified AZO-free reactive block printing (which passes Grade 4–4.5 wash & rub standards) whenever dark patterns abut crisp white piping."
+      },
+      {
+            question: "Can you run third-party SGS or Intertek lab testing before shipping bulk?",
+            answer: "Yes. Upon buyer request, pre-shipment swatches can be submitted directly to accredited Jaipur/Delhi textile testing labs with costs billed at actuals."
+      }
+],
+    leadCta: {
+      title: "Request Certified Wash & Rub Test Reports on Your Prints",
+      description: "Ensure zero staining complaints across global stockists with pre-tested AZO-free printing and documented quality inspections.",
+      primaryBtnText: "Speak With Export QA Desk (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "desert-climate-shapes-rajasthan-textiles",
     slug: "desert-climate-shapes-rajasthan-textiles",
     title: "Sun Curing & River Washing: Why Rajasthan's Desert Climate Shapes Textiles",

@@ -288,7 +288,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'fabric colorfastness testing standards',
     category: 'Quality Control',
     valueProp: 'Grade 1-5 grey scale, wet crocking vs dry crocking, xenon arc light exposure, and pre-treating.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'textile-colorfastness-iso-standards-guide'
   },
   {
