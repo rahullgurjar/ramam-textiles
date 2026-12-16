@@ -298,7 +298,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'future of indian handcrafts in global fashion',
     category: 'Industry Outlook',
     valueProp: 'Gen Z sustainability demand, fair trade artisan cooperatives, digital trace-backs, and luxury value.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'future-of-indian-handcrafts-modern-design'
   },
   {
