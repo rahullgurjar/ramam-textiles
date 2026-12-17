@@ -527,9 +527,6 @@ allRoutes.forEach(entry => {
       offers: {
         '@type': 'Offer',
         url: canonicalUrl,
-        priceCurrency: 'INR',
-        price: p.retailPrice,
-        priceValidUntil: '2027-12-31',
         availability: 'https://schema.org/InStock',
         itemCondition: 'https://schema.org/NewCondition',
         seller: {

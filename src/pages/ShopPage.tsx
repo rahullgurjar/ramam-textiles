@@ -1,12 +1,11 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { 
   Filter, SlidersHorizontal, Grid3X3, Grid2X2, X, ChevronDown, 
-  RotateCcw, Sparkles, Lock, Unlock, Search
+  RotateCcw, Sparkles, Search
 } from 'lucide-react';
 import { PRODUCTS, CATEGORIES } from '../data/products';
 import { COLLECTIONS } from '../data/collections';
 import { ProductCard } from '../components/ProductCard';
-import { useApp } from '../context/AppContext';
 import { Product } from '../types';
 import { resolveProductImage, resolveWebpImage } from '../utils/imageUtils';
 import { usePageSEO, DEFAULT_SEO } from '../utils/seo';
@@ -19,8 +18,6 @@ interface ShopPageProps {
 
 export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory, initialCollection }) => {
   usePageSEO(DEFAULT_SEO.shop);
-
-  const { isB2BPriceUnlocked } = useApp();
 
   // Filter States
   const [selectedCategory, setSelectedCategory] = useState<string>(initialCategory || 'all');
@@ -89,10 +86,6 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
       }
       return true;
     }).sort((a, b) => {
-      const priceA = a.indicativeRetailInr || a.wholesaleTiers[0]?.pricePerUnitInr || 0;
-      const priceB = b.indicativeRetailInr || b.wholesaleTiers[0]?.pricePerUnitInr || 0;
-      if (sortBy === 'price-low') return priceA - priceB;
-      if (sortBy === 'price-high') return priceB - priceA;
       if (sortBy === 'moq-low') return a.moq - b.moq;
       if (sortBy === 'name') return a.name.localeCompare(b.name);
       return 0; // featured default
@@ -305,8 +298,6 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
                   className="px-3.5 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs font-medium focus:outline-none focus:border-[#9B332C] text-[#1F1612]"
                 >
                   <option value="featured">Featured / Best Sellers</option>
-                  <option value="price-low">Price: Low to High</option>
-                  <option value="price-high">Price: High to Low</option>
                   <option value="moq-low">MOQ: Lowest First</option>
                   <option value="name">Product Name (A-Z)</option>
                 </select>

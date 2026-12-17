@@ -2,14 +2,13 @@ import React, { useState } from 'react';
 import { Product } from '../types';
 import { useApp } from '../context/AppContext';
 import { resolveProductImage, resolveWebpImage, resolveAvifImage } from '../utils/imageUtils';
+import { buildWhatsAppPriceEnquiryUrl } from '../utils/whatsapp';
 import { 
   ShoppingBag, 
-  Eye, 
-  Sparkles, 
   Layers, 
   Check, 
   FileText,
-  Lock,
+  MessageCircle,
   ArrowUpRight
 } from 'lucide-react';
 
@@ -19,7 +18,7 @@ interface ProductCardProps {
 }
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate }) => {
-  const { addToInquiry, openQuickQuote, formatPrice, isB2BPriceUnlocked } = useApp();
+  const { addToInquiry, openQuickQuote } = useApp();
   const [currentImgIndex, setCurrentImgIndex] = useState(0);
   const [selectedColor, setSelectedColor] = useState(product.colors[0] || 'Natural');
   const [selectedSize, setSelectedSize] = useState(product.sizes[0] || 'Standard');
@@ -149,23 +148,12 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
           </div>
         </div>
 
-        {/* Pricing / Wholesale CTA Block */}
+        {/* WhatsApp Price Enquiry & RFQ Action Block */}
         <div className="pt-2.5 border-t border-[#D4AF37]/30 mt-auto">
           <div className="flex items-center justify-between mb-3">
-            <div>
-              {isB2BPriceUnlocked ? (
-                <div className="flex flex-col">
-                  <span className="text-[10px] text-[#BE185D] uppercase tracking-wider font-semibold font-royal-title">Wholesale Tier 1</span>
-                  <span className="text-sm font-extrabold text-[#1E295B] font-royal-heading">
-                    {formatPrice(product.wholesaleTiers[0]?.pricePerUnitInr)} / unit
-                  </span>
-                </div>
-              ) : (
-                <div className="flex items-center gap-1.5 text-[11px] text-[#7E2822] font-bold font-royal-title">
-                  <Lock className="w-3 h-3 text-[#D4AF37]" />
-                  <span>Wholesale Rate On Request</span>
-                </div>
-              )}
+            <div className="flex items-center gap-1.5 text-[11px] text-emerald-700 font-bold font-royal-title">
+              <MessageCircle className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+              <span>Price on WhatsApp</span>
             </div>
 
             <span className="text-[11px] text-stone-500 font-medium">
@@ -174,24 +162,38 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
           </div>
 
           <div className="flex gap-2">
+            <a
+              href={buildWhatsAppPriceEnquiryUrl({
+                productName: product.name,
+                sku: product.sku,
+                quantity: product.moq,
+                color: selectedColor,
+                size: selectedSize,
+              })}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={e => e.stopPropagation()}
+              className="flex-1 py-2.5 px-3 min-h-[42px] text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-sm font-royal-title touch-manipulation bg-emerald-600 hover:bg-emerald-700 text-white border border-emerald-600 hover:shadow-md"
+              title="Enquire Price on WhatsApp (+91 70143 05557)"
+            >
+              <MessageCircle className="w-3.5 h-3.5 text-white shrink-0" />
+              <span>WhatsApp Price</span>
+            </a>
+
             <button
               onClick={handleQuickAdd}
-              className={`flex-1 py-2.5 px-3 min-h-[42px] text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-sm font-royal-title touch-manipulation ${
+              className={`min-h-[42px] py-2.5 px-3 text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center justify-center gap-1 shadow-sm font-royal-title touch-manipulation ${
                 isAdded 
                   ? 'bg-emerald-700 text-white' 
                   : 'bg-[#B81D5B] hover:bg-[#981247] text-white hover:opacity-95 border border-[#B81D5B] hover:shadow-md'
               }`}
+              title={`Add ${product.moq} pcs to RFQ Basket`}
+              aria-label={`Add ${product.name} to RFQ Basket`}
             >
               {isAdded ? (
-                <>
-                  <Check className="w-3.5 h-3.5 text-white" />
-                  <span>Added {product.moq} Pcs</span>
-                </>
+                <Check className="w-4 h-4 text-white" />
               ) : (
-                <>
-                  <ShoppingBag className="w-3.5 h-3.5 text-white" />
-                  <span>Add to RFQ</span>
-                </>
+                <ShoppingBag className="w-4 h-4 text-white" />
               )}
             </button>
 

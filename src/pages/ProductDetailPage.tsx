@@ -11,6 +11,7 @@ import { useApp } from '../context/AppContext';
 import { ProductCard } from '../components/ProductCard';
 import { InstagramIcon } from '../components/InstagramIcon';
 import { resolveProductImage, resolveWebpImage, resolveAvifImage } from '../utils/imageUtils';
+import { buildWhatsAppPriceEnquiryUrl } from '../utils/whatsapp';
 import { usePageSEO } from '../utils/seo';
 
 interface ProductDetailPageProps {
@@ -20,10 +21,8 @@ interface ProductDetailPageProps {
 
 export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNavigate }) => {
   const { 
-    formatPrice, 
     addToInquiry, 
     openQuickQuote, 
-    isB2BPriceUnlocked,
     showToast,
     openPolicyModal 
   } = useApp();
@@ -45,20 +44,6 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
   const [activeTab, setActiveTab] = useState<'details' | 'specs' | 'wholesale' | 'custom'>('details');
 
   const relatedProducts = PRODUCTS.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
-
-  const retailPrice = product.indicativeRetailInr || 2499;
-  const baseWholesalePrice = product.wholesaleTiers[0]?.pricePerUnitInr || Math.round(retailPrice * 0.55);
-
-  // Dynamic Volume Discount Calculation
-  const calculateTierPrice = (qty: number) => {
-    if (qty >= 500) return Math.round(baseWholesalePrice * 0.75); // 25% off tier
-    if (qty >= 200) return Math.round(baseWholesalePrice * 0.85); // 15% off tier
-    if (qty >= 100) return Math.round(baseWholesalePrice * 0.92); // 8% off tier
-    return baseWholesalePrice;
-  };
-
-  const currentUnitPrice = calculateTierPrice(quantity);
-  const totalEstimatedCost = currentUnitPrice * quantity;
 
   const handleAddToBasket = () => {
     addToInquiry({
@@ -271,33 +256,40 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
             </p>
           </div>
 
-          {/* Interactive Volume Pricing Tier Card */}
+          {/* WhatsApp Price Enquiry & Order Volume Card */}
           <div className="p-5 bg-[#FAF5EE] rounded-[28px] border border-[#D4AF37]/35 shadow-sm space-y-4">
-            <div className="flex items-baseline justify-between">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <span className="text-[10px] text-stone-500 font-royal-title uppercase tracking-wider block font-bold">Indicative Retail Benchmark</span>
-                <span className="text-xl sm:text-2xl font-playfair font-bold text-stone-400 line-through">
-                  {formatPrice(retailPrice)}
+                <span className="text-[10px] text-[#9B332C] font-royal-title uppercase tracking-wider block font-bold">
+                  Direct Factory &amp; Wholesale Quotation
                 </span>
-                <span className="text-xs text-stone-500 ml-1">/ unit</span>
+                <span className="text-lg sm:text-xl font-playfair font-bold text-[#241A16]">
+                  Enquire Price on WhatsApp
+                </span>
               </div>
 
-              <div className="text-right">
-                <span className="text-[10px] text-[#9B332C] font-royal-title font-bold uppercase tracking-wider block">
-                  Current Tier Rate ({quantity} Pcs)
-                </span>
-                <span className="text-2xl sm:text-3xl font-playfair font-bold text-[#9B332C]">
-                  {formatPrice(currentUnitPrice)}
-                </span>
-                <span className="text-xs text-stone-600 ml-1 font-medium">/ piece</span>
-              </div>
+              <a
+                href={buildWhatsAppPriceEnquiryUrl({
+                  productName: product.name,
+                  sku: product.sku,
+                  quantity,
+                  color: selectedColor,
+                  size: selectedSize,
+                })}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold font-royal-title uppercase tracking-wider shadow-sm transition-colors"
+              >
+                <MessageCircle className="w-3.5 h-3.5" />
+                <span>+91 70143 05557</span>
+              </a>
             </div>
 
             {/* Interactive Quantity Slider */}
             <div className="space-y-2 pt-2 border-t border-[#D4AF37]/25">
               <div className="flex justify-between text-xs font-royal-title font-bold text-[#241A16]">
-                <span>Select Order Volume</span>
-                <span className="text-[#9B332C]">{quantity} Units (Est: {formatPrice(totalEstimatedCost)})</span>
+                <span>Select Target Quantity</span>
+                <span className="text-[#9B332C]">{quantity} Units</span>
               </div>
               <input
                 type="range"
@@ -329,7 +321,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
                   }`}
                 >
-                  100 pcs (-8%)
+                  100 pcs (Bulk Tier 2)
                 </button>
                 <button
                   type="button"
@@ -340,7 +332,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
                   }`}
                 >
-                  200 pcs (-15%)
+                  200 pcs (Bulk Tier 3)
                 </button>
                 <button
                   type="button"
@@ -351,7 +343,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
                   }`}
                 >
-                  500+ pcs (-25%)
+                  500+ pcs (Enterprise)
                 </button>
               </div>
             </div>
@@ -418,9 +410,25 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
 
           {/* Primary Action Buttons */}
           <div className="space-y-3 pt-2">
+            <a
+              href={buildWhatsAppPriceEnquiryUrl({
+                productName: product.name,
+                sku: product.sku,
+                quantity,
+                color: selectedColor,
+                size: selectedSize,
+              })}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full py-4 px-6 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 rounded-full shadow-lg transition-all font-royal-title"
+            >
+              <MessageCircle className="w-4 h-4 text-white" />
+              <span>Enquire Price on WhatsApp (+91 70143 05557)</span>
+            </a>
+
             <button
               onClick={handleAddToBasket}
-              className="pill-btn-rani w-full py-4 text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 rounded-full shadow-lg"
+              className="pill-btn-rani w-full py-3.5 text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 rounded-full shadow-md"
             >
               <Package className="w-4 h-4" />
               <span>Add {quantity} Pcs to Wholesale RFQ Basket</span>
@@ -519,7 +527,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 : ''
             }`}
           >
-            Wholesale Price Tiers &amp; MOQ
+            MOQ Tiers &amp; Lead Times
           </button>
           <button
             onClick={() => setActiveTab('custom')}
@@ -592,49 +600,49 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
           {activeTab === 'wholesale' && (
             <div className="max-w-4xl space-y-4">
               <h3 className="font-playfair text-lg font-bold text-[#241A16]">
-                Tiered Wholesale FOB Pricing Matrix (Jaipur Port / Airport)
+                Wholesale Order Volume Tiers &amp; Production Lead Times
               </h3>
               <div className="overflow-x-auto rounded-2xl border border-[#D4AF37]/35 shadow-md">
                 <table className="w-full text-left text-xs bg-[#FAF5EE]">
                   <thead className="bg-[#FAF0EB] text-[#6B2824] border-b border-[#D4AF37]/35 font-royal-title uppercase tracking-wider font-bold">
                     <tr>
                       <th className="p-3.5">Order Quantity</th>
-                      <th className="p-3.5">Discount Tier</th>
-                      <th className="p-3.5">Estimated Price / Piece</th>
+                      <th className="p-3.5">Tier Category</th>
+                      <th className="p-3.5">Price Enquiry</th>
                       <th className="p-3.5">Production Lead Time</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#D4AF37]/20 text-[#241A16]">
-                    <tr className="hover:bg-[#F0E6D8]/60 transition-colors">
-                      <td className="p-3.5 font-semibold">Sample (1 - 10 pcs)</td>
-                      <td className="p-3.5">Sample Rate</td>
-                      <td className="p-3.5 font-bold">{formatPrice(retailPrice)}</td>
-                      <td className="p-3.5">3 - 5 Days</td>
-                    </tr>
-                    <tr className="bg-[#F7ECE5]/60 hover:bg-[#F7ECE5] transition-colors">
-                      <td className="p-3.5 font-semibold">Tier 1 ({product.moq} - 99 pcs)</td>
-                      <td className="p-3.5 text-[#9B332C] font-bold">Standard Wholesale</td>
-                      <td className="p-3.5 font-bold text-[#9B332C]">{formatPrice(baseWholesalePrice)}</td>
-                      <td className="p-3.5">12 - 15 Days</td>
-                    </tr>
-                    <tr className="hover:bg-[#F0E6D8]/60 transition-colors">
-                      <td className="p-3.5 font-semibold">Tier 2 (100 - 199 pcs)</td>
-                      <td className="p-3.5 text-[#9B332C] font-bold">8% Volume Discount</td>
-                      <td className="p-3.5 font-bold text-[#9B332C]">{formatPrice(Math.round(baseWholesalePrice * 0.92))}</td>
-                      <td className="p-3.5">15 - 18 Days</td>
-                    </tr>
-                    <tr className="bg-[#F7ECE5]/60 hover:bg-[#F7ECE5] transition-colors">
-                      <td className="p-3.5 font-semibold">Tier 3 (200 - 499 pcs)</td>
-                      <td className="p-3.5 text-[#9B332C] font-bold">15% Volume Discount</td>
-                      <td className="p-3.5 font-bold text-[#9B332C]">{formatPrice(Math.round(baseWholesalePrice * 0.85))}</td>
-                      <td className="p-3.5">20 - 25 Days</td>
-                    </tr>
-                    <tr className="hover:bg-[#F0E6D8]/60 transition-colors">
-                      <td className="p-3.5 font-semibold">Tier 4 (500+ pcs)</td>
-                      <td className="p-3.5 text-[#9B332C] font-bold">25% Enterprise Contract Rate</td>
-                      <td className="p-3.5 font-bold text-[#9B332C]">{formatPrice(Math.round(baseWholesalePrice * 0.75))}</td>
-                      <td className="p-3.5">25 - 30 Days</td>
-                    </tr>
+                    {[
+                      { label: 'Sample (1 - 10 pcs)', tier: 'Proto-Sample Run', qty: 5, lead: '3 - 5 Days', tinted: false },
+                      { label: `Tier 1 (${product.moq} - 99 pcs)`, tier: 'Standard Wholesale', qty: product.moq, lead: '12 - 15 Days', tinted: true },
+                      { label: 'Tier 2 (100 - 199 pcs)', tier: 'Bulk Boutique Discount', qty: 100, lead: '15 - 18 Days', tinted: false },
+                      { label: 'Tier 3 (200 - 499 pcs)', tier: 'Multi-Store Export Rate', qty: 200, lead: '20 - 25 Days', tinted: true },
+                      { label: 'Tier 4 (500+ pcs)', tier: 'Enterprise Contract Rate', qty: 500, lead: '25 - 30 Days', tinted: false },
+                    ].map(row => (
+                      <tr key={row.label} className={row.tinted ? 'bg-[#F7ECE5]/60 hover:bg-[#F7ECE5] transition-colors' : 'hover:bg-[#F0E6D8]/60 transition-colors'}>
+                        <td className="p-3.5 font-semibold">{row.label}</td>
+                        <td className="p-3.5 text-[#9B332C] font-bold">{row.tier}</td>
+                        <td className="p-3.5">
+                          <a
+                            href={buildWhatsAppPriceEnquiryUrl({
+                              productName: product.name,
+                              sku: product.sku,
+                              quantity: row.qty,
+                              color: selectedColor,
+                              size: selectedSize,
+                            })}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800 font-bold underline"
+                          >
+                            <MessageCircle className="w-3.5 h-3.5" />
+                            <span>Enquire Price on WhatsApp</span>
+                          </a>
+                        </td>
+                        <td className="p-3.5">{row.lead}</td>
+                      </tr>
+                    ))}
                   </tbody>
                 </table>
               </div>
@@ -741,20 +749,27 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
       {/* Sticky Mobile Bottom Action Bar (positioned cleanly above MobileBottomBar on phones) */}
       <div className="lg:hidden fixed bottom-[calc(4.15rem+env(safe-area-inset-bottom))] md:bottom-0 inset-x-0 bg-[#FAF5EE]/95 backdrop-blur-md border-t border-[#D4AF37]/35 px-3 py-2.5 md:pb-[max(0.75rem,env(safe-area-inset-bottom))] z-30 shadow-lg flex items-center gap-2">
         <a
-          href="https://www.instagram.com/ramamtextiles"
+          href={buildWhatsAppPriceEnquiryUrl({
+            productName: product.name,
+            sku: product.sku,
+            quantity,
+            color: selectedColor,
+            size: selectedSize,
+          })}
           target="_blank"
           rel="noopener noreferrer"
-          className="min-w-[44px] min-h-[44px] p-2.5 rounded-full bg-[#9B332C] text-white shrink-0 shadow flex items-center justify-center hover:scale-105 transition-all touch-manipulation"
-          title="Instagram Direct Inquiry"
+          className="flex-1 min-h-[44px] py-2.5 px-3 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase rounded-full shadow-md flex items-center justify-center gap-1.5 touch-manipulation"
+          title="Enquire Price on WhatsApp"
         >
-          <InstagramIcon className="w-4 h-4 text-white" />
+          <MessageCircle className="w-4 h-4 shrink-0 text-white" />
+          <span className="truncate">WhatsApp Price</span>
         </a>
         <button
           onClick={handleAddToBasket}
           className="flex-1 min-h-[44px] pill-btn-rani py-2.5 px-3 text-xs font-bold uppercase rounded-full shadow-md flex items-center justify-center gap-1.5 touch-manipulation"
         >
           <Package className="w-4 h-4 shrink-0" />
-          <span className="truncate">Add to RFQ ({formatPrice(currentUnitPrice)})</span>
+          <span className="truncate">Add to RFQ</span>
         </button>
       </div>
 

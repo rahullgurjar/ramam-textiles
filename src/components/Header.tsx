@@ -17,7 +17,7 @@ import {
   MessageCircle,
   BookOpen
 } from 'lucide-react';
-import { useApp, CURRENCIES } from '../context/AppContext';
+import { useApp } from '../context/AppContext';
 import { CATEGORIES } from '../data/products';
 import { FEATURED_JOURNAL_PREVIEWS, TOTAL_JOURNAL_COUNT } from '../data/featuredJournal';
 import { InstagramIcon } from './InstagramIcon';
@@ -34,16 +34,12 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
     openInquiryDrawer,
     openSearch,
     openQuickQuote,
-    currency,
-    setCurrencyCode,
-    isB2BPriceUnlocked,
     isMobileMenuOpen,
     setIsMobileMenuOpen
   } = useApp();
 
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeMegaMenu, setActiveMegaMenu] = useState<string | null>(null);
-  const [isCurrencyDropdownOpen, setIsCurrencyDropdownOpen] = useState(false);
 
   const totalInquiryCount = inquiryItems.reduce((sum, item) => sum + item.quantity, 0);
 
@@ -356,41 +352,6 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
               <Search className="w-4 h-4" />
             </button>
 
-            {/* Currency Selector */}
-            <div className="relative hidden sm:block shrink-0">
-              <button
-                onClick={() => setIsCurrencyDropdownOpen(!isCurrencyDropdownOpen)}
-                className="flex items-center gap-1 text-[#241A16] hover:text-[#9B332C] transition-colors cursor-pointer py-1.5 px-2 text-xs font-semibold rounded-lg hover:bg-[#FAF0EB] whitespace-nowrap"
-                title="Select Currency"
-              >
-                <span>{currency.code}</span>
-                <span className="text-[#9B332C] font-bold">{currency.symbol}</span>
-                <ChevronDown className="w-3 h-3 opacity-40 ml-0.5" />
-              </button>
-
-              {isCurrencyDropdownOpen && (
-                <div
-                  className="absolute right-0 mt-1 w-40 bg-[#FAF5EE] border border-[#D4AF37]/45 rounded-xl shadow-2xl py-1 z-50 animate-fade-in text-[#241A16]"
-                  onMouseLeave={() => setIsCurrencyDropdownOpen(false)}
-                >
-                  {Object.entries(CURRENCIES).map(([code, item]) => (
-                    <button
-                      key={code}
-                      onClick={() => {
-                        setCurrencyCode(code as any);
-                        setIsCurrencyDropdownOpen(false);
-                      }}
-                      className={`w-full text-left px-3.5 py-1.5 text-xs flex justify-between items-center transition-colors ${currency.code === code ? 'bg-[#FAF0EB] text-[#9B332C] font-bold' : 'hover:bg-[#F5EDE1]'
-                        }`}
-                    >
-                      <span>{item.label}</span>
-                      <span className="text-[#9B332C] font-semibold">{item.symbol}</span>
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-
             {/* BAG Icon with delicate ruby count badge */}
             <button
               onClick={openInquiryDrawer}
@@ -618,21 +579,6 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                   <Mail className="w-3.5 h-3.5 text-[#9B332C]" />
                   <span>Email Desk</span>
                 </a>
-              </div>
-
-              <div className="flex items-center justify-between px-1">
-                <span className="text-xs text-stone-600 font-royal-title uppercase font-bold">Currency:</span>
-                <select
-                  value={currency.code}
-                  onChange={(e) => setCurrencyCode(e.target.value as any)}
-                  className="px-2.5 py-1 bg-[#FAF5EE] border border-[#D4AF37]/45 rounded-lg text-xs font-semibold text-[#241A16]"
-                >
-                  {Object.entries(CURRENCIES).map(([code, item]) => (
-                    <option key={code} value={code}>
-                      {item.label} ({item.symbol})
-                    </option>
-                  ))}
-                </select>
               </div>
 
               <a

@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
-import { X, FileText, CheckCircle2, ShieldCheck, Layers, Sparkles, Mail, AlertTriangle } from 'lucide-react';
+import { X, FileText, CheckCircle2, ShieldCheck, Layers, Sparkles, Mail, AlertTriangle, MessageCircle } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { Product } from '../types';
 import { InstagramIcon } from './InstagramIcon';
 import { resolveProductImage, resolveWebpImage } from '../utils/imageUtils';
 import { submitToGoogleSheet } from '../utils/googleScript';
 import { validateComprehensiveLead } from '../utils/formValidation';
+import { buildWhatsAppPriceEnquiryUrl } from '../utils/whatsapp';
 import { CountrySelect } from './CountrySelect';
 import { PhoneInputWithCountry } from './PhoneInputWithCountry';
 
@@ -294,7 +295,7 @@ export const QuickQuoteModal: React.FC = () => {
                 ></textarea>
               </div>
 
-              <div className="pt-2">
+              <div className="pt-2 space-y-2">
                 <button
                   type="submit"
                   className="w-full pill-btn-rose py-3 text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 rounded-full shadow-lg"
@@ -302,6 +303,20 @@ export const QuickQuoteModal: React.FC = () => {
                   <FileText className="w-4 h-4 text-white" />
                   <span>Request Tiered Wholesale Quotation</span>
                 </button>
+                <a
+                  href={buildWhatsAppPriceEnquiryUrl({
+                    productName: activeQuoteProduct.name,
+                    sku: activeQuoteProduct.sku,
+                    quantity,
+                    customMessage: notes || undefined,
+                  })}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 rounded-full shadow transition-colors"
+                >
+                  <MessageCircle className="w-4 h-4 text-white" />
+                  <span>Enquire Price Directly on WhatsApp</span>
+                </a>
               </div>
             </form>
           )}

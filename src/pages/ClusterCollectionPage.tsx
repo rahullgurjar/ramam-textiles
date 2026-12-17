@@ -17,6 +17,7 @@ import { SEO_CLUSTERS, SEOClusterData } from '../data/seoClusters';
 import { ALL_CLUSTER_KEYWORDS, KeywordEntry } from '../data/allClusterKeywords';
 import { PRODUCTS } from '../data/products';
 import { resolveProductImage, resolveWebpImage } from '../utils/imageUtils';
+import { buildWhatsAppPriceEnquiryUrl } from '../utils/whatsapp';
 import { usePageSEO } from '../utils/seo';
 
 interface ClusterCollectionPageProps {
@@ -354,11 +355,20 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
                   </div>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-stone-200 flex items-center justify-between text-xs">
-                  <div>
-                    <span className="text-[10px] uppercase tracking-wider text-stone-500 block font-royal-title font-semibold">Indicative Retail</span>
-                    <span className="font-bold text-[#241A16] text-sm">₹{prod.indicativeRetailInr || 999}</span>
-                  </div>
+                <div className="pt-4 mt-4 border-t border-stone-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <a
+                    href={buildWhatsAppPriceEnquiryUrl({
+                      productName: prod.name,
+                      sku: prod.sku,
+                      quantity: prod.moq,
+                    })}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={e => e.stopPropagation()}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-royal-title font-bold text-[11px] uppercase tracking-wider shadow-sm transition-colors"
+                  >
+                    <span>WhatsApp Price</span>
+                  </a>
                   <span className="text-[#9B332C] font-royal-title font-bold uppercase tracking-wider group-hover:underline inline-flex items-center gap-1">
                     <span>View Specifications</span>
                     <ArrowRight className="w-3.5 h-3.5" />

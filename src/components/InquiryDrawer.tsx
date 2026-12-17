@@ -14,13 +14,15 @@ import {
   ArrowRight, 
   ShieldCheck,
   Sparkles,
-  AlertCircle
+  AlertCircle,
+  MessageCircle
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { InstagramIcon } from './InstagramIcon';
 import { resolveProductImage, resolveWebpImage } from '../utils/imageUtils';
 import { submitToGoogleSheet } from '../utils/googleScript';
 import { validateComprehensiveLead } from '../utils/formValidation';
+import { buildWhatsAppBasketEnquiryUrl } from '../utils/whatsapp';
 import { CountrySelect } from './CountrySelect';
 import { PhoneInputWithCountry } from './PhoneInputWithCountry';
 
@@ -456,6 +458,16 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                       <FileText className="w-4 h-4 text-white" />
                       <span>{isSubmitting ? 'Generating Quotation Ticket...' : 'Submit Official Wholesale RFQ'}</span>
                     </button>
+
+                    <a
+                      href={buildWhatsAppBasketEnquiryUrl(inquiryItems)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 rounded-full shadow transition-colors"
+                    >
+                      <MessageCircle className="w-4 h-4 text-white" />
+                      <span>Enquire Prices on WhatsApp (+91 70143 05557)</span>
+                    </a>
 
                     <a
                       href="https://www.instagram.com/ramamtextiles"
