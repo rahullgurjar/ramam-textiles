@@ -318,7 +318,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'shade variation hand block printing tolerance',
     category: 'Quality Control',
     valueProp: 'Batch-to-batch variation in natural indigo vs reactive prints and cutting bundle control.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'shade-variation-hand-block-printing-tolerance'
   },
   {
