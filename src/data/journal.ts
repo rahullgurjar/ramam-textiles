@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "cotton-batting-vs-polyfill-quilted-tote-bags",
+    slug: "cotton-batting-vs-polyfill-quilted-tote-bags",
+    title: "Quilted Cotton Batting vs Poly-Fill Wadding: Which Is Better for Travel Duffles & Totes?",
+    category: "Fabric Sourcing",
+    readTime: "7 min read",
+    publishedDate: "December 18, 2026",
+    excerpt: "Compare carded pure cotton batting vs synthetic polyester wadding inside Jaipur quilted duffle bags, cosmetic pouches, and eco-conscious luggage.",
+    coverImage: "/products/duffle-pink-botanical.jpg",
+    author: {
+      name: "Quilted Luggage Engineering Desk",
+      role: "Bag Construction Lead at Ramam Textiles",
+      bio: "Designing high-resilience quilted travel duffles, Airwrap organizers, and cosmetic pouches using natural cotton batting in Jaipur."
+    },
+    contentSections: [
+      {
+            heading: "What Hides Inside a Quilted Bag Matters More Than Buyers Think",
+            subheading: "Why Cheap Wholesale Duffles Feel Spongy and Melt Under Warm Irons",
+            body: "Pick up two seemingly identical floral quilted weekender bags online, and one collapses flat after one flight while the other stays softly sculpted.\n\nMost discount export bags cut corners by stuffing shiny low-density polyester foam or scrap synthetic poly-fill inside thin printed shells.\n\nInspecting internal batting fibers separates authentic plastic-free heirloom luggage from disposable synthetic knockoffs."
+      },
+      {
+            heading: "1. Carded 100% Pure Cotton Batting: Breathable Structure & Eco Value",
+            subheading: "Zero Plastic Off-Gassing, Soft Drape & Safe Steam Pressing",
+            body: "Pure combed cotton batting lays flat, even sheets of natural carded fibers stitched at crisp half-inch quilting channels.\n\nUnlike stiff springy polyester sheets that puff artificially, natural cotton batting molds comfortably against a traveler's hip while shielding fragile glass bottles.\n\nBest of all, it allows retailers to truthfully market 100% biodegradable cotton construction inside and out.",
+            bullets: [
+                  "Breathable Comfort: Zero clammy trapped heat or plastic squeak during travel",
+                  "Heat-Iron Safe: Can be pressed gently on cotton heat settings without melting internal fibers",
+                  "Plastic-Free Integrity: Aligns 100% with conscious slow-fashion and clean gift positioning"
+            ]
+      },
+      {
+            heading: "2. When Dense Poly-Wadding Competes—And Where It Fails",
+            subheading: "Lightweight Loft versus Clumping and Landfill Persistence",
+            body: "Synthetic polyester needle-punch wadding weighs slightly less and dries marginally faster after rain.\n\nHowever, cheap loose poly-fill breaks free through stitching holes (\"bearding\"), traps body odors, and voids eco-friendly biodegradable product claims."
+      },
+      {
+            heading: "3. Why Stitch Spacing (1/2-Inch Channels) Prevents Lumpiness",
+            subheading: "High-Density Quilting Engineered for Heavy Airport Transit",
+            body: "Regardless of batting choice, wide 3-inch quilt squares let internal wadding bunch awkwardly into one corner after the first gentle wash.\n\nTight parallel half-inch stitching channels lock cotton batting fibers permanently across every square centimeter of fabric."
+      },
+      {
+            quote: "Never wrap pure hand-printed Jaipur cotton around hidden crude-oil polyester stuffing; keep the heart as pure as the print.",
+            body: "Every Ramam Textiles duffle, cosmetic vanity case, and weekender tote uses clean carded cotton batting anchored by tight quilting channels."
+      }
+],
+    tags: ["Cotton Batting","Quilted Bags","Travel Duffles","Eco Luggage","Bag Manufacturing"],
+    table: {
+      caption: "Internal Wadding Comparison for Quilted Cotton Bags & Pouches",
+      headers: [
+            "Construction Metric",
+            "Carded 100% Cotton Batting",
+            "Synthetic Polyester Wadding"
+      ],
+      rows: [
+            [
+                  "Environmental Profile",
+                  "100% Natural & Biodegradable fiber",
+                  "Non-biodegradable petrochemical plastic"
+            ],
+            [
+                  "Tactile Handfeel",
+                  "Plush, dense, structured heirloom drape",
+                  "Bouncy, airy, often stiff or springy"
+            ],
+            [
+                  "Steam Iron Safety",
+                  "Presses safely on standard cotton temperature",
+                  "Risks melting or shrinking flat permanently"
+            ],
+            [
+                  "Long-Term Wear",
+                  "Softens and settles smoothly inside tight channels",
+                  "Prone to bearding through needle holes over time"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Does 100% cotton batting shrink inside a quilted travel bag after washing?",
+            answer: "Tight half-inch parallel quilting locks cotton batting securely to the outer shell, keeping any gentle crinkle uniform like classic heirloom quilts."
+      },
+      {
+            question: "What batting weight (GSM) works best for travel duffles vs small cosmetic pouches?",
+            answer: "Small vanity pouches perform well at 150–180 GSM batting, whereas spacious weekender duffles and padded laptop sleeves use thick 220–280 GSM batting."
+      },
+      {
+            question: "Can your factory manufacture private-label quilted bags with custom internal slip pockets?",
+            answer: "Yes. We customize pocket layouts, water-resistant cotton linings, luggage sleeves, and brass zipper pulls starting from 25 pieces per style."
+      }
+],
+    leadCta: {
+      title: "Order Physical Samples of Our 100% Cotton Quilted Bags",
+      description: "Feel the plush difference of carded cotton batting and tight channel quilting firsthand before ordering bulk inventory.",
+      primaryBtnText: "Request Bag Sample Kit (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "shade-variation-hand-block-printing-tolerance",
     slug: "shade-variation-hand-block-printing-tolerance",
     title: "What Is Shade Variation in Hand Block Printing & What Tolerance Is Normal?",

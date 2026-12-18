@@ -328,7 +328,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'cotton batting vs polyfill quilted tote bags',
     category: 'Fabric Sourcing',
     valueProp: 'Biodegradable carded cotton padding vs synthetic poly-fill, stitch density, and steam iron safety.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'cotton-batting-vs-polyfill-quilted-tote-bags'
   },
   {
