@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "can-you-wash-quilted-cotton-bags-in-washing-machine",
+    slug: "can-you-wash-quilted-cotton-bags-in-washing-machine",
+    title: "Can You Wash Quilted Block Print Bags in a Machine? Complete Buyer Care Guide",
+    category: "Care & Maintenance",
+    readTime: "6 min read",
+    publishedDate: "December 19, 2026",
+    excerpt: "Prevent shrinkage, bent piping, and indigo dye fade: learn exactly when spot-cleaning works best and how to safely machine-wash Jaipur quilted bags.",
+    coverImage: "/products/vanity-trio-turquoise.jpg",
+    author: {
+      name: "Customer Care & Longevity Desk",
+      role: "Product Durability Specialist at Ramam Textiles",
+      bio: "Testing laundering durability across channel-quilted cotton luggage, ruffle totes, and multi-piece vanity cases."
+    },
+    contentSections: [
+      {
+            heading: "The Short Answer: Gentle Cold Machine Wash Works—If Prepped Right",
+            subheading: "Why Heat and Hard Spin Cycles Twist Cotton Straps & Zippers",
+            body: "Travel duffles and daily totes pick up airport scuffs, spilled foundation, and sunscreen smudges fast.\n\nYes, pure 100% cotton quilted bags crafted in Jaipur CAN go into a gentle cold washing cycle without unravelling—provided you avoid three laundry traps.\n\nHot water, abrasive spin agitation, and tumble dryers are the only enemies that shrink cotton shells or bend firm base piping."
+      },
+      {
+            heading: "1. First Choice: 3-Minute Targeted Spot-Cleaning for Routine Maintenance",
+            subheading: "Keeping Crisp Padding Firm Without Full Water Immersion",
+            body: "Unless a whole protein smoothie spilled inside your cosmetic kit, full soaking is rarely needed.\n\nDampen a soft white microfiber towel in cold water with two drops of clear mild liquid soap, blot stained fabric softly, and dab clean with plain cool water.",
+            bullets: [
+                  "Empty every interior slip pocket completely before spot-blotting or soaking",
+                  "Avoid scrubbing dry pigment print faces with stiff bristles, which fuzzes cotton yarn tips",
+                  "Stuff lightly with dry rolled towels while drying so structured cylindrical duffles hold round volume"
+            ]
+      },
+      {
+            heading: "2. Safe Step-by-Step Cold Machine Wash Protocol",
+            subheading: "Mesh Laundry Bags, Zero Spin & Shade Air-Drying",
+            body: "When a weekend bag genuinely needs a deep refresh, zip the brass top closure shut completely so zipper teeth cannot snag quilted stitching.\n\nSlip the entire bag inside a large zippered cotton pillowcase or mesh laundry sack.\n\nRun a delicate wool/handwash cycle strictly at cold water (under 25°C) using gentle pH-neutral soap and lowest spin speed."
+      },
+      {
+            heading: "3. Why You Should Never Tumble-Dry Hand-Block Quilted Luggage",
+            subheading: "Reshaping Damp Seams Gently Before Flat Shade Drying",
+            body: "High tumble heat shrinks cotton exteriors faster than interior cotton batting and dulls natural botanical prints.\n\nPress out surplus water gently inside a clean bath towel, straighten piping seams by hand, and dry outdoors in breezy shade."
+      },
+      {
+            quote: "Wash quilted cotton cold inside a pillowcase, dry flat in shade, and a handcrafted duffle stays travel-ready for years.",
+            body: "Stockists who share these exact 4 care steps upfront see high customer satisfaction and strong repeat gifting sales."
+      }
+],
+    tags: ["Wash Quilted Bag","Care Instructions","Block Print Tote","Duffle Care","Travel Accessories"],
+    table: {
+      caption: "Care Decision Matrix for Jaipur Quilted Cotton Accessories",
+      headers: [
+            "Product Type",
+            "Recommended Method",
+            "Max Water Temp",
+            "Drying Rule"
+      ],
+      rows: [
+            [
+                  "Spacious Travel Duffle / Weekender",
+                  "Spot clean or Mesh-bag Delicate Cold",
+                  "20°C – 25°C Cold",
+                  "Stuff with towels & dry in shade"
+            ],
+            [
+                  "Cosmetic & Vanity Pouch Sets",
+                  "Gentle cold hand wash separately",
+                  "20°C Cold",
+                  "Unzip open & hang upside down in shade"
+            ],
+            [
+                  "Ruffle Tote Bags",
+                  "Cold gentle soak + flat press",
+                  "20°C Cold",
+                  "Warm cotton steam iron ruffles gently"
+            ],
+            [
+                  "Structured Airwrap & Laptop Cases",
+                  "Spot-clean exterior with damp cloth",
+                  "Cool damp cloth",
+                  "Air dry open flat away from heat vents"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Will quilted cotton vanity bags shrink if washed in cold water?",
+            answer: "No noticeable shrinkage occurs when washed strictly cold and dried naturally without tumble dryer heat."
+      },
+      {
+            question: "Will dark indigo or hot pink prints stain lighter quilted lining inside?",
+            answer: "Our AZO-free reactive prints are pre-washed cleanly; however, always wash deep natural indigo pieces separately on the very first soak using plain cold water."
+      },
+      {
+            question: "Can I iron creases out of my quilted cotton duffle bag?",
+            answer: "Yes. Press lightly with warm steam through a damp pressing cloth along exterior panels, avoiding direct plastic or zipper teeth."
+      }
+],
+    leadCta: {
+      title: "Stock Retail-Ready Quilted Luggage Backed by Care Labels",
+      description: "Equip your boutique with durable, machine-safe AZO-free cotton bags printed, quilted, and inspected in Jaipur.",
+      primaryBtnText: "Order Wholesale Line Sheet (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "cotton-batting-vs-polyfill-quilted-tote-bags",
     slug: "cotton-batting-vs-polyfill-quilted-tote-bags",
     title: "Quilted Cotton Batting vs Poly-Fill Wadding: Which Is Better for Travel Duffles & Totes?",

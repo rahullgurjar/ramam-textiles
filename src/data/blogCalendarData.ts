@@ -338,7 +338,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'can you wash quilted cotton bags in washing machine',
     category: 'Care & Maintenance',
     valueProp: 'Spot cleaning vs cold mesh laundry cycles, preventing strap twisting, and shade drying.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'can-you-wash-quilted-cotton-bags-in-washing-machine'
   },
   {
