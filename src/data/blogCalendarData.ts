@@ -348,7 +348,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'custom wooden printing block carving cost durability',
     category: 'Design & Tech',
     valueProp: 'Sheesham vs teak lifespan (3,000+ meters), sesame oil curing, and private block vaulting.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'custom-wooden-printing-block-carving-cost-durability'
   },
   {

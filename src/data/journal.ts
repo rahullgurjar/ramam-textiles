@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "custom-wooden-printing-block-carving-cost-durability",
+    slug: "custom-wooden-printing-block-carving-cost-durability",
+    title: "How Much Does Custom Wooden Block Carving Cost & How Long Does It Last?",
+    category: "Design & Tech",
+    readTime: "8 min read",
+    publishedDate: "December 20, 2026",
+    excerpt: "Break down transparent custom wooden block carving costs in Jaipur: Sheesham vs Teak wood life span, multi-color block sets, and repeat durability.",
+    coverImage: "/products/sanganeri-vs-bagru.jpg",
+    author: {
+      name: "Master Woodcarving Desk",
+      role: "Block Carving Supervisor at Ramam Textiles",
+      bio: "Commissioning hand-chiseled Sheesham and seasoned Teak printing blocks from generational Pethapur and Jaipur carving families."
+    },
+    contentSections: [
+      {
+            heading: "Why Custom Printing Blocks Are a Smart Once-Per-Collection Asset",
+            subheading: "Affordable Upfront Tooling Versus Pricey Rotary Screen Cylinders",
+            body: "Fashion startups often fear custom print setups require thousands of dollars in rotary laser-engraved metal screens.\n\nHand-carved Indian printing blocks invert that equation dramatically.\n\nFor modest artisan carving fees measured per block color, brands lock in proprietary bespoke prints usable across dozens of production re-orders."
+      },
+      {
+            heading: "1. What Determines Custom Wooden Block Carving Pricing?",
+            subheading: "Block Footprint, Color Separation Count & Relief Complexity",
+            body: "Unlike flat digital setup charges, block carving prices scale directly with hand-chiseling hours.\n\nA bold single-color geometric motif takes one day to carve cleanly, whereas an intricate four-color floral vine requires four separately carved registering blocks.\n\nKeeping custom designs under 8 x 10 inches and two to three spot colors keeps tooling budgets delightfully accessible.",
+            bullets: [
+                  "1-Color Bold Block (6x6 in): Quickest turnaround (3–4 days) and lowest tooling investment",
+                  "2-to-3 Color Floral Register Set (7x9 in): Standard boutique balance (5–7 days carving time)",
+                  "Intricate Multi-Block Lace Border Sets: Higher chisel time for razor-fine Rekh linework"
+            ]
+      },
+      {
+            heading: "2. How Many Meters Can One Well-Cured Teak or Sheesham Block Stamp?",
+            subheading: "Soaking in Sesame Oil & Avoiding Extreme Kiln Moisture",
+            body: "Freshly carved teakwood blocks soak for 10 to 15 days in warm mustard or sesame oil before hitting the dye tray.\n\nThat deep oil bath prevents fine wood grain from absorbing water, swelling, or cracking under relentless damp dye baths.\n\nProperly oiled and dried gently between print batches, a master teak block stamps crisp patterns across 3,000 to 5,000+ meters easily."
+      },
+      {
+            heading: "3. Client Exclusivity & Secure Block Archiving Policies",
+            subheading: "Keeping Proprietary Artwork Locked Safely Between Seasonal Runs",
+            body: "Many boutique buyers hesitate to pay setup fees unless assured their unique logo or print stays strictly private.\n\nAt Ramam Textiles, every client-funded block is stamped with a private customer ID and shelved safely inside our dry storage racks for exclusive re-orders."
+      },
+      {
+            quote: "Seasoned teak soaked warm in pure oil resists water warping for years—outlasting dozens of seasonal capsule drops.",
+            body: "Share your custom motif vector or simple sketch, and we provide exact per-block carving quotes upfront alongside fabric print rates."
+      }
+],
+    tags: ["Custom Block Carving","Sheesham Blocks","Teak Woodblocks","Private Label Print","Jaipur OEM"],
+    table: {
+      caption: "Custom Block Tooling Factors & Lifecycle Benchmarks",
+      headers: [
+            "Block Spec Tier",
+            "Avg Carve Lead Time",
+            "Expected Print Lifespan",
+            "Best Ideal Application"
+      ],
+      rows: [
+            [
+                  "1-Color Bold Motif / Brand Logo",
+                  "3 – 4 Business Days",
+                  "4,000+ Meters",
+                  "Monogram tote tags, simple border prints, solids"
+            ],
+            [
+                  "2-Color Registered Floral Set",
+                  "5 – 6 Business Days",
+                  "3,000–4,000 Meters",
+                  "Signature boutique midi dresses & quilted pouches"
+            ],
+            [
+                  "3-to-4 Color Detailed Mughal",
+                  "6 – 8 Business Days",
+                  "2,500–3,500 Meters",
+                  "Heirloom resort capsules & complex statement prints"
+            ],
+            [
+                  "Heavy Mud-Resist Dabu Datta",
+                  "4 – 5 Business Days",
+                  "3,500+ Meters",
+                  "Deep indigo mud resist fabrics & heavy canvas"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can I carve my brand's subtle monogram icon into a custom woodblock?",
+            answer: "Yes. Many boutique labels carve tiny discreet brand marks alongside botanical florals for custom interior linings and canvas dust bags."
+      },
+      {
+            question: "Are wooden blocks shipped to me or kept at the workshop?",
+            answer: "Normally blocks remain oiled, maintained, and safely archived in our Jaipur workshop vault for fast re-orders; if desired, we ship blocks directly to you via DHL."
+      },
+      {
+            question: "What artwork file works best for quoting custom block carving?",
+            answer: "Clean vector PDF, AI, or high-resolution 300 DPI PNG files with clear flat separated color layers speed up pricing quotes within 24 hours."
+      }
+],
+    leadCta: {
+      title: "Quote Your Custom Woodblock Motif Today",
+      description: "Send your artwork file to get transparent carving fees, color separation advice, and physical strike-off timelines within 24 hours.",
+      primaryBtnText: "Upload Motif / Request Quote (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "can-you-wash-quilted-cotton-bags-in-washing-machine",
     slug: "can-you-wash-quilted-cotton-bags-in-washing-machine",
     title: "Can You Wash Quilted Block Print Bags in a Machine? Complete Buyer Care Guide",
