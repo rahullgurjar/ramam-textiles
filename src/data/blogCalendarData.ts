@@ -358,7 +358,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'best selling quilted cosmetic pouch tote sizes wholesale',
     category: 'Fashion Business',
     valueProp: 'Proven dimensions for 3-piece nesting vanity sets, cabin weekenders, and Airwrap cases.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'best-selling-quilted-cosmetic-pouch-tote-sizes-wholesale'
   },
   {

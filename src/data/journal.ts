@@ -2,6 +2,114 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "best-selling-quilted-cosmetic-pouch-tote-sizes-wholesale",
+    slug: "best-selling-quilted-cosmetic-pouch-tote-sizes-wholesale",
+    title: "What Size Quilted Pouches & Totes Sell Best? Wholesale Buyer Sizing Chart",
+    category: "Fashion Business",
+    readTime: "7 min read",
+    publishedDate: "December 21, 2026",
+    excerpt: "Maximize boutique margins using proven retail dimensions: 3-piece nesting vanity sizes, carry-on weekender duffles, and Dyson Airwrap travel cases.",
+    coverImage: "/products/vanity-trio-mint-lotus.jpg",
+    author: {
+      name: "Retail Merchandising Desk",
+      role: "Export Product Specialist at Ramam Textiles",
+      bio: "Analyzing wholesale sell-through metrics across North American, European, and Australian boutique gift and luggage retailers."
+    },
+    contentSections: [
+      {
+            heading: "Why Bag Proportions Directly Determine Boutique Conversion Rates",
+            subheading: "Fitting Full-Size Shampoo Bottles, Laptops & Overhead Cabin Bins",
+            body: "Nothing stalls quilted bag repeat orders faster than receiving pouches half an inch too short for standard hairbrushes or skincare bottles.\n\nSmart wholesale buyers match exact millimeter cut sizes against top-selling real-world travel tools rather than guessing decorative proportions.\n\nAcross hundreds of stockists worldwide, five specific functional sizes consistently generate fast inventory turnover."
+      },
+      {
+            heading: "1. Why 3-Piece Nesting Vanity Trios Outperform Single Pouches",
+            subheading: "Higher Average Order Value Without Bulky Retail Shelf Space",
+            body: "Selling a coordinated Small, Medium, and Large vanity kit raises average checkout basket totals instantly while giving shoppers clear value.\n\nThe compact front pouch fits lipsticks and earrings, the mid zipper holds foundations and compacts, while the tall boxy base stands tall bottles upright.\n\nFor shipping efficiency, nesting all three inside one shell slashes overseas volumetric air cargo charges drastically."
+      },
+      {
+            heading: "2. Carry-On Duffle Geometry: Hitting Global Airline Cabin Limits",
+            subheading: "Cylindrical Weekenders Sized for Overhead Compartments",
+            body: "Weekend duffles tailored around 18 to 20 inches in length slide effortlessly underneath regional cabin seats and tight overhead racks.",
+            bullets: [
+                  "Weekender Cylindrical Duffle (19 x 10 x 10 in): Fits 3–4 days of resort outfits smoothly",
+                  "Everyday Ruffle Market Tote (16 x 15 x 5 in): Carries farmers-market goods plus 14-inch laptops",
+                  "Specialty Airwrap Case (15 x 6.5 x 5.5 in): Engineered specifically for long cylindrical hair stylers & attachments"
+            ]
+      },
+      {
+            heading: "3. Tech Protection Sizing: 13-Inch vs 15/16-Inch Laptop Sleeves",
+            subheading: "Adding Thick Internal Cushion Without Sloppy Corner Slack",
+            body: "Remember that plush 250 GSM quilted cotton batting consumes roughly 0.5 inches along internal seam allowances.\n\nAlways specify external cut sizing by device diagonal (13–14 inch MacBook Air vs 15–16 inch Pro) so zipped sleeves hug devices cleanly."
+      },
+      {
+            quote: "Size your cosmetic kits around full upright travel bottles and airline cabin limits, and stock turns briskly year-round.",
+            body: "At Ramam Textiles, choose directly from our proven export dimensions or submit bespoke millimeter CAD specs for private-label manufacturing."
+      }
+],
+    tags: ["Quilted Bag Sizes","Cosmetic Pouch Wholesale","Travel Duffle","Retail Sizing","Boutique Merchandising"],
+    table: {
+      caption: "Proven Wholesale Bestseller Dimensions for Quilted Cotton Bags",
+      headers: [
+            "Bag Silhouette",
+            "Optimal Length x Height x Gusset",
+            "Core Retail Use Case",
+            "Shipping Nesting Tip"
+      ],
+      rows: [
+            [
+                  "3-Piece Vanity Trio (Large)",
+                  "10.5 x 7.5 x 5.5 in",
+                  "Upright hair care, full-size skincare bottles",
+                  "Nest Medium & Small inside"
+            ],
+            [
+                  "3-Piece Vanity Trio (Med/Small)",
+                  "8.5 x 6 x 4 in / 6.5 x 4.5 x 3 in",
+                  "Makeup brushes, daily touch-ups, jewelry",
+                  "Sold as 3-pack gift set"
+            ],
+            [
+                  "Cylindrical Weekender Duffle",
+                  "19 x 10 x 10 in",
+                  "3-day cabin carry-on travel bag",
+                  "Flat-fold packed safely inside cartons"
+            ],
+            [
+                  "Hair Styler / Airwrap Case",
+                  "15 x 6.5 x 5.5 in",
+                  "Hair dryers, curling wands & round brushes",
+                  "Flat quilted crush-resistant build"
+            ],
+            [
+                  "Padded Laptop Portfolio",
+                  "14.5 x 10.5 x 1 in (Fits 14\")",
+                  "Commute tech protection with front slips",
+                  "Slim flat carton stacking"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can we mix our wholesale bag order across multiple prints in the same size?",
+            answer: "Yes. On catalog silhouettes, brands can mix floral, indigo, and Kantha colorways across low 25-unit batch tiers."
+      },
+      {
+            question: "Do your toiletry bags come lined with wipe-clean waterproof cotton?",
+            answer: "We offer breathable plain cotton linings as standard, plus optional water-resistant coated interior liners for skincare and wet toiletries."
+      },
+      {
+            question: "Can you customize strap length on quilted ruffle totes for heavy winter coats?",
+            answer: "Yes—shoulder drops can be lengthened from 10 inches to 12.5 inches easily on custom runs for cozy cold-weather markets."
+      }
+],
+    leadCta: {
+      title: "Download Full Dimension Spec Sheets & Wholesale Pricing",
+      description: "Compare exact millimeter measurements, interior pocket diagrams, and tiered pricing across all our signature quilted luggage lines.",
+      primaryBtnText: "Request Sizing & Price Sheet (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "custom-wooden-printing-block-carving-cost-durability",
     slug: "custom-wooden-printing-block-carving-cost-durability",
     title: "How Much Does Custom Wooden Block Carving Cost & How Long Does It Last?",
