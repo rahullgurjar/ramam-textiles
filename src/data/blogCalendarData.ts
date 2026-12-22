@@ -368,7 +368,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'jaipur block printing production lead time weather monsoon',
     category: 'Logistics & Trade',
     valueProp: 'Sun-curing cycles, July-August Dabu timing, Diwali schedules, and ready-bolt inventory.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'jaipur-block-printing-production-lead-time-weather-monsoon'
   },
   {
