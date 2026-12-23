@@ -378,7 +378,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'pigment print vs reactive dye block printing difference',
     category: 'Natural Dyeing',
     valueProp: 'Fiber-bonded soft reactive feel vs opaque surface pigment pastes, wash rub, and price tiers.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'pigment-print-vs-reactive-dye-block-printing-difference'
   },
   {

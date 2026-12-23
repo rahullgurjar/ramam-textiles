@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "pigment-print-vs-reactive-dye-block-printing-difference",
+    slug: "pigment-print-vs-reactive-dye-block-printing-difference",
+    title: "Pigment Print vs Reactive Dye Block Printing: Which Should Your Brand Order?",
+    category: "Natural Dyeing",
+    readTime: "8 min read",
+    publishedDate: "December 23, 2026",
+    excerpt: "Know the crucial difference between surface-bound pigment block printing and fiber-bonded AZO-free reactive dyes: softness, reverse strike-through, and cost.",
+    coverImage: "/products/vanity-trio-pink-paisley.jpg",
+    author: {
+      name: "Sanganer Print Chemistry Desk",
+      role: "Senior Print Master at Ramam Textiles",
+      bio: "Matching dye bonding methods—natural vats, AZO-free reactives, and clean water-based pigments—to exact apparel and luggage wear requirements."
+    },
+    contentSections: [
+      {
+            heading: "Two Completely Different Ways Color Locks Onto Hand-Printed Cotton",
+            subheading: "Microscopic Chemical Fiber Bonding versus Surface Binder Films",
+            body: "Ask a Jaipur print house for \"AZO-free Sanganeri cotton,\" and two different dye technologies are routinely offered: Pigment Printing and Reactive Dyeing.\n\nAlthough both start with identical carved wooden blocks stamped across padded tables, the way pigment and reactive pastes attach to yarn feels completely different on bare skin.\n\nChoosing properly elevates sheer soft drape on dresses and wet rub toughness on duffles."
+      },
+      {
+            heading: "1. AZO-Free Reactive Printing: Color Becomes Part of the Cotton Fiber",
+            subheading: "Steamed Covalent Bonds, Deep Back Strike-Through & Zero Hand Stiffness",
+            body: "Reactive dyes travel inside wet cellulose fibers and react chemically during steam curing to fuse directly with cotton molecules.\n\nAfter a final soap boil clears stray thickening paste, reactive-dyed cotton feels 100% pure, feather-soft, and breathable with zero waxy paint texture.\n\nColors penetrate deeply so motifs remain vibrant along both front and reverse cloth faces."
+      },
+      {
+            heading: "2. Water-Based Pigment Printing: Crisp Bright Surface Pastes",
+            subheading: "Faster Solar Curing, Sharp Bright Pastels & Heavy Canvas Grip",
+            body: "Pigments consist of insoluble microscopic color particles glued cleanly onto yarn surfaces using heat-cured resin binders.\n\nPigments stamp brilliant mint, bubblegum pink, and sunny pastels easily over tight dense weaves without expensive steaming chambers.",
+            bullets: [
+                  "Reactive Dye Prints: Zero stiff handfeel, superior wet-rub fastness (Grade 4–4.5), deeply breathable for summer mulmul apparel",
+                  "Pigment Block Prints: Lower setup water usage, ultra-crisp edge opacity on dark grounds, economical on rigid canvas totes",
+                  "Avoid cheap PVC-heavy binders on soft garments, which turn prints rubbery and crackly over washes"
+            ]
+      },
+      {
+            heading: "3. How to Pick Between Reactive, Pigment, and Botanical Natural Dyes",
+            subheading: "Matching Chemistry Straight to Product End-Use & Retail Price Points",
+            body: "For skin-hugging flowing mulmul dresses and soft kidswear, demand soft washed reactive or botanical natural prints.\n\nFor structured heavy canvas bags, bright neon pastels, or zero-effluent quick runs, modern water-based AZO-free pigments shine."
+      },
+      {
+            quote: "Reactive dye dissolves inside the yarn like morning rain; pigment rests crisp across the weave surface like fine artist gouache.",
+            body: "Ramam Textiles advises brands honestly across all three Jaipur processes depending on fabric weight, budget, and touch preference."
+      }
+],
+    tags: ["Pigment vs Reactive","Block Printing","AZO-Free Dyes","Textile Chemistry","Fabric Touch"],
+    table: {
+      caption: "Hand Block Dyeing Comparison: Reactive vs Pigment vs Natural Botanical",
+      headers: [
+            "Performance Factor",
+            "AZO-Free Reactive Dye",
+            "Water-Based AZO-Free Pigment",
+            "Botanical / Natural Vats"
+      ],
+      rows: [
+            [
+                  "Handfeel / Drape",
+                  "100% pure soft fabric (zero coat)",
+                  "Slightly crisp/coated on heavy print fills",
+                  "Earthy soft dry cotton feel"
+            ],
+            [
+                  "Color Saturation",
+                  "Luminous deep rich tones on both sides",
+                  "Bright opaque solids & crisp pastels",
+                  "Nuanced organic jewel & earth hues"
+            ],
+            [
+                  "Wet Wash & Rub",
+                  "Highest (ISO Grade 4 – 4.5)",
+                  "High on light shades; fair on heavy darks",
+                  "Good (Slight authentic indigo patina)"
+            ],
+            [
+                  "Water Usage",
+                  "Higher post-print steam & soap washes",
+                  "Lowest (Dry cured, minimal rinse water)",
+                  "Natural clay/river vat cyclical rinsing"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Does pigment block printing always wash out faster than reactive prints?",
+            answer: "High-quality heat-cured AZO-free pigment binders hold vibrant tones cleanly through years of cold washes, though dense dark pigment patches can slowly crock on high-friction jeans cuffs."
+      },
+      {
+            question: "Why does reactive printing cost slightly more per meter than pigment printing?",
+            answer: "Reactive prints require sodium-silicate or steam fixation plus extra hot soap-washing cycles to clear gum thickeners completely."
+      },
+      {
+            question: "Can you strike off the same pattern in reactive vs pigment so I can feel the difference?",
+            answer: "Yes. Send your motif and we gladly compare handfeel and print brightness across swatch cuts before bulk booking."
+      }
+],
+    leadCta: {
+      title: "Compare Soft Reactive vs Crisp Pigment Swatches",
+      description: "Test genuine AZO-free reactive, clean pigment, and natural indigo swatches directly in your design studio.",
+      primaryBtnText: "Order Swatch Comparison Pack (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "jaipur-block-printing-production-lead-time-weather-monsoon",
     slug: "jaipur-block-printing-production-lead-time-weather-monsoon",
     title: "How Seasonal Weather & Monsoon Humidity Affect Jaipur Block Print Lead Times",
