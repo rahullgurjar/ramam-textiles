@@ -486,6 +486,17 @@ allRoutes.forEach(entry => {
     html = html.replace('</head>', `  <link rel="canonical" href="${canonicalUrl}" />\n</head>`);
   }
 
+  // 3.1 Synchronize Worldwide Hreflang Alternate Tags (x-default & en)
+  for (const lang of ['x-default', 'en']) {
+    const hreflangRe = new RegExp(`<link\\s+rel=["']alternate["']\\s+hreflang=["']${lang}["'][^>]*>`, 'i');
+    const tag = `<link rel="alternate" hreflang="${lang}" href="${canonicalUrl}" />`;
+    if (hreflangRe.test(html)) {
+      html = html.replace(hreflangRe, tag);
+    } else {
+      html = html.replace('</head>', `  ${tag}\n</head>`);
+    }
+  }
+
   // 4. Update OpenGraph Tags
   html = html.replace(/<meta\s+property=["']og:title["'][^>]*>/i, `<meta property="og:title" content="${escapeXml(title)}" />`);
   html = html.replace(/<meta\s+property=["']og:description["'][^>]*>/i, `<meta property="og:description" content="${escapeXml(description)}" />`);

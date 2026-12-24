@@ -485,7 +485,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
               <div className="flex items-center justify-between pb-2 border-b border-[#D4AF37]/20">
                 <span className="font-royal-title font-bold text-[#241A16] flex items-center gap-1.5 text-xs">
                   <Truck className="w-4 h-4 text-[#9B332C]" />
-                  <span>Pan-India Delivery (19,000+ PINs) &amp; Global Export</span>
+                  <span>Worldwide Express Export (150+ Countries) &amp; India Dispatch</span>
                 </span>
                 <button
                   type="button"
@@ -496,7 +496,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 </button>
               </div>
               <p className="text-[11px] text-stone-600 leading-relaxed">
-                Dispatched in 24-48 hours via Bluedart, Delhivery, DTDC, and Speed Post. Tracked air cargo via DHL/FedEx worldwide.
+                Tracked door-to-door air cargo via DHL Express, FedEx Priority &amp; UPS worldwide, plus express pan-India couriers within 24-48 hours.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-[11px]">

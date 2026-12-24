@@ -208,6 +208,18 @@ export function updateCanonicalTag(path?: string, customCanonical?: string): str
   }
   canonical.setAttribute('href', finalUrl);
 
+  // Synchronize global hreflang alternate tags (x-default + en) for worldwide search visibility
+  for (const lang of ['x-default', 'en']) {
+    let altLink = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`) as HTMLLinkElement | null;
+    if (!altLink) {
+      altLink = document.createElement('link');
+      altLink.setAttribute('rel', 'alternate');
+      altLink.setAttribute('hreflang', lang);
+      document.head.appendChild(altLink);
+    }
+    altLink.setAttribute('href', finalUrl);
+  }
+
   // Synchronize OpenGraph URL with canonical URL
   let ogUrl = document.querySelector('meta[property="og:url"]');
   if (!ogUrl) {
