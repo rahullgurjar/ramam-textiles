@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   ArrowLeft, CheckCircle2, ShieldCheck, Truck, Sparkles, Heart, 
   Share2, Layers, HelpCircle, Package, Award, Scissors,
@@ -42,6 +42,13 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
   const [selectedSize, setSelectedSize] = useState(product.sizes[0] || 'Standard');
   const [quantity, setQuantity] = useState(product.moq || 25);
   const [activeTab, setActiveTab] = useState<'details' | 'specs' | 'wholesale' | 'custom'>('details');
+
+  useEffect(() => {
+    setActiveImageIndex(0);
+    setSelectedColor(product.colors[0] || 'Original Artisanal');
+    setSelectedSize(product.sizes[0] || 'Standard');
+    setQuantity(product.moq || 25);
+  }, [slug, product]);
 
   const relatedProducts = PRODUCTS.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
 
@@ -191,7 +198,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
               {product.images.map((img, idx) => (
                 <button
                   key={idx}
-                  onClick={() => setActiveImageIndex(idx)}
+                  onClick={() => {
+                    setActiveImageIndex(idx);
+                    if (product.colors[idx]) setSelectedColor(product.colors[idx]);
+                  }}
                   className={`relative w-20 h-24 rounded-2xl overflow-hidden border-2 transition-all flex-shrink-0 ${
                     activeImageIndex === idx 
                       ? 'border-[#9B332C] ring-2 ring-[#9B332C]/30 shadow-md scale-105' 
@@ -364,19 +374,33 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 Colorway / Block Palette: <span className="text-[#9B332C] font-normal">{selectedColor}</span>
               </label>
               <div className="flex flex-wrap gap-2">
-                {product.colors.map(col => (
-                  <button
-                    key={col}
-                    onClick={() => setSelectedColor(col)}
-                    className={`pill-nav-btn text-xs ${
-                      selectedColor === col
-                        ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
-                        : ''
-                    }`}
-                  >
-                    {col}
-                  </button>
-                ))}
+                {product.colors.map((col, idx) => {
+                  const variantImg = product.images[idx];
+                  return (
+                    <button
+                      key={col}
+                      onClick={() => {
+                        setSelectedColor(col);
+                        if (variantImg) setActiveImageIndex(idx);
+                      }}
+                      className={`pill-nav-btn text-xs flex items-center gap-2 ${
+                        selectedColor === col
+                          ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
+                          : ''
+                      }`}
+                    >
+                      {variantImg && (
+                        <img
+                          src={resolveProductImage(variantImg)}
+                          alt={col}
+                          className="w-5 h-5 rounded-full object-cover border border-white/60 shrink-0"
+                          loading="lazy"
+                        />
+                      )}
+                      <span>{col}</span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
           )}

@@ -146,6 +146,42 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
             <Layers className="w-3.5 h-3.5 text-[#9B332C] shrink-0" />
             <span className="line-clamp-1">{product.fabric}</span>
           </div>
+
+          {product.images.length > 1 && (
+            <div className="flex items-center gap-1.5 mb-3 flex-wrap">
+              {product.images.slice(0, 5).map((img, idx) => (
+                <button
+                  key={`${product.id}-sw-${idx}`}
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setCurrentImgIndex(idx);
+                    if (product.colors[idx]) setSelectedColor(product.colors[idx]);
+                  }}
+                  title={product.colors[idx] || `Print Variant ${idx + 1}`}
+                  aria-label={`Select ${product.colors[idx] || `Print Variant ${idx + 1}`}`}
+                  className={`w-7 h-7 rounded-lg overflow-hidden border transition-all shrink-0 ${
+                    currentImgIndex === idx
+                      ? 'border-2 border-[#9B332C] scale-105 shadow-sm'
+                      : 'border-[#D4AF37]/40 opacity-80 hover:opacity-100'
+                  }`}
+                >
+                  <img
+                    src={resolveProductImage(img)}
+                    alt={product.colors[idx] || product.name}
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+              ))}
+              {product.images.length > 5 && (
+                <span className="text-[10px] font-bold text-[#9B332C] bg-[#FAF0EB] px-2 py-1 rounded-lg border border-[#EACAC0] font-royal-title">
+                  +{product.images.length - 5} prints
+                </span>
+              )}
+            </div>
+          )}
         </div>
 
         {/* WhatsApp Price Enquiry & RFQ Action Block */}
