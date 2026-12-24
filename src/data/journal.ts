@@ -2,6 +2,108 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "import-indian-cotton-clothing-bags-usa-uk-europe-license",
+    slug: "import-indian-cotton-clothing-bags-usa-uk-europe-license",
+    title: "US Section 321, UK DCTS & EU Imports: Do Small Clothing Buyers Need an Import License?",
+    category: "Logistics & Trade",
+    readTime: "8 min read",
+    publishedDate: "December 24, 2026",
+    excerpt: "Demystify textile customs clearance for small boutiques importing from Jaipur to the USA, UK, EU, and Australia without expensive import brokers.",
+    coverImage: "/products/tote-sanganeri-ruffle-lifestyle.jpg",
+    author: {
+      name: "Global Customs & Export Desk",
+      role: "Trade Compliance Officer at Ramam Textiles",
+      bio: "Clearing low-MOQ artisan textile parcels cleanly into US, UK, EU, Canadian, and Australian boutique destinations daily."
+    },
+    contentSections: [
+      {
+            heading: "Cutting Through Import Anxiety for First-Time Global Boutiques",
+            subheading: "Why You Rarely Need Special Government Import Permits to Buy Wholesale",
+            body: "Excited startup founders often postpone launching Indian block-printed capsules because they assume buying internationally requires complex import licenses.\n\nAcross the United States, United Kingdom, Canada, Australia, and the EU, pure non-hazardous cotton apparel and bags require zero special textile quotas or import permits.\n\nUsually, your standard registered business Tax ID or EORI registration paired cleanly with courier customs brokerage gets cargo straight to your door."
+      },
+      {
+            heading: "1. United States Imports: EIN Numbers & Customs Duty Basics",
+            subheading: "Formal vs Informal Entry Thresholds on Courier Air Shipments",
+            body: "For commercial wholesale textile parcels entering the US via DHL Express or FedEx Priority, US Customs primarily verifies your IRS Employer Identification Number (EIN) or SSN.\n\nShipments valued under USD 2,500 qualify smoothly for streamlined informal entry cleared directly by your courier broker within hours.\n\nNote that traditional cotton garments and quilted bags carry standard HTS tariff rates depending on exact fabric classification."
+      },
+      {
+            heading: "2. United Kingdom (DCTS) & European Union (EORI) Advantages",
+            subheading: "How Indian Origin Certificates Lower Preferential Import Duties",
+            body: "Under the UK Developing Countries Trading Scheme (DCTS) and bilateral Indian trade perks (such as Australia ECTA and UAE CEPA), Indian-made textiles enjoy significant duty reductions.",
+            bullets: [
+                  "UK & EU Buyers: Register smoothly online for a free EORI number in days before first shipment pickup",
+                  "Australia Buyers (ECTA): Eligible Indian apparel and quilted bags benefit from zero/preferential tariff margins with Certificate of Origin",
+                  "Always verify mandatory domestic fiber composition & care labeling rules inside your destination country"
+            ]
+      },
+      {
+            heading: "3. Labeling Laws You Must Get Right Before Bulk Dispatch",
+            subheading: "Country of Origin (\"Made in India\") + 100% Cotton Fiber Tags",
+            body: "Even small boutique parcels can face customs holds if garments lack permanent sewn labels stating fiber percentage and manufacturing origin.\n\nAt Ramam Textiles, every retail-ready garment and quilted bag leaves with crisp compliant care and \"100% Cotton • Handcrafted in India\" woven or printed tags."
+      },
+      {
+            quote: "Proper commercial invoices, sewn care labels, and an online EORI or EIN clear most courier parcels faster than domestic freight.",
+            body: "Our Jaipur export team pre-checks all HS codes and commercial paperwork cleanly before booking international air pickups."
+      }
+],
+    tags: ["Textile Import Rules","Boutique Importing","EORI Textile","India US Apparel Export","Customs Clearance"],
+    table: {
+      caption: "Country-by-Country Small Boutique Import Quick Checklist",
+      headers: [
+            "Destination Market",
+            "Required Importer ID",
+            "Trade Preference / Perk",
+            "Mandatory Product Label"
+      ],
+      rows: [
+            [
+                  "United States",
+                  "IRS Business EIN (or SSN informal)",
+                  "Express courier entry <$2,500 fast",
+                  "RN / Brand Name + 100% Cotton + Made in India"
+            ],
+            [
+                  "United Kingdom",
+                  "UK EORI + VAT (if registered)",
+                  "UK DCTS lower developing-nation rates",
+                  "Fiber content + Care symbols + India origin"
+            ],
+            [
+                  "European Union",
+                  "EU EORI Number",
+                  "Direct courier clearance via DHL/UPS",
+                  "Multi-language fiber % + AZO-free safe compliance"
+            ],
+            [
+                  "Australia",
+                  "ABN (Australian Business Number)",
+                  "India-Australia ECTA 0% tariff eligible",
+                  "Permanent care & fiber content woven label"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can DHL or FedEx act as my customs broker on low-MOQ orders from Jaipur?",
+            answer: "Yes. Express couriers handle customs submission seamlessly using our commercial invoice and contact you directly via email for any applicable local VAT or import duty."
+      },
+      {
+            question: "Can Ramam Textiles stitch my brand's RN number or EU care tags during production?",
+            answer: "Yes. Simply email your label PDF layout when confirming bulk runs, and we weave and stitch compliant neck and side-seam labels before shipping."
+      },
+      {
+            question: "What happens if customs requests an AZO-free declaration or Certificate of Origin?",
+            answer: "We include clear fiber declarations cleanly on commercial invoices and obtain official Chamber/Export Council Certificates of Origin whenever required."
+      }
+],
+    leadCta: {
+      title: "Ship Stress-Free Direct From Jaipur to Your Boutique Door",
+      description: "Get pre-cleared commercial invoice templates, compliant sewn label support, and transparent express courier rates for your country.",
+      primaryBtnText: "Ask Our Export Compliance Team (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "pigment-print-vs-reactive-dye-block-printing-difference",
     slug: "pigment-print-vs-reactive-dye-block-printing-difference",
     title: "Pigment Print vs Reactive Dye Block Printing: Which Should Your Brand Order?",

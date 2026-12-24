@@ -388,7 +388,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'import indian cotton clothing bags usa uk europe license',
     category: 'Logistics & Trade',
     valueProp: 'Navigating EIN/EORI, DCTS/ECTA tariff savings, and mandatory sewn origin care labels.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'import-indian-cotton-clothing-bags-usa-uk-europe-license'
   },
   {
