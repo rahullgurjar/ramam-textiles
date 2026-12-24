@@ -398,7 +398,7 @@ products.forEach(prod => {
     title: `${prod.name} | Ramam Textiles Jaipur`,
     description: prod.description,
     h1: `${prod.name}`,
-    snippet: `Authentic Jaipur hand block printed: ${prod.fabric}. Wholesale MOQ: 25 units. Indicative Retail: ₹${prod.retailPrice}.`,
+    snippet: `Authentic Jaipur hand block printed: ${prod.fabric}. Direct wholesale & custom OEM inquiries from Jaipur.`,
     image: prod.image,
     schemaType: 'Product',
     productData: prod
@@ -623,8 +623,17 @@ allRoutes.forEach(entry => {
     html = html.replace('</head>', schemaTag);
   }
 
-  // 7. Inject Semantic Static Fallback inside <div id="root">
+  // 7. Inject Instant Branded Loader + Semantic Static Fallback inside <div id="root">
   let fallbackContent = `
+    <div id="rt-initial-loader" role="status" aria-label="Loading Ramam Textiles" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background-color:#F5EEE6;color:#241A16;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;text-align:center;padding:24px;">
+      <div style="position:relative;width:56px;height:56px;margin-bottom:14px;">
+        <div style="position:absolute;inset:0;border-radius:9999px;border:2px solid rgba(212,175,55,0.35);"></div>
+        <div style="position:absolute;inset:0;border-radius:9999px;border:2px solid #9B332C;border-top-color:transparent;animation:rt-spin 0.8s linear infinite;"></div>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:13px;font-weight:700;color:#9B332C;">RT</div>
+      </div>
+      <div style="font-family:Georgia,serif;font-size:12px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#241A16;">Ramam Textiles Jaipur</div>
+    </div>
+    <div id="seo-static-container" style="min-height:100vh;background-color:#FAF6F2;color:#241A16;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
     <header style="padding:20px 24px;border-bottom:1px solid #E8DFD8;background:#FDFCFA;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
       <a href="/" style="font-family:Georgia,serif;font-size:22px;font-weight:700;color:#9B332C;text-decoration:none;letter-spacing:1px;">RAMAM TEXTILES</a>
       <nav style="display:flex;gap:16px;font-size:14px;flex-wrap:wrap;font-weight:600;">
@@ -668,7 +677,7 @@ allRoutes.forEach(entry => {
       <div style="display:flex;gap:32px;flex-wrap:wrap;margin-top:24px;">
         <img src="${p.image}" alt="${escapeXml(p.name)}" style="width:340px;height:340px;object-fit:cover;border-radius:8px;border:1px solid #E8DFD8;" />
         <div style="flex:1;min-width:280px;">
-          <p style="font-size:20px;font-weight:bold;color:#241A16;">₹${p.retailPrice} INR <span style="font-size:14px;color:#7A6E65;">(Indicative Retail)</span></p>
+          <p style="font-size:16px;font-weight:bold;color:#9B332C;">Wholesale &amp; Custom Batch Inquiries <span style="font-size:13px;color:#7A6E65;">(Direct Jaipur Atelier)</span></p>
           <p style="margin:12px 0;"><strong>SKU:</strong> ${escapeXml(p.sku)}</p>
           <p style="margin:12px 0;"><strong>Fabric:</strong> ${escapeXml(p.fabric)}</p>
           <p style="margin:16px 0;line-height:1.7;">${escapeXml(p.description)}</p>
@@ -686,7 +695,7 @@ allRoutes.forEach(entry => {
           <div style="border:1px solid #E8DFD8;border-radius:8px;padding:16px;background:#FFFFFF;">
             <img src="${p.image}" alt="${escapeXml(p.name)}" style="width:100%;height:180px;object-fit:cover;border-radius:4px;" />
             <h3 style="font-size:16px;margin:12px 0 6px 0;"><a href="/product/${p.slug}" style="color:#241A16;text-decoration:none;">${escapeXml(p.name)}</a></h3>
-            <p style="font-size:14px;color:#9B332C;font-weight:bold;">₹${p.retailPrice} INR</p>
+            <p style="font-size:13px;color:#7A6E65;">${escapeXml(p.fabric)}</p>
             <a href="/product/${p.slug}" style="font-size:13px;color:#9B332C;text-decoration:underline;">View Details →</a>
           </div>
         `).join('')}
@@ -712,7 +721,6 @@ allRoutes.forEach(entry => {
 
   fallbackContent += `
     </main>
-    </main>
     <footer style="margin-top:60px;padding:36px 20px;border-top:1px solid #E8DFD8;background:#FAF6F2;text-align:center;font-size:13px;color:#7A6E65;">
       <div style="max-width:800px;margin:0 auto 16px auto;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;">
         <a href="/shipping-returns" style="color:#7A6E65;text-decoration:none;">Shipping &amp; Returns</a>
@@ -728,6 +736,7 @@ allRoutes.forEach(entry => {
       <p style="margin:0;">&copy; ${new Date().getFullYear()} Ramam Textiles, Jaipur, Rajasthan, India. All rights reserved.</p>
       <p style="margin-top:6px;font-size:12px;color:#A0968E;">Authentic Hand Block Prints &bull; Quilted Bags &bull; Wholesale Apparel Export</p>
     </footer>
+    </div>
   `;
 
   const rootStartIdx = html.indexOf('<div id="root"');

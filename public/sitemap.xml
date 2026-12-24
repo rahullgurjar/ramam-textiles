@@ -294,12 +294,292 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ramamtextiles.shop/product/tote-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/tote-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Tote Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/shoulder-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/shoulder-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Shoulder Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/sling-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/sling-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Sling Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/back-pack</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/back-pack/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Backpack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/laptop-sleeves-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/laptop-sleeves-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Laptop Sleeve</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/duffel-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/duffel-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Duffel Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/mini-duffel-bags</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-duffel-bags/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Mini Duffel Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/mom-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mom-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Mom Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/yoga-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/yoga-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Yoga Mat Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/mini-tote-bags</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-tote-bags/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Mini Tote Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/toiletry-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/toiletry-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Toiletry Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/vanity-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/vanity-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Vanity Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/shaving-man-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/shaving-man-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Shaving Man Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/dyson-bag</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/dyson-bag/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Dyson Styler Bag</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/pencil-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/pencil-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Pencil Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/flat-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Flat Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/flat-scalloped-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-scalloped-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Flat Scalloped Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/dumpling-frill-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/dumpling-frill-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Dumpling &amp; Frill Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/jewellery-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jewellery-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Jewellery Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/small-coin-pouch</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/small-coin-pouch/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Small Coin Pouch</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/wine-bottle-cover</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/wine-bottle-cover/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Wine Bottle Cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/jacket-half-sleeve</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-half-sleeve/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Half-Sleeve Jacket</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/jacket-full-sleeve</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-full-sleeve/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Full-Sleeve Jacket</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/stockings</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/stockings/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Festive Stockings</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/cushion-cover</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/cushion-cover/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Cushion Cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/mat-and-runner</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mat-and-runner/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Table Mat &amp; Runner Set</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/placemat</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/placemat/v01.jpg</image:loc>
+      <image:title>Quilted Cotton Dining Placemat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramamtextiles.shop/product/napkin</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://ramamtextiles.shop/products/catalog/napkin/v01.jpg</image:loc>
+      <image:title>Pure Cotton Block-Print Napkin</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ramamtextiles.shop/blog/import-indian-cotton-clothing-bags-usa-uk-europe-license</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/duffel-bag/v01.jpg</image:loc>
       <image:title>US Section 321, UK DCTS &amp; EU Imports: Do Small Clothing Buyers Need an Import License?</image:title>
     </image:image>
   </url>
@@ -309,7 +589,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/duffel-bag/v01.jpg</image:loc>
       <image:title>US Section 321, UK DCTS &amp; EU Imports: Do Small Clothing Buyers Need an Import License?</image:title>
     </image:image>
   </url>
@@ -319,7 +599,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-pink-paisley.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/cushion-cover/v06.jpg</image:loc>
       <image:title>Pigment Print vs Reactive Dye Block Printing: Which Should Your Brand Order?</image:title>
     </image:image>
   </url>
@@ -329,7 +609,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-pink-paisley.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/cushion-cover/v06.jpg</image:loc>
       <image:title>Pigment Print vs Reactive Dye Block Printing: Which Should Your Brand Order?</image:title>
     </image:image>
   </url>
@@ -339,7 +619,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/tote-bag/v02.jpg</image:loc>
       <image:title>How Seasonal Weather &amp; Monsoon Humidity Affect Jaipur Block Print Lead Times</image:title>
     </image:image>
   </url>
@@ -349,7 +629,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/tote-bag/v02.jpg</image:loc>
       <image:title>How Seasonal Weather &amp; Monsoon Humidity Affect Jaipur Block Print Lead Times</image:title>
     </image:image>
   </url>
@@ -359,7 +639,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-mint-lotus.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/vanity-bag/v01.jpg</image:loc>
       <image:title>What Size Quilted Pouches &amp; Totes Sell Best? Wholesale Buyer Sizing Chart</image:title>
     </image:image>
   </url>
@@ -369,7 +649,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-mint-lotus.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/vanity-bag/v01.jpg</image:loc>
       <image:title>What Size Quilted Pouches &amp; Totes Sell Best? Wholesale Buyer Sizing Chart</image:title>
     </image:image>
   </url>
@@ -379,7 +659,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-full-sleeve/v06.jpg</image:loc>
       <image:title>How Much Does Custom Wooden Block Carving Cost &amp; How Long Does It Last?</image:title>
     </image:image>
   </url>
@@ -389,7 +669,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-full-sleeve/v06.jpg</image:loc>
       <image:title>How Much Does Custom Wooden Block Carving Cost &amp; How Long Does It Last?</image:title>
     </image:image>
   </url>
@@ -399,7 +679,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-turquoise.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/toiletry-pouch/v01.jpg</image:loc>
       <image:title>Can You Wash Quilted Block Print Bags in a Machine? Complete Buyer Care Guide</image:title>
     </image:image>
   </url>
@@ -409,7 +689,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-turquoise.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/toiletry-pouch/v01.jpg</image:loc>
       <image:title>Can You Wash Quilted Block Print Bags in a Machine? Complete Buyer Care Guide</image:title>
     </image:image>
   </url>
@@ -419,7 +699,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-tote-bags/v01.jpg</image:loc>
       <image:title>Quilted Cotton Batting vs Poly-Fill Wadding: Which Is Better for Travel Duffles &amp; Totes?</image:title>
     </image:image>
   </url>
@@ -429,7 +709,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-tote-bags/v01.jpg</image:loc>
       <image:title>Quilted Cotton Batting vs Poly-Fill Wadding: Which Is Better for Travel Duffles &amp; Totes?</image:title>
     </image:image>
   </url>
@@ -439,7 +719,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/napkin/v01.jpg</image:loc>
       <image:title>What Is Shade Variation in Hand Block Printing &amp; What Tolerance Is Normal?</image:title>
     </image:image>
   </url>
@@ -449,7 +729,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/napkin/v01.jpg</image:loc>
       <image:title>What Is Shade Variation in Hand Block Printing &amp; What Tolerance Is Normal?</image:title>
     </image:image>
   </url>
@@ -459,7 +739,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/yoga-safari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-half-sleeve/v01.jpg</image:loc>
       <image:title>The Future of Indian Handcrafts: Bridging Ancient Heritage with Modern Design</image:title>
     </image:image>
   </url>
@@ -469,7 +749,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/yoga-safari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-half-sleeve/v01.jpg</image:loc>
       <image:title>The Future of Indian Handcrafts: Bridging Ancient Heritage with Modern Design</image:title>
     </image:image>
   </url>
@@ -479,7 +759,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-mint-lotus.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/placemat/v01.jpg</image:loc>
       <image:title>Textile Colorfastness Standards: ISO 105 Ratings for Wash, Rub &amp; Light</image:title>
     </image:image>
   </url>
@@ -489,7 +769,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-mint-lotus.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/placemat/v01.jpg</image:loc>
       <image:title>Textile Colorfastness Standards: ISO 105 Ratings for Wash, Rub &amp; Light</image:title>
     </image:image>
   </url>
@@ -499,7 +779,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-turquoise.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mat-and-runner/v01.jpg</image:loc>
       <image:title>Sun Curing &amp; River Washing: Why Rajasthan&apos;s Desert Climate Shapes Textiles</image:title>
     </image:image>
   </url>
@@ -509,7 +789,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-turquoise.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mat-and-runner/v01.jpg</image:loc>
       <image:title>Sun Curing &amp; River Washing: Why Rajasthan&apos;s Desert Climate Shapes Textiles</image:title>
     </image:image>
   </url>
@@ -519,7 +799,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-full-sleeve/v01.jpg</image:loc>
       <image:title>Khadi vs Handloom vs Mill Cotton: The Ultimate Fabric Comparison</image:title>
     </image:image>
   </url>
@@ -529,7 +809,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-full-sleeve/v01.jpg</image:loc>
       <image:title>Khadi vs Handloom vs Mill Cotton: The Ultimate Fabric Comparison</image:title>
     </image:image>
   </url>
@@ -539,7 +819,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-pink-ruffle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/sling-bag/v01.jpg</image:loc>
       <image:title>How to Build a Cohesive Seasonal Capsule Collection with Heritage Prints</image:title>
     </image:image>
   </url>
@@ -549,7 +829,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-pink-ruffle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/sling-bag/v01.jpg</image:loc>
       <image:title>How to Build a Cohesive Seasonal Capsule Collection with Heritage Prints</image:title>
     </image:image>
   </url>
@@ -559,7 +839,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/back-pack/v01.jpg</image:loc>
       <image:title>The Living Colors of Bagru: How Chippa Artisans Brew Black Ink from Iron</image:title>
     </image:image>
   </url>
@@ -569,7 +849,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/back-pack/v01.jpg</image:loc>
       <image:title>The Living Colors of Bagru: How Chippa Artisans Brew Black Ink from Iron</image:title>
     </image:image>
   </url>
@@ -579,7 +859,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-meadow-green.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mom-bag/v01.jpg</image:loc>
       <image:title>GOTS Certified Organic Cotton: What the Label Actually Means for Buyers</image:title>
     </image:image>
   </url>
@@ -589,7 +869,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-meadow-green.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mom-bag/v01.jpg</image:loc>
       <image:title>GOTS Certified Organic Cotton: What the Label Actually Means for Buyers</image:title>
     </image:image>
   </url>
@@ -599,7 +879,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/cushion-cover/v01.jpg</image:loc>
       <image:title>Designing Custom Repeats for Hand Block Printing: Grids and Trapping</image:title>
     </image:image>
   </url>
@@ -609,7 +889,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/cushion-cover/v01.jpg</image:loc>
       <image:title>Designing Custom Repeats for Hand Block Printing: Grids and Trapping</image:title>
     </image:image>
   </url>
@@ -619,7 +899,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/tote-bag/v06.jpg</image:loc>
       <image:title>The Story of Madder Root (Manjistha): How Nature Produces Regal Rubies</image:title>
     </image:image>
   </url>
@@ -629,7 +909,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/tote-bag/v06.jpg</image:loc>
       <image:title>The Story of Madder Root (Manjistha): How Nature Produces Regal Rubies</image:title>
     </image:image>
   </url>
@@ -639,7 +919,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-pouch/v01.jpg</image:loc>
       <image:title>Understanding Thread Count: Why 300 TC is Not Always Better than 60 TC</image:title>
     </image:image>
   </url>
@@ -649,7 +929,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-pouch/v01.jpg</image:loc>
       <image:title>Understanding Thread Count: Why 300 TC is Not Always Better than 60 TC</image:title>
     </image:image>
   </url>
@@ -659,7 +939,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-mint-lotus.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/placemat/v06.jpg</image:loc>
       <image:title>How to Remove Stains from Pure Handloom Cottons Without Damaging Dyes</image:title>
     </image:image>
   </url>
@@ -669,7 +949,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-mint-lotus.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/placemat/v06.jpg</image:loc>
       <image:title>How to Remove Stains from Pure Handloom Cottons Without Damaging Dyes</image:title>
     </image:image>
   </url>
@@ -679,7 +959,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-pink-paisley.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/dumpling-frill-pouch/v01.jpg</image:loc>
       <image:title>Bandhani vs Shibori: Tie-Dye Traditions of India and Japan Compared</image:title>
     </image:image>
   </url>
@@ -689,7 +969,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-pink-paisley.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/dumpling-frill-pouch/v01.jpg</image:loc>
       <image:title>Bandhani vs Shibori: Tie-Dye Traditions of India and Japan Compared</image:title>
     </image:image>
   </url>
@@ -699,7 +979,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/yoga-bag/v01.jpg</image:loc>
       <image:title>The Environmental Toll of Synthetic Fast Fashion vs Biodegradable Cottons</image:title>
     </image:image>
   </url>
@@ -709,7 +989,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/yoga-bag/v01.jpg</image:loc>
       <image:title>The Environmental Toll of Synthetic Fast Fashion vs Biodegradable Cottons</image:title>
     </image:image>
   </url>
@@ -719,7 +999,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-duffel-bags/v01.jpg</image:loc>
       <image:title>Export Logistics 101: HS Codes, Commercial Invoices &amp; Air Cargo for Textiles</image:title>
     </image:image>
   </url>
@@ -729,7 +1009,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-duffel-bags/v01.jpg</image:loc>
       <image:title>Export Logistics 101: HS Codes, Commercial Invoices &amp; Air Cargo for Textiles</image:title>
     </image:image>
   </url>
@@ -739,7 +1019,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-marigold-cream.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-scalloped-pouch/v01.jpg</image:loc>
       <image:title>Botanical Yellows: Dyeing with Turmeric, Pomegranate Peels, and Marigold</image:title>
     </image:image>
   </url>
@@ -749,7 +1029,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-marigold-cream.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-scalloped-pouch/v01.jpg</image:loc>
       <image:title>Botanical Yellows: Dyeing with Turmeric, Pomegranate Peels, and Marigold</image:title>
     </image:image>
   </url>
@@ -759,7 +1039,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/shoulder-bag/v01.jpg</image:loc>
       <image:title>Manufacturer vs Trading Agent in Jaipur: How to Verify a Direct Block Print Factory</image:title>
     </image:image>
   </url>
@@ -769,7 +1049,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/shoulder-bag/v01.jpg</image:loc>
       <image:title>Manufacturer vs Trading Agent in Jaipur: How to Verify a Direct Block Print Factory</image:title>
     </image:image>
   </url>
@@ -779,7 +1059,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/laptop-sleeve-kalamkari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/laptop-sleeves-bag/v01.jpg</image:loc>
       <image:title>Kalamkari Painting: Machilipatnam Block Style vs Srikalahasti Pen Art</image:title>
     </image:image>
   </url>
@@ -789,7 +1069,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/laptop-sleeve-kalamkari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/laptop-sleeves-bag/v01.jpg</image:loc>
       <image:title>Kalamkari Painting: Machilipatnam Block Style vs Srikalahasti Pen Art</image:title>
     </image:image>
   </url>
@@ -799,7 +1079,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork-mobile.webp</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-half-sleeve/v06.jpg</image:loc>
       <image:title>The Craft of Kantha Quilting: From Repurposed Sarees to Luxury Textiles</image:title>
     </image:image>
   </url>
@@ -809,7 +1089,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork-mobile.webp</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-half-sleeve/v06.jpg</image:loc>
       <image:title>The Craft of Kantha Quilting: From Repurposed Sarees to Luxury Textiles</image:title>
     </image:image>
   </url>
@@ -819,7 +1099,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-pink-paisley.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/vanity-bag/v06.jpg</image:loc>
       <image:title>How to Tell Real Handblock Print from Digital Screen Imitations</image:title>
     </image:image>
   </url>
@@ -829,7 +1109,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-pink-paisley.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/vanity-bag/v06.jpg</image:loc>
       <image:title>How to Tell Real Handblock Print from Digital Screen Imitations</image:title>
     </image:image>
   </url>
@@ -839,7 +1119,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/yoga-safari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/shaving-man-pouch/v01.jpg</image:loc>
       <image:title>The Revival of Kala Cotton: Organic, Rainfed Indigenous Indian Cotton</image:title>
     </image:image>
   </url>
@@ -849,7 +1129,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/yoga-safari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/shaving-man-pouch/v01.jpg</image:loc>
       <image:title>The Revival of Kala Cotton: Organic, Rainfed Indigenous Indian Cotton</image:title>
     </image:image>
   </url>
@@ -859,7 +1139,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/duffel-bag/v06.jpg</image:loc>
       <image:title>Dabu Mud-Resist vs Batik Wax-Resist: Comparing Ancient Resist Arts</image:title>
     </image:image>
   </url>
@@ -869,7 +1149,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/duffel-bag/v06.jpg</image:loc>
       <image:title>Dabu Mud-Resist vs Batik Wax-Resist: Comparing Ancient Resist Arts</image:title>
     </image:image>
   </url>
@@ -879,7 +1159,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mat-and-runner/v06.jpg</image:loc>
       <image:title>How to Calculate Fabric Shrinkage &amp; Cutting Wastage in Garment Production</image:title>
     </image:image>
   </url>
@@ -889,7 +1169,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mat-and-runner/v06.jpg</image:loc>
       <image:title>How to Calculate Fabric Shrinkage &amp; Cutting Wastage in Garment Production</image:title>
     </image:image>
   </url>
@@ -899,7 +1179,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-marigold-cream.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jewellery-pouch/v01.jpg</image:loc>
       <image:title>The Chemistry of Natural Mordants: Harda, Alum, and Iron Rust Syahi</image:title>
     </image:image>
   </url>
@@ -909,7 +1189,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/vanity-trio-marigold-cream.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jewellery-pouch/v01.jpg</image:loc>
       <image:title>The Chemistry of Natural Mordants: Harda, Alum, and Iron Rust Syahi</image:title>
     </image:image>
   </url>
@@ -919,7 +1199,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-full-sleeve/v02.jpg</image:loc>
       <image:title>Mulmul vs Voile vs Cambric: Which Jaipur Cotton Weave is Right for You?</image:title>
     </image:image>
   </url>
@@ -929,7 +1209,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-full-sleeve/v02.jpg</image:loc>
       <image:title>Mulmul vs Voile vs Cambric: Which Jaipur Cotton Weave is Right for You?</image:title>
     </image:image>
   </url>
@@ -939,7 +1219,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/pencil-pouch/v01.jpg</image:loc>
       <image:title>Inside a Master Woodcarver&apos;s Workshop: How Teak Chhaap Blocks are Made</image:title>
     </image:image>
   </url>
@@ -949,7 +1229,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/pencil-pouch/v01.jpg</image:loc>
       <image:title>Inside a Master Woodcarver&apos;s Workshop: How Teak Chhaap Blocks are Made</image:title>
     </image:image>
   </url>
@@ -959,7 +1239,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/napkin/v06.jpg</image:loc>
       <image:title>What are AZO-Free Dyes? Global Eco-Certifications &amp; Chemical Safety</image:title>
     </image:image>
   </url>
@@ -969,7 +1249,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/napkin/v06.jpg</image:loc>
       <image:title>What are AZO-Free Dyes? Global Eco-Certifications &amp; Chemical Safety</image:title>
     </image:image>
   </url>
@@ -979,7 +1259,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/laptop-sleeve-kalamkari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/wine-bottle-cover/v01.jpg</image:loc>
       <image:title>The 16 Sacred Stages of Ajrakh Block Printing and Natural Resist Dyeing</image:title>
     </image:image>
   </url>
@@ -989,7 +1269,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/laptop-sleeve-kalamkari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/wine-bottle-cover/v01.jpg</image:loc>
       <image:title>The 16 Sacred Stages of Ajrakh Block Printing and Natural Resist Dyeing</image:title>
     </image:image>
   </url>
@@ -999,7 +1279,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-tote-bags/v06.jpg</image:loc>
       <image:title>Demystifying Fabric GSM: A Fashion Designer&apos;s Guide to Cotton Weights</image:title>
     </image:image>
   </url>
@@ -1009,7 +1289,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/mini-tote-bags/v06.jpg</image:loc>
       <image:title>Demystifying Fabric GSM: A Fashion Designer&apos;s Guide to Cotton Weights</image:title>
     </image:image>
   </url>
@@ -1019,7 +1299,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/back-pack/v06.jpg</image:loc>
       <image:title>The Complete Guide to Washing &amp; Caring for Natural Indigo Dyed Cotton</image:title>
     </image:image>
   </url>
@@ -1029,7 +1309,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/back-pack/v06.jpg</image:loc>
       <image:title>The Complete Guide to Washing &amp; Caring for Natural Indigo Dyed Cotton</image:title>
     </image:image>
   </url>
@@ -1039,7 +1319,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/cushion-cover/v11.jpg</image:loc>
       <image:title>Sanganeri vs Bagru Print: 5 Crucial Differences Every Textile Designer Must Know</image:title>
     </image:image>
   </url>
@@ -1049,7 +1329,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/sanganeri-vs-bagru.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/cushion-cover/v11.jpg</image:loc>
       <image:title>Sanganeri vs Bagru Print: 5 Crucial Differences Every Textile Designer Must Know</image:title>
     </image:image>
   </url>
@@ -1059,7 +1339,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/tote-bag/v11.jpg</image:loc>
       <image:title>The Alchemy of Bagru: Traditional Dabu Mud-Resist Printing and Natural Indigo Vats</image:title>
     </image:image>
   </url>
@@ -1069,7 +1349,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-indigo.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/tote-bag/v11.jpg</image:loc>
       <image:title>The Alchemy of Bagru: Traditional Dabu Mud-Resist Printing and Natural Indigo Vats</image:title>
     </image:image>
   </url>
@@ -1079,7 +1359,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-scalloped-pouch/v06.jpg</image:loc>
       <image:title>A Designer&apos;s Technical Guide to Sourcing Pure Jaipur Cotton Mulmul &amp; Cambric</image:title>
     </image:image>
   </url>
@@ -1089,7 +1369,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-kantha-patchwork.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/flat-scalloped-pouch/v06.jpg</image:loc>
       <image:title>A Designer&apos;s Technical Guide to Sourcing Pure Jaipur Cotton Mulmul &amp; Cambric</image:title>
     </image:image>
   </url>
@@ -1099,7 +1379,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-half-sleeve/v02.jpg</image:loc>
       <image:title>How to Launch a Custom Textile &amp; Bag Line with Indian Artisan Workshops</image:title>
     </image:image>
   </url>
@@ -1109,7 +1389,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/tote-sanganeri-ruffle-lifestyle.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/jacket-half-sleeve/v02.jpg</image:loc>
       <image:title>How to Launch a Custom Textile &amp; Bag Line with Indian Artisan Workshops</image:title>
     </image:image>
   </url>
@@ -1119,7 +1399,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/toiletry-pouch/v06.jpg</image:loc>
       <image:title>Hand Block Print vs Screen Print: How to Identify Authentic Jaipur Craftsmanship</image:title>
     </image:image>
   </url>
@@ -1129,7 +1409,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/duffle-pink-botanical.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/toiletry-pouch/v06.jpg</image:loc>
       <image:title>Hand Block Print vs Screen Print: How to Identify Authentic Jaipur Craftsmanship</image:title>
     </image:image>
   </url>
@@ -1139,7 +1419,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/laptop-sleeve-kalamkari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/small-coin-pouch/v01.jpg</image:loc>
       <image:title>Ultimate Guide to Low-MOQ Textile Sourcing &amp; Export from Jaipur, India</image:title>
     </image:image>
   </url>
@@ -1149,7 +1429,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://ramamtextiles.shop/products/laptop-sleeve-kalamkari.jpg</image:loc>
+      <image:loc>https://ramamtextiles.shop/products/catalog/small-coin-pouch/v01.jpg</image:loc>
       <image:title>Ultimate Guide to Low-MOQ Textile Sourcing &amp; Export from Jaipur, India</image:title>
     </image:image>
   </url>
