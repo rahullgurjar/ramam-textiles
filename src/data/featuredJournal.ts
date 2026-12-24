@@ -18,7 +18,7 @@ export const FEATURED_JOURNAL_PREVIEWS: JournalPreview[] = [
     readTime: '8 min read',
     date: 'October 25, 2026',
     excerpt: "Why natural botanical dyes cannot bond with cotton without mordants: tannin chemistry, alum bath ratios, and fermenting scrap iron with jaggery.",
-    image: '/products/vanity-trio-marigold-cream.jpg'
+    image: '/products/catalog/jewellery-pouch/v01.jpg'
   },
   {
     id: 'mulmul-vs-voile-vs-cambric-cotton-guide',
@@ -28,7 +28,7 @@ export const FEATURED_JOURNAL_PREVIEWS: JournalPreview[] = [
     readTime: '8 min read',
     date: 'October 24, 2026',
     excerpt: "A technical side-by-side comparison of yarn counts, warp-weft density, transparency, tactile handfeel, and shrinkage for apparel and accessories.",
-    image: '/products/tote-sanganeri-ruffle-lifestyle.jpg'
+    image: '/products/catalog/jacket-full-sleeve/v02.jpg'
   },
   {
     id: 'how-teak-chhaap-woodblocks-are-made',
@@ -38,7 +38,7 @@ export const FEATURED_JOURNAL_PREVIEWS: JournalPreview[] = [
     readTime: '8 min read',
     date: 'October 24, 2026',
     excerpt: "Discover the centuries-old art of wooden block carving in Rajasthan: choosing seasoned Sheesham and Teak, hand-chiseling with steel tools, and oil curing.",
-    image: '/products/sanganeri-vs-bagru.jpg'
+    image: '/products/catalog/pencil-pouch/v01.jpg'
   }
 ];
 

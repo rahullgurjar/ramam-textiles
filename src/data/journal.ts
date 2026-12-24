@@ -9,7 +9,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 24, 2026",
     excerpt: "Demystify textile customs clearance for small boutiques importing from Jaipur to the USA, UK, EU, and Australia without expensive import brokers.",
-    coverImage: "/products/tote-sanganeri-ruffle-lifestyle.jpg",
+    coverImage: "/products/catalog/duffel-bag/v01.jpg",
     author: {
       name: "Global Customs & Export Desk",
       role: "Trade Compliance Officer at Ramam Textiles",
@@ -111,7 +111,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 23, 2026",
     excerpt: "Know the crucial difference between surface-bound pigment block printing and fiber-bonded AZO-free reactive dyes: softness, reverse strike-through, and cost.",
-    coverImage: "/products/vanity-trio-pink-paisley.jpg",
+    coverImage: "/products/catalog/cushion-cover/v06.jpg",
     author: {
       name: "Sanganer Print Chemistry Desk",
       role: "Senior Print Master at Ramam Textiles",
@@ -213,7 +213,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "7 min read",
     publishedDate: "December 22, 2026",
     excerpt: "Plan global fashion calendars around Jaipur weather cycles: fast 10-day summer drying vs July-August monsoon Dabu delays and Diwali guild holidays.",
-    coverImage: "/products/duffle-indigo.jpg",
+    coverImage: "/products/catalog/tote-bag/v02.jpg",
     author: {
       name: "Jaipur Production Planning Desk",
       role: "Operations Coordinator at Ramam Textiles",
@@ -315,7 +315,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "7 min read",
     publishedDate: "December 21, 2026",
     excerpt: "Maximize boutique margins using proven retail dimensions: 3-piece nesting vanity sizes, carry-on weekender duffles, and Dyson Airwrap travel cases.",
-    coverImage: "/products/vanity-trio-mint-lotus.jpg",
+    coverImage: "/products/catalog/vanity-bag/v01.jpg",
     author: {
       name: "Retail Merchandising Desk",
       role: "Export Product Specialist at Ramam Textiles",
@@ -423,7 +423,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 20, 2026",
     excerpt: "Break down transparent custom wooden block carving costs in Jaipur: Sheesham vs Teak wood life span, multi-color block sets, and repeat durability.",
-    coverImage: "/products/sanganeri-vs-bagru.jpg",
+    coverImage: "/products/catalog/jacket-full-sleeve/v06.jpg",
     author: {
       name: "Master Woodcarving Desk",
       role: "Block Carving Supervisor at Ramam Textiles",
@@ -525,7 +525,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "6 min read",
     publishedDate: "December 19, 2026",
     excerpt: "Prevent shrinkage, bent piping, and indigo dye fade: learn exactly when spot-cleaning works best and how to safely machine-wash Jaipur quilted bags.",
-    coverImage: "/products/vanity-trio-turquoise.jpg",
+    coverImage: "/products/catalog/toiletry-pouch/v01.jpg",
     author: {
       name: "Customer Care & Longevity Desk",
       role: "Product Durability Specialist at Ramam Textiles",
@@ -627,7 +627,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "7 min read",
     publishedDate: "December 18, 2026",
     excerpt: "Compare carded pure cotton batting vs synthetic polyester wadding inside Jaipur quilted duffle bags, cosmetic pouches, and eco-conscious luggage.",
-    coverImage: "/products/duffle-pink-botanical.jpg",
+    coverImage: "/products/catalog/mini-tote-bags/v01.jpg",
     author: {
       name: "Quilted Luggage Engineering Desk",
       role: "Bag Construction Lead at Ramam Textiles",
@@ -724,7 +724,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "7 min read",
     publishedDate: "December 17, 2026",
     excerpt: "Understand batch-to-batch color variation in natural indigo, madder, and reactive woodblock prints—plus clear AQL inspection tolerances for wholesale buyers.",
-    coverImage: "/products/duffle-indigo.jpg",
+    coverImage: "/products/catalog/napkin/v01.jpg",
     author: {
       name: "Dyehouse QA & Color Control Desk",
       role: "Color Fastness Lead at Ramam Textiles",
@@ -820,7 +820,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 16, 2026",
     excerpt: "How Gen Z slow-fashion consumers, digital provenance tracing, low-MOQ agile design, and fair artisan cooperatives are shaping India's global craft revival.",
-    coverImage: "/products/yoga-safari.jpg",
+    coverImage: "/products/catalog/jacket-half-sleeve/v01.jpg",
     author: {
       name: "Ramam Textiles Founders & Guild Council",
       role: "Editorial Strategy Desk in Jaipur",
@@ -917,7 +917,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 16, 2026",
     excerpt: "Decode ISO 105 and AATCC colorfastness lab grades (1–5 grey scale): wet vs dry crocking ratings, wash bleeding, and realistic tolerances for natural indigo.",
-    coverImage: "/products/vanity-trio-mint-lotus.jpg",
+    coverImage: "/products/catalog/placemat/v01.jpg",
     author: {
       name: "QA & Testing Compliance Desk",
       role: "Quality Control Engineer at Ramam Textiles",
@@ -1019,7 +1019,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "7 min read",
     publishedDate: "December 15, 2026",
     excerpt: "Explore why arid Jaipur winds, calcareous desert riverbeds, and natural UV sun-bleaching turn Sanganer and Bagru into irreplaceable natural dye capitals.",
-    coverImage: "/products/vanity-trio-turquoise.jpg",
+    coverImage: "/products/catalog/mat-and-runner/v01.jpg",
     author: {
       name: "Jaipur Ecology & Craft Desk",
       role: "Heritage Environment Specialist",
@@ -1116,7 +1116,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 13, 2026",
     excerpt: "Compare handspun Khadi, handwoven Handloom cotton, and high-speed Mill cotton by slub irregularity, breathability, shrinkage, and pricing.",
-    coverImage: "/products/duffle-kantha-patchwork.jpg",
+    coverImage: "/products/catalog/jacket-full-sleeve/v01.jpg",
     author: {
       name: "Weaving Heritage & Fiber Desk",
       role: "Senior Textile Technologist at Ramam Textiles",
@@ -1218,7 +1218,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 13, 2026",
     excerpt: "Structure profitable seasonal capsule lines using the 70/20/10 print-to-solid ratio, shared dye families, and cross-matching quilted bags and resortwear.",
-    coverImage: "/products/tote-pink-ruffle.jpg",
+    coverImage: "/products/catalog/sling-bag/v01.jpg",
     author: {
       name: "Collection Merchandising Desk",
       role: "Boutique Product Strategist at Ramam Textiles",
@@ -1320,7 +1320,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 12, 2026",
     excerpt: "Inside Bagru's living Syahi fermentation vats: brewing discarded horseshoes, natural cane jaggery, and anaerobic microbes into permanent jet-black cotton ink.",
-    coverImage: "/products/duffle-indigo.jpg",
+    coverImage: "/products/catalog/back-pack/v01.jpg",
     author: {
       name: "Bagru Vat & Fermentation Guild",
       role: "Senior Master Printer at Ramam Textiles",
@@ -1422,7 +1422,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 11, 2026",
     excerpt: "Avoid organic greenwashing in cotton sourcing: understand GOTS >=95% vs >=70% labels, mandatory dye chemical bans, fair wages, and Transaction Certificates.",
-    coverImage: "/products/vanity-trio-meadow-green.jpg",
+    coverImage: "/products/catalog/mom-bag/v01.jpg",
     author: {
       name: "Compliance & Ethical Sourcing Desk",
       role: "Audit Compliance Advisor at Ramam Textiles",
@@ -1524,7 +1524,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "9 min read",
     publishedDate: "December 9, 2026",
     excerpt: "Technical prepress blueprint for converting Illustrator artwork into carved wooden blocks: max 8x10 inch block limits, half-drop grids, and 1mm color trapping.",
-    coverImage: "/products/sanganeri-vs-bagru.jpg",
+    coverImage: "/products/catalog/cushion-cover/v01.jpg",
     author: {
       name: "Woodblock CAD & Carving Desk",
       role: "Custom Print Engineer at Ramam Textiles",
@@ -1621,7 +1621,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 8, 2026",
     excerpt: "Discover Indian madder root (Rubia cordifolia) dye chemistry: why copper cauldrons stop at 70°C, hard-water calcium brilliance, and deep alizarin reds.",
-    coverImage: "/products/duffle-pink-botanical.jpg",
+    coverImage: "/products/catalog/tote-bag/v06.jpg",
     author: {
       name: "Chippa Alizarin Vat Guild",
       role: "Senior Botanical Dyer at Ramam Textiles",
@@ -1723,7 +1723,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 7, 2026",
     excerpt: "Expose multi-ply thread count inflation in textile sourcing: single-ply 60s cotton breathability, yarn staple length, and true weave density specs.",
-    coverImage: "/products/tote-sanganeri-ruffle-lifestyle.jpg",
+    coverImage: "/products/catalog/flat-pouch/v01.jpg",
     author: {
       name: "Weave & Yarn Testing Lab",
       role: "Quality Control Lead at Ramam Textiles",
@@ -1830,7 +1830,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "7 min read",
     publishedDate: "December 6, 2026",
     excerpt: "Safely lift grease, coffee, and ink stains from hand-block printed Jaipur cottons using dry chalk, glycerin, and cold pH-neutral washes—zero chlorine.",
-    coverImage: "/products/vanity-trio-mint-lotus.jpg",
+    coverImage: "/products/catalog/placemat/v06.jpg",
     author: {
       name: "Atelier Care & Conservation Desk",
       role: "Textile Conservation Lead at Ramam Textiles",
@@ -1932,7 +1932,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 5, 2026",
     excerpt: "Explore the structural difference between Indian Bandhani fingernail pinch knots and Japanese Shibori wood-clamping, pleating, and stitch-resist arts.",
-    coverImage: "/products/vanity-trio-pink-paisley.jpg",
+    coverImage: "/products/catalog/dumpling-frill-pouch/v01.jpg",
     author: {
       name: "Global Resist Traditions Desk",
       role: "Senior Craft Researcher at Ramam Textiles",
@@ -2029,7 +2029,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 4, 2026",
     excerpt: "Microplastic shedding in polyester vs circular soil decomposition of pure cotton: lifecycle numbers every ethical fashion buyer must compare.",
-    coverImage: "/products/duffle-indigo.jpg",
+    coverImage: "/products/catalog/yoga-bag/v01.jpg",
     author: {
       name: "Ramam Textiles Circularity Team",
       role: "Sustainable Materials Advisor",
@@ -2126,7 +2126,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "9 min read",
     publishedDate: "December 3, 2026",
     excerpt: "Navigate textile exports from Jaipur with confidence: HS codes 4202 vs 6204 vs 5208, Certificate of Origin duties, and monsoon moisture barriers.",
-    coverImage: "/products/duffle-kantha-patchwork.jpg",
+    coverImage: "/products/catalog/mini-duffel-bags/v01.jpg",
     author: {
       name: "Jaipur International Trade Desk",
       role: "Export Compliance Lead at Ramam Textiles",
@@ -2229,7 +2229,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 2, 2026",
     excerpt: "Master natural yellow cotton dyeing: pomegranate rind tannins vs fugitive turmeric, alum mordanting, and iron shifting into heritage olive greens.",
-    coverImage: "/products/vanity-trio-marigold-cream.jpg",
+    coverImage: "/products/catalog/flat-scalloped-pouch/v01.jpg",
     author: {
       name: "Jaipur Botanical Dyehouse Guild",
       role: "Lead Natural Colorist at Ramam Textiles",
@@ -2336,7 +2336,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 1, 2026",
     excerpt: "Spot middlemen before wiring deposits: check live Chhaap printing tables, custom block storage vaults, GST/IEC codes, and in-house stitching lines.",
-    coverImage: "/products/sanganeri-vs-bagru.jpg",
+    coverImage: "/products/catalog/shoulder-bag/v01.jpg",
     author: {
       name: "Jaipur Direct Sourcing Desk",
       role: "Production Audit Lead at Ramam Textiles",
@@ -2433,7 +2433,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: "8 min read",
     publishedDate: "December 1, 2026",
     excerpt: "Compare Machilipatnam block-printed Kalamkari with Srikalahasti hand-drawn bamboo kalam art: milk priming, myrobalan mordants, and river washing.",
-    coverImage: "/products/laptop-sleeve-kalamkari.jpg",
+    coverImage: "/products/catalog/laptop-sleeves-bag/v01.jpg",
     author: {
       name: "South & West Craft Archive Desk",
       role: "Senior Textile Historian at Ramam Textiles",
@@ -2530,7 +2530,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'November 21, 2026',
     excerpt: "Centuries of running-stitch needlework: how Bengali and Rajasthani women transformed vintage cotton sarees into the world's most tactile luxury quilted bags.",
-    coverImage: '/products/duffle-kantha-patchwork-mobile.webp',
+    coverImage: '/products/catalog/jacket-half-sleeve/v06.jpg',
     author: {
       name: "Kantha Quilting & Needlework Guild",
       role: "Master Quilting Curator at Ramam Textiles",
@@ -2632,7 +2632,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'November 20, 2026',
     excerpt: "Detect industrial machine copies instantly: analyze reverse strike-through, registration overlap, wooden block chhaap joints, and natural ink aroma.",
-    coverImage: '/products/vanity-trio-pink-paisley.jpg',
+    coverImage: '/products/catalog/vanity-bag/v06.jpg',
     author: {
       name: "Authentication Guild & Quality Inspection",
       role: "Master Quality Inspector at Ramam Textiles",
@@ -2734,7 +2734,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'November 19, 2026',
     excerpt: "Zero irrigation, zero chemical pesticides, and 100% drought-resilient: explore why indigenous Old World Gossypium herbaceum is the future of sustainable luxury.",
-    coverImage: '/products/yoga-safari.jpg',
+    coverImage: '/products/catalog/shaving-man-pouch/v01.jpg',
     author: {
       name: "Organic Cotton & Fiber Ecology Guild",
       role: "Sustainable Textile Sourcing Lead",
@@ -2836,7 +2836,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'November 19, 2026',
     excerpt: "Desert mud clay vs hot molten beeswax: uncover the chemical, thermal, and aesthetic distinctions between Rajasthani Dabu and Indonesian Batik resist dyeing.",
-    coverImage: '/products/duffle-indigo.jpg',
+    coverImage: '/products/catalog/duffel-bag/v06.jpg',
     author: {
       name: "Artisan Heritage & Resist Guild",
       role: "Master Dabu Printer at Ramam Textiles",
@@ -2938,7 +2938,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '9 min read',
     publishedDate: 'November 19, 2026',
     excerpt: "Master cutting room mathematics: calculate warp and weft shrinkage, marker utilization, end-loss margins, and eliminate costly fabric shortages.",
-    coverImage: '/products/duffle-kantha-patchwork.jpg',
+    coverImage: '/products/catalog/mat-and-runner/v06.jpg',
     author: {
       name: "Cutting Guild & Pattern Engineering Desk",
       role: "Master Production Engineer at Ramam Textiles",
@@ -3052,7 +3052,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'October 25, 2026',
     excerpt: "Why natural botanical dyes cannot bond with cotton without mordants: tannin chemistry, alum bath ratios, and fermenting scrap iron with jaggery.",
-    coverImage: '/products/vanity-trio-marigold-cream.jpg',
+    coverImage: '/products/catalog/jewellery-pouch/v01.jpg',
     author: {
       name: "Ramam Textiles Dyes Guild",
       role: "Master Natural Chemist",
@@ -3148,7 +3148,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'October 24, 2026',
     excerpt: "A technical side-by-side comparison of yarn counts, warp-weft density, transparency, tactile handfeel, and shrinkage for apparel and accessories.",
-    coverImage: '/products/tote-sanganeri-ruffle-lifestyle.jpg',
+    coverImage: '/products/catalog/jacket-full-sleeve/v02.jpg',
     author: {
       name: "Ramam Textiles Technical Guild",
       role: "Textile Weaving Specialist",
@@ -3256,7 +3256,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'October 24, 2026',
     excerpt: "Discover the centuries-old art of wooden block carving in Rajasthan: choosing seasoned Sheesham and Teak, hand-chiseling with steel tools, and oil curing.",
-    coverImage: '/products/sanganeri-vs-bagru.jpg',
+    coverImage: '/products/catalog/pencil-pouch/v01.jpg',
     author: {
       name: "Ramam Textiles Craft Archive",
       role: "Heritage Tool Conservator",
@@ -3337,7 +3337,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '7 min read',
     publishedDate: 'October 22, 2026',
     excerpt: "A transparent technical explanation of banned aromatic amines, EU REACH regulations, OEKO-TEX Standard 100 testing, and how safe modern colorfast dyes are formulated.",
-    coverImage: '/products/duffle-pink-botanical.jpg',
+    coverImage: '/products/catalog/napkin/v06.jpg',
     author: {
       name: "Ramam Textiles Compliance Desk",
       role: "Director of Chemical Safety & Export",
@@ -3410,7 +3410,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '9 min read',
     publishedDate: 'October 21, 2026',
     excerpt: "Journey through the ancient, month-long alchemy of Ajrakh: from camel-dung river bleaching and harda mordanting to symmetrical mud resists and indigo vats.",
-    coverImage: '/products/laptop-sleeve-kalamkari.jpg',
+    coverImage: '/products/catalog/wine-bottle-cover/v01.jpg',
     author: {
       name: "Heritage Craft Archive",
       role: "Traditional Textile Scholar",
@@ -3490,7 +3490,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'October 20, 2026',
     excerpt: "Learn how to choose the ideal Grams per Square Meter (GSM) for resort dresses, summer kurtas, structured bags, and quilted home textiles when sourcing Jaipur cottons.",
-    coverImage: '/products/duffle-kantha-patchwork.jpg',
+    coverImage: '/products/catalog/mini-tote-bags/v06.jpg',
     author: {
       name: "Ramam Textiles Technical Guild",
       role: "Head Sourcing Engineer",
@@ -3567,7 +3567,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '7 min read',
     publishedDate: 'October 20, 2026',
     excerpt: "Discover why authentic plant-derived indigo bleeds, how to prevent dry crocking, the truth about vinegar soaking, and how to preserve botanical blues for decades.",
-    coverImage: '/products/duffle-indigo.jpg',
+    coverImage: '/products/catalog/back-pack/v06.jpg',
     author: {
       name: "Ramam Textiles Conservation Desk",
       role: "Master Textile Chemist",
@@ -3650,7 +3650,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'October 20, 2026',
     excerpt: 'Confused between Sanganeri and Bagru hand block prints? Discover the essential differences in ground fabric colors, floral vs geometric motifs, mud-resist Dabu techniques, and natural dye chemistry.',
-    coverImage: '/products/sanganeri-vs-bagru.jpg',
+    coverImage: '/products/catalog/cushion-cover/v11.jpg',
     author: {
       name: 'Master Craftsman Guild',
       role: 'Heritage Textile Research Desk',
@@ -3734,7 +3734,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '6 min read',
     publishedDate: 'September 2026',
     excerpt: 'Deep in the desert artisan settlements of Bagru, master printers combine riverbed mud, gum, and biological fermentation to achieve immortal shades of indigo blue.',
-    coverImage: '/products/duffle-indigo.jpg',
+    coverImage: '/products/catalog/tote-bag/v11.jpg',
     author: {
       name: 'Ramam Textiles Craft Archive',
       role: 'Textile Research Desk',
@@ -3801,7 +3801,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '8 min read',
     publishedDate: 'September 2026',
     excerpt: 'Understand thread counts, GSM weights, shrinkage tolerances, and dye fastness when sourcing Jaipur handloom cottons for commercial collections.',
-    coverImage: '/products/duffle-kantha-patchwork.jpg',
+    coverImage: '/products/catalog/flat-scalloped-pouch/v06.jpg',
     author: {
       name: 'Ramam Textiles Technical Guild',
       role: 'Quality & Sourcing Specialist',
@@ -3864,7 +3864,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '7 min read',
     publishedDate: 'September 2026',
     excerpt: 'Step-by-step roadmap from initial sketches and tech packs to custom wooden block carving, sampling, bulk quality control, and worldwide customs clearance.',
-    coverImage: '/products/tote-sanganeri-ruffle-lifestyle.jpg',
+    coverImage: '/products/catalog/jacket-half-sleeve/v02.jpg',
     author: {
       name: 'Ramam Textiles Production Desk',
       role: 'Export Director',
@@ -3928,7 +3928,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '7 min read',
     publishedDate: 'October 2026',
     excerpt: 'Learn how to spot genuine hand block printing through registration overlap, ink penetration, and border joints versus flat industrial screen printing.',
-    coverImage: '/products/duffle-pink-botanical.jpg',
+    coverImage: '/products/catalog/toiletry-pouch/v06.jpg',
     author: {
       name: 'Ramam Textiles Technical Guild',
       role: 'Master Craftsman & Sourcing Lead',
@@ -3996,7 +3996,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     readTime: '9 min read',
     publishedDate: 'October 2026',
     excerpt: 'Everything international buyers need to know about sampling, low minimum order quantities, air cargo transit times, and HS code export compliance.',
-    coverImage: '/products/laptop-sleeve-kalamkari.jpg',
+    coverImage: '/products/catalog/small-coin-pouch/v01.jpg',
     author: {
       name: 'Ramam Textiles Export Desk',
       role: 'International Trade Director',

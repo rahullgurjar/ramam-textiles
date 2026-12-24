@@ -235,6 +235,7 @@ MANDATORY EDITORIAL REQUIREMENTS:
 - Include a verified author with credentials & bio.
 - Include 3-5 FAQs.
 - Include a Lead Gen CTA block with primaryBtnLink="/contact".
+- Select coverImage from existing curated catalog paths: /products/catalog/tote-bag/v01.jpg, /products/catalog/duffel-bag/v01.jpg, /products/catalog/jacket-full-sleeve/v01.jpg, /products/catalog/jacket-half-sleeve/v01.jpg, /products/catalog/cushion-cover/v01.jpg, /products/catalog/mat-and-runner/v01.jpg, /products/catalog/vanity-bag/v01.jpg, /products/catalog/toiletry-pouch/v01.jpg, /products/catalog/dyson-bag/v01.jpg, or /products/catalog/laptop-sleeves-bag/v01.jpg.
 - Respond with pure JSON only, no markdown backticks.`;
 
   console.log(`🤖 Sending request to Anthropic Claude (${model})...`);
