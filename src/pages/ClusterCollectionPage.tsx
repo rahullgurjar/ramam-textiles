@@ -330,7 +330,7 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
                 className="group bg-[#FAF5EE] rounded-3xl p-5 border border-[#D4AF37]/30 hover:border-[#9B332C] shadow-sm hover:shadow-xl transition-all cursor-pointer flex flex-col justify-between"
               >
                 <div className="space-y-4">
-                  <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-stone-200 border border-[#D4AF37]/20 relative">
+                  <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-[#F0E6D8] border border-[#D4AF37]/20 relative">
                     <picture className="w-full h-full block">
                       <source srcSet={resolveWebpImage(prod.images[0])} type="image/webp" />
                       <img

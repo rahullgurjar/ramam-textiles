@@ -48,7 +48,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
     >
       {/* Image Gallery Container with Arch Contour */}
       <div 
-        className="relative aspect-[3/4] w-full overflow-hidden bg-[#F0E6D8]"
+        className="relative aspect-[4/5] w-full overflow-hidden bg-[#F0E6D8]"
         onMouseEnter={() => {
           if (product.images.length > 1 && currentImgIndex !== 1) setCurrentImgIndex(1);
         }}
