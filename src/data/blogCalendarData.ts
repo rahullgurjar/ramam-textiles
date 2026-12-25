@@ -398,7 +398,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'padded cotton laptop sleeve airwrap case batting gsm',
     category: 'Quality Control',
     valueProp: 'Multi-layer shell GSM, 280 GSM cotton cushioning, zipper guards, and wipeable linings.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'padded-cotton-laptop-sleeve-airwrap-case-batting-gsm'
   },
   {
