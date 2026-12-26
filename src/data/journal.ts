@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "mixed-print-wholesale-order-trial-batch-textiles-india",
+    slug: "mixed-print-wholesale-order-trial-batch-textiles-india",
+    title: "Should You Order Mixed-Print Trial Lots or Single-Print Containers First?",
+    category: "B2B Sourcing",
+    readTime: "7 min read",
+    publishedDate: "December 26, 2026",
+    excerpt: "Avoid trapped wholesale cash: test real customer demand across mixed-print Jaipur pilot batches before scaling winning hero prints into volume.",
+    coverImage: "/products/catalog/dumpling-frill-pouch/v06.jpg",
+    author: {
+      name: "Boutique Growth & Inventory Desk",
+      role: "Wholesale Onboarding Lead at Ramam Textiles",
+      bio: "Helping independent brick-and-mortar shops and DTC Shopify brands test heritage prints profitably with smart capital discipline."
+    },
+    contentSections: [
+      {
+            heading: "The Classic First-Order Trap That Freezes Boutique Cash Flow",
+            subheading: "Why Betting 100% on One Unproven Print Hurts Margins",
+            body: "Many new retail buyers chase tiny unit discounts by committing an entire quarterly budget to 500 identical units of a single untried colorway.\n\nIf customers overwhelmingly prefer dusty sage florals while royal indigo sells slower in that specific neighborhood, capital sits trapped inside slow boxes.\n\nSmart sourcing treats first wholesale orders as live market experiments—not blind guesses."
+      },
+      {
+            heading: "1. Launch Wide With Agile Mixed-Print Pilot Lots (25–50 Total Units)",
+            subheading: "Testing Bold Botanicals, Classic Indigo & Neutral Solids Side by Side",
+            body: "Curating 5 distinct prints across 5 to 10 pieces each reveals crisp customer purchasing winners inside your first 14 days live.\n\nYou learn instantly which scale (tiny ditsy vs bold palm), ground shade (white Sanganeri vs moody Bagru), and bag shape shoppers click first.",
+            bullets: [
+                  "Keep upfront cash liquid instead of burying capital inside stagnant deep warehouses",
+                  "Merchandise rich visually varied store shelves and Instagram carousels from Day 1",
+                  "Cut deep clearance discounting risk by reordering only proven top-2 bestsellers fast"
+            ]
+      },
+      {
+            heading: "2. When Transitioning to Single-Print Bulk Runs Pays Off Big",
+            subheading: "Scaling Proven Winners From 50 Units to 300+ Custom Margins",
+            body: "Once two hero prints sell cleanly through twice in a row, lock volume dye runs of 200 to 500+ meters.\n\nAt bulk volume tiers, raw cotton mill costs drop sharply, seamstresses hit maximum assembly rhythm, and sea or consolidated air cargo shrinks per-bag freight by half."
+      },
+      {
+            heading: "3. How Ramam Textiles Bridges Pilot Testing and Bulk Scaling Seamlessly",
+            subheading: "Mixed Catalog Assortments Starting Smoothly at Low MOQs",
+            body: "Because we archive master carved woodblocks year-round, your winning trial prints don't vanish when your stock sells out.\n\nScale effortlessly from a mixed 25-piece boutique pilot straight into hundreds of exclusive branded units."
+      },
+      {
+            quote: "Test five hand-block stories in a nimble 30-piece pilot batch; spend big only on the two winners your actual customers empty first.",
+            body: "Explore our mixed wholesale trial packs across quilted weekender duffles, vanity sets, and cotton fabrics by the meter."
+      }
+],
+    tags: ["Mixed Print Wholesale","Trial Batch Order","Boutique Inventory","Low MOQ India","Wholesale Strategy"],
+    table: {
+      caption: "Boutique Inventory Strategy: Mixed Pilot vs Deep Bulk Order",
+      headers: [
+            "Financial & Retail Metric",
+            "Phase 1: Mixed-Print Pilot (25–50 Pcs)",
+            "Phase 2: Scaled Winner Bulk (250+ Pcs)"
+      ],
+      rows: [
+            [
+                  "Primary Business Goal",
+                  "Discover winning motifs & test price elasticity",
+                  "Maximize gross margin & steady stock depth"
+            ],
+            [
+                  "Cash-Flow Risk",
+                  "Ultra-low (Diversified across 4–6 colorways)",
+                  "Managed (Backed by proven Phase 1 sales data)"
+            ],
+            [
+                  "Unit Landed Cost",
+                  "Standard Low-MOQ Atelier Tier + DHL Air",
+                  "Lowest Wholesale Volume Tier + Consolidated Freight"
+            ],
+            [
+                  "Visual Merchandising",
+                  "Vibrant mixed curated gift & bag table",
+                  "Unified anchor hero collection across all stockists"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can I mix quilted cosmetic pouches, weekender duffles, and totes in one starter order?",
+            answer: "Yes. New stockists frequently combine mixed assortments across sizes and prints so shipping cartons arrive packed tightly with a complete showcase display."
+      },
+      {
+            question: "Will mixed trial fabrics still be available to reorder later if they go viral?",
+            answer: "Our core heritage block prints stay in continuous rotation, and custom client blocks remain stored exclusively for fast repeat dye runs."
+      },
+      {
+            question: "How much faster does a mixed catalog pilot ship compared to bespoke custom work?",
+            answer: "Ready catalog assortments usually leave Jaipur within 3–5 business days, versus 2–4 weeks for brand-new custom carving and sewing."
+      }
+],
+    leadCta: {
+      title: "Start Smart With a Mixed-Print Wholesale Trial Pack",
+      description: "Mix customer-favorite quilted duffles, Airwrap organizers, and vanity trios across low MOQs to launch or refresh your boutique risk-free.",
+      primaryBtnText: "Build Your Trial Assortment (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "padded-cotton-laptop-sleeve-airwrap-case-batting-gsm",
     slug: "padded-cotton-laptop-sleeve-airwrap-case-batting-gsm",
     title: "What GSM & Batting Weight Protects Laptops & Hair Stylers Inside Cotton Cases?",

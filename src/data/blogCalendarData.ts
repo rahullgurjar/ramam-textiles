@@ -408,7 +408,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: 'mixed print wholesale order trial batch textiles india',
     category: 'B2B Sourcing',
     valueProp: 'Validating customer winners on low-MOQ pilot drops before scaling deep single-print runs.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: 'mixed-print-wholesale-order-trial-batch-textiles-india'
   },
   {
