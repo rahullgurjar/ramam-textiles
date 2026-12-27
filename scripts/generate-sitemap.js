@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { transformSync } from 'esbuild';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -9,12 +10,12 @@ const rootDir = path.resolve(__dirname, '..');
 const BASE_URL = 'https://ramamtextiles.shop';
 const TODAY = new Date().toISOString().split('T')[0];
 
-// Static Core Pages
+// Static Canonical Core Pages (excludes disallowed/private routes and alias duplicates like /journal)
 const CORE_PAGES = [
   { url: '/', changefreq: 'daily', priority: '1.0' },
   { url: '/shop', changefreq: 'daily', priority: '0.9' },
   { url: '/collections', changefreq: 'weekly', priority: '0.9' },
-  // Master SEO Clusters (from WEBSITE CLUSTER SERP & METADATA DIRECTORY.xlsx)
+  // Master SEO Clusters
   { url: '/collections/block-print-fabrics', changefreq: 'weekly', priority: '0.95' },
   { url: '/collections/apparel-ethnic-wear', changefreq: 'weekly', priority: '0.90' },
   { url: '/collections/canvas-tote-bags', changefreq: 'weekly', priority: '0.90' },
@@ -25,12 +26,10 @@ const CORE_PAGES = [
   { url: '/wholesale', changefreq: 'weekly', priority: '0.9' },
   { url: '/craftsmanship', changefreq: 'monthly', priority: '0.8' },
   { url: '/lookbook', changefreq: 'weekly', priority: '0.8' },
-  { url: '/blog', changefreq: 'weekly', priority: '0.85' },
-  { url: '/journal', changefreq: 'weekly', priority: '0.8' },
+  { url: '/blog', changefreq: 'daily', priority: '0.85' },
   { url: '/about', changefreq: 'monthly', priority: '0.7' },
   { url: '/contact', changefreq: 'monthly', priority: '0.7' },
   { url: '/faq', changefreq: 'monthly', priority: '0.6' },
-  { url: '/track', changefreq: 'monthly', priority: '0.5' },
   { url: '/shipping-returns', changefreq: 'monthly', priority: '0.5' },
   { url: '/privacy-policy', changefreq: 'yearly', priority: '0.4' },
   { url: '/terms-conditions', changefreq: 'yearly', priority: '0.4' },
@@ -57,78 +56,41 @@ function toAbsoluteImageUrl(img) {
   return `${BASE_URL}/${clean}`;
 }
 
-function extractQuotedField(text, fieldName) {
-  const match = text.match(new RegExp(`${fieldName}:\\s*(['"])([\\s\\S]*?)\\1`));
-  if (match) return match[2];
-  return null;
+async function loadTsModule(relPath) {
+  const fullPath = path.join(rootDir, relPath);
+  const { code } = transformSync(fs.readFileSync(fullPath, 'utf-8'), {
+    loader: 'ts',
+    format: 'esm',
+  });
+  return import('data:text/javascript;base64,' + Buffer.from(code).toString('base64'));
 }
 
-function extractDataFromFiles() {
-  const productsFile = fs.readFileSync(path.join(rootDir, 'src/data/products.ts'), 'utf-8');
-  const journalFile = fs.readFileSync(path.join(rootDir, 'src/data/journal.ts'), 'utf-8');
+async function extractDataFromFiles() {
+  const { CATEGORIES = [], PRODUCTS = [] } = await loadTsModule('src/data/products.ts');
+  const { JOURNAL_ARTICLES = [] } = await loadTsModule('src/data/journal.ts');
 
-  // Extract CATEGORIES specifically
-  const categories = [];
-  const categoriesBlockMatch = productsFile.match(/export\s+const\s+CATEGORIES:\s*CategoryInfo\[\]\s*=\s*\[([\s\S]*?)\];/);
-  if (categoriesBlockMatch) {
-    const catContent = categoriesBlockMatch[1];
-    const catItems = catContent.split(/\{\s*id:/);
-    for (let i = 1; i < catItems.length; i++) {
-      const item = catItems[i];
-      const idMatch = extractQuotedField(item, 'id') || (item.match(/^\s*['"]([^'"]+)['"]/) ? item.match(/^\s*['"]([^'"]+)['"]/)[1] : null);
-      const slug = extractQuotedField(item, 'slug');
-      const name = extractQuotedField(item, 'name');
-      const image = extractQuotedField(item, 'image');
-      if (slug) {
-        categories.push({
-          id: idMatch || slug,
-          slug,
-          name: name || slug,
-          image: image ? image.replace(/^\.\//, '') : null,
-        });
-      }
-    }
-  }
-
-  // Extract PRODUCTS specifically
-  const products = [];
-  const productBlocks = productsFile.split(/\{\s*id:\s*['"]prod-/);
-  for (let i = 1; i < productBlocks.length; i++) {
-    const block = productBlocks[i];
-    const slug = extractQuotedField(block, 'slug');
-    const name = extractQuotedField(block, 'name');
-    const imgMatch = block.match(/images:\s*\[\s*['"]([^'"]+)['"]/);
-
-    if (slug && name) {
-      products.push({
-        slug,
-        name,
-        image: imgMatch ? imgMatch[1].replace(/^\.\//, '') : null,
-      });
-    }
-  }
-
-  // Extract Journal Articles
-  const articles = [];
-  const articleBlocks = journalFile.split(/\{\s*id:\s*['"][^'"]+['"],[\s\r\n]*slug:\s*['"]([^'"]+)['"]/);
-  for (let i = 1; i < articleBlocks.length; i += 2) {
-    const slug = articleBlocks[i];
-    const rest = articleBlocks[i + 1] || '';
-    const title = extractQuotedField(rest, 'title');
-    const image = extractQuotedField(rest, 'coverImage');
-
-    articles.push({
-      slug,
-      title: title || slug,
-      image: image || null,
-    });
-  }
-
-  return { categories, products, articles };
+  return {
+    categories: CATEGORIES.map((c) => ({
+      id: c.id,
+      slug: c.slug,
+      name: c.name,
+      image: c.image || null,
+    })),
+    products: PRODUCTS.map((p) => ({
+      slug: p.slug,
+      name: p.name,
+      image: (p.images && p.images[0]) || null,
+    })),
+    articles: JOURNAL_ARTICLES.map((a) => ({
+      slug: a.slug,
+      title: a.title,
+      image: a.coverImage || null,
+    })),
+  };
 }
 
-function generateSitemapXml() {
-  const { categories, products, articles } = extractDataFromFiles();
+async function generateSitemapXml() {
+  const { categories, products, articles } = await extractDataFromFiles();
 
   let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
   xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n';
@@ -178,9 +140,8 @@ function generateSitemapXml() {
     xml += '  </url>\n';
   }
 
-  // 4. Journal & Blog Pages
+  // 4. Canonical Blog Pages (/blog/:slug only — avoids duplicate URL bloat)
   for (const art of articles) {
-    // Primary /blog URL
     xml += '  <url>\n';
     xml += `    <loc>${BASE_URL}/blog/${escapeXml(art.slug)}</loc>\n`;
     xml += `    <lastmod>${TODAY}</lastmod>\n`;
@@ -194,35 +155,20 @@ function generateSitemapXml() {
       xml += '    </image:image>\n';
     }
     xml += '  </url>\n';
-
-    // Alias /journal URL
-    xml += '  <url>\n';
-    xml += `    <loc>${BASE_URL}/journal/${escapeXml(art.slug)}</loc>\n`;
-    xml += `    <lastmod>${TODAY}</lastmod>\n`;
-    xml += `    <changefreq>monthly</changefreq>\n`;
-    xml += `    <priority>0.75</priority>\n`;
-    if (art.image) {
-      const imgUrl = toAbsoluteImageUrl(art.image);
-      xml += '    <image:image>\n';
-      xml += `      <image:loc>${escapeXml(imgUrl)}</image:loc>\n`;
-      xml += `      <image:title>${escapeXml(art.title)}</image:title>\n`;
-      xml += '    </image:image>\n';
-    }
-    xml += '  </url>\n';
   }
 
   xml += '</urlset>\n';
-  return { xml, count: CORE_PAGES.length + categories.length + products.length + (articles.length * 2), categories, products, articles };
+  return { xml, count: CORE_PAGES.length + categories.length + products.length + articles.length, categories, products, articles };
 }
 
-const { xml, count, categories, products, articles } = generateSitemapXml();
+const { xml, count, categories, products, articles } = await generateSitemapXml();
 
 const targetPath = path.join(rootDir, 'public/sitemap.xml');
 fs.writeFileSync(targetPath, xml, 'utf-8');
 
 console.log(`✅ Sitemap successfully generated at: ${targetPath}`);
-console.log(`📊 Total indexed URLs: ${count}`);
+console.log(`📊 Total canonical indexed URLs: ${count}`);
 console.log(`   - Core Pages: ${CORE_PAGES.length}`);
 console.log(`   - Category Pages: ${categories.length} (${categories.map(c => c.slug).join(', ')})`);
-console.log(`   - Product Pages: ${products.length} (${products.map(p => p.slug).join(', ')})`);
-console.log(`   - Journal Articles: ${articles.length} (${articles.map(a => a.slug).join(', ')})`);
+console.log(`   - Product Pages: ${products.length}`);
+console.log(`   - Blog Articles: ${articles.length}`);

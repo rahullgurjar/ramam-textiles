@@ -32,7 +32,7 @@ export const DEFAULT_SEO_SETTINGS: SEOSettings = {
   titleTemplate: '%title% | Ramam Textiles',
   defaultOgImage: '/logo.png',
   defaultRobots: 'index, follow',
-  googleVerification: 'zX1Y2k_PASTE_YOUR_GSC_TOKEN_HERE', // ← Google Search Console HTML tag token (NOT the GTM ID)
+  googleVerification: '',
   bingVerification: '',
   pinterestVerification: '',
   sitemapUrl: `${BASE_URL}/sitemap.xml`,
@@ -58,17 +58,9 @@ function generateDefaultSchema(type: PageType, name: string, path: string, desc:
         '@type': 'Brand',
         'name': 'Ramam Textiles'
       },
-      'offers': {
-        '@type': 'AggregateOffer',
-        'priceCurrency': 'INR',
-        'lowPrice': '350',
-        'highPrice': '2400',
-        'offerCount': '12',
-        'availability': 'https://schema.org/InStock',
-        'seller': {
-          '@type': 'Organization',
-          'name': 'Ramam Textiles Jaipur'
-        }
+      'countryOfOrigin': {
+        '@type': 'Country',
+        'name': 'India'
       }
     }, null, 2);
   }
@@ -178,7 +170,7 @@ function buildFactoryPages(): PageSEOData[] {
     { path: '/lookbook', name: 'Editorial Lookbook', type: 'static', key: 'lookbook', focus: 'quilted cotton bags lookbook catalog styling', h1: 'Editorial Lookbook: High-Fashion Artisan Duffles' },
     { path: '/blog', name: 'Artisan Blog & Sourcing Journal', type: 'article', key: 'blog', focus: 'textile sourcing guide Jaipur cotton block print', h1: 'Jaipur Artisan Blog & Technical Sourcing Guides' },
     { path: '/contact', name: 'Contact Jaipur Atelier', type: 'static', key: 'contact', focus: 'contact Jaipur textile manufacturer phone email', h1: 'Connect with our Jaipur Production Atelier' },
-    { path: '/track-order', name: 'Track Order & Consignment Dispatch', type: 'static', key: 'trackOrder', focus: 'track wholesale textile order dispatch', h1: 'Real-Time Production & Courier Consignment Tracking' },
+    { path: '/track-order', name: 'Track Order & Consignment Dispatch', type: 'legal', key: 'trackOrder', focus: 'track wholesale textile order dispatch', h1: 'Real-Time Production & Courier Consignment Tracking' },
     { path: '/faq', name: 'Frequently Asked Questions', type: 'static', key: 'faq', focus: 'hand block print wholesale FAQ MOQ terms', h1: 'Buyer Knowledge Base & Frequently Asked Questions' },
     { path: '/privacy-policy', name: 'Privacy Policy', type: 'legal', key: 'legal', focus: 'Ramam Textiles privacy policy', h1: 'Privacy Policy & Data Safeguards' },
     { path: '/shipping-returns', name: 'Worldwide Shipping & Export Policies', type: 'legal', key: 'legal', focus: 'international worldwide shipping terms export', h1: 'Worldwide Courier Delivery, Air Cargo & Transit Times' },
@@ -450,7 +442,7 @@ function buildFactoryPages(): PageSEOData[] {
   // 4. Journal / Blog Articles from JOURNAL_ARTICLES
   JOURNAL_ARTICLES.forEach(art => {
     const artPath = `/blog/${art.slug}`;
-    const seoTitle = `Ramam Textiles • ${art.title}`;
+    const seoTitle = `${art.title} | Ramam Textiles`;
     pages.push({
       path: artPath,
       pageName: art.title,

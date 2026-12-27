@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { transformSync } from 'esbuild';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -22,13 +23,7 @@ function escapeXml(unsafe) {
   });
 }
 
-function extractQuotedField(text, fieldName) {
-  const match = text.match(new RegExp(`${fieldName}:\\s*(['"])([\\s\\S]*?)\\1`));
-  if (match) return match[2];
-  return null;
-}
-
-function generateRss() {
+async function generateRss() {
   const journalTsPath = path.join(rootDir, 'src/data/journal.ts');
   const publicDir = path.join(rootDir, 'public');
   const distDir = path.join(rootDir, 'dist');
@@ -38,46 +33,35 @@ function generateRss() {
     return;
   }
 
-  const journalFile = fs.readFileSync(journalTsPath, 'utf-8');
-  const articles = [];
-  const articleBlocks = journalFile.split(/\{\s*id:\s*['"][^'"]+['"],[\s\r\n]*slug:\s*['"]([^'"]+)['"]/);
-
-  for (let i = 1; i < articleBlocks.length; i += 2) {
-    const slug = articleBlocks[i];
-    const rest = articleBlocks[i + 1] || '';
-    const title = extractQuotedField(rest, 'title') || slug;
-    const category = extractQuotedField(rest, 'category') || 'Textiles';
-    const excerpt = extractQuotedField(rest, 'excerpt') || '';
-    const date = extractQuotedField(rest, 'publishedDate') || new Date().toUTCString();
-    const coverImage = extractQuotedField(rest, 'coverImage') || '/logo.png';
-
-    articles.push({
-      slug,
-      title,
-      category,
-      excerpt,
-      date,
-      coverImage: coverImage.startsWith('http') ? coverImage : `${BASE_URL}/${coverImage.replace(/^(\.|\/)+/, '')}`
-    });
-  }
+  const { code } = transformSync(fs.readFileSync(journalTsPath, 'utf-8'), {
+    loader: 'ts',
+    format: 'esm',
+  });
+  const { JOURNAL_ARTICLES = [] } = await import(
+    'data:text/javascript;base64,' + Buffer.from(code).toString('base64')
+  );
 
   const now = new Date().toUTCString();
 
-  const itemsXml = articles.map(a => {
+  const itemsXml = JOURNAL_ARTICLES.map((a) => {
     const itemUrl = `${BASE_URL}/blog/${a.slug}`;
-    const pubDate = new Date(a.date).toUTCString() !== 'Invalid Date' 
-      ? new Date(a.date).toUTCString() 
+    const rawImg = a.coverImage || '/logo.png';
+    const coverImage = rawImg.startsWith('http')
+      ? rawImg
+      : `${BASE_URL}/${rawImg.replace(/^(\.|\/)+/, '')}`;
+    const pubDate = a.publishedDate && new Date(a.publishedDate).toUTCString() !== 'Invalid Date'
+      ? new Date(a.publishedDate).toUTCString()
       : now;
 
     return `    <item>
       <title>${escapeXml(a.title)}</title>
       <link>${itemUrl}</link>
       <guid isPermaLink="true">${itemUrl}</guid>
-      <description>${escapeXml(a.excerpt)}</description>
-      <category>${escapeXml(a.category)}</category>
+      <description>${escapeXml(a.excerpt || '')}</description>
+      <category>${escapeXml(a.category || 'Textiles')}</category>
       <pubDate>${pubDate}</pubDate>
       <author>ramamtextiles@gmail.com (Ramam Textiles Jaipur)</author>
-      <enclosure url="${escapeXml(a.coverImage)}" type="image/jpeg" length="102400" />
+      <enclosure url="${escapeXml(coverImage)}" type="image/jpeg" length="102400" />
     </item>`;
   }).join('\n');
 
@@ -99,15 +83,13 @@ ${itemsXml}
   </channel>
 </rss>`;
 
-  const publicRssPath = path.join(publicDir, 'rss.xml');
-  fs.writeFileSync(publicRssPath, rssXml, 'utf-8');
-  console.log(`✅ RSS Feed successfully generated at: ${publicRssPath} (${articles.length} articles)`);
+  fs.writeFileSync(path.join(publicDir, 'rss.xml'), rssXml, 'utf-8');
+  console.log(`✅ RSS Feed successfully generated at: ${path.join(publicDir, 'rss.xml')} (${JOURNAL_ARTICLES.length} articles)`);
 
   if (fs.existsSync(distDir)) {
     fs.writeFileSync(path.join(distDir, 'rss.xml'), rssXml, 'utf-8');
-    console.log(`✅ Synced RSS Feed to dist/rss.xml`);
+    console.log('✅ Synced RSS Feed to dist/rss.xml');
   }
 }
 
-generateRss();
-
+await generateRss();
