@@ -2,6 +2,103 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "44-inch-vs-58-inch-cotton-fabric-width-costing",
+    slug: "44-inch-vs-58-inch-cotton-fabric-width-costing",
+    title: "44-Inch vs 58-Inch Fabric Width: How Bolt Width Changes Apparel Costing",
+    category: "Manufacturing",
+    readTime: "8 min read",
+    publishedDate: "December 27, 2026",
+    excerpt: "Calculate why traditional 44-inch Jaipur hand block bolts yield fewer pattern sleeves per meter than wider 58-inch mill widths—and check real marker yields.",
+    coverImage: "/products/catalog/stockings/v01.jpg",
+    author: {
+      name: "Marker & Costing Engineering Desk",
+      role: "Chief Pattern Master at Ramam Textiles",
+      bio: "Optimizing CAD pattern layouts, selvedge waste control, and honest BOM yardage calculations for international fashion houses."
+    },
+    contentSections: [
+      {
+            heading: "The Pricing Illusion That Trips Up Overseas Pattern Makers",
+            subheading: "Why Cheap Per-Meter Prices on Narrow 44-Inch Cloth Cost More Per Dress",
+            body: "Pattern designers trained exclusively on European 58-to-60-inch textile bolts often get an unpleasant surprise ordering Indian craft yardage.\n\nMost traditional Sanganeri, Bagru, and handloom cotton bolts measure strictly 42 to 44 inches (approx. 110 cm) wide—matching traditional wooden table widths.\n\nIf you budget a flared tiered dress assuming 58-inch width without recalculating markers, cutting rooms suddenly run short by 30% mid-production."
+      },
+      {
+            heading: "1. Why Jaipur Hand Block Printing Tables Center Around 44 Inches",
+            subheading: "Ergonomic Arm Reach & Usable Printable Width Inside Selvedges",
+            body: "Hand printers stand at one long side of a long padded table and lean smoothly across to stamp rhythmic rows from selvedge to opposite edge.\n\nBeyond 44 inches wide, leaning awkwardly strains human lower backs and weakens crisp downward mallet force on far edges.\n\nRemember also to trim ~1.5 inches total across unprinted side selvedges, leaving roughly 41.5 to 42 inches clean printable width."
+      },
+      {
+            heading: "2. Comparing Exact Dress Yardage Needs: 44-Inch vs 58-Inch Cloth",
+            subheading: "Nesting Flared Skirts, Puff Sleeves & Extra Plus-Size Panels",
+            body: "Wider 58-inch bolts let front bodice, back bodice, and sleeve halves interlock snugly side by side.",
+            bullets: [
+                  "Simple Straight Shift or Tunic: Needs ~2.4m on 44-inch width versus ~1.8m on 58-inch width",
+                  "Voluminous Tiered Maxi Dress: Needs ~3.8m on 44-inch width versus ~2.9m on 58-inch width",
+                  "Extended Sizes (XL–3XL): Narrow 44-inch width may prevent side-by-side skirt panel cuts, lifting consumption 25%+"
+            ]
+      },
+      {
+            heading: "3. Can Wide 54–58 Inch Bolts Be Hand Block Printed in Jaipur?",
+            subheading: "Two-Artisan Double-Reach Tables for Home Bedding & Wide Curtains",
+            body: "Yes! For king-size quilts, wide linen drapes, and voluminous US/EU couture dresses, specialized two-person wide tables print crisp 54-to-58 inch cotton cambric and linen bolts cleanly."
+      },
+      {
+            quote: "Never send a 58-inch European dress costing to factory finance without checking actual printable selvedge width first.",
+            body: "At Ramam Textiles, our pattern makers grade sample markers on exact bolt widths before locking your wholesale garment pricing."
+      }
+],
+    tags: ["Fabric Width Costing","44 Inch Cotton","58 Inch Fabric","Garment Yield","Pattern Engineering"],
+    table: {
+      caption: "Bolt Width Comparison: 44-Inch Craft Width vs 58-Inch Wide Loom",
+      headers: [
+            "Costing Parameter",
+            "44-Inch Traditional Width (~110cm)",
+            "58-Inch Wide Width (~147cm)"
+      ],
+      rows: [
+            [
+                  "Usable Printable Cut Width",
+                  "41.5 – 42.5 inches inside pin marks",
+                  "55 – 56.5 inches usable"
+            ],
+            [
+                  "Availability Across Clusters",
+                  "95% of ready Jaipur & Bagru prints",
+                  "Custom wide-loom runs / Home bedding"
+            ],
+            [
+                  "Avg Tiered Midi Dress Yield",
+                  "3.0 – 3.5 Meters",
+                  "2.2 – 2.6 Meters"
+            ],
+            [
+                  "Plus-Size (2XL–3XL) Layout",
+                  "Higher end wastage on wide panels",
+                  "Very clean side-by-side nesting yield"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "What is the actual cuttable width on a typical 44-inch Jaipur block print bolt?",
+            answer: "After trimming pinholes and unprinted raw selvedge margins on both outer borders, expect 41.5 to 42.5 inches clean usable fabric width."
+      },
+      {
+            question: "Can Ramam Textiles source and print 56–58 inch wide pure cotton fabric for wide dresses or bedding?",
+            answer: "Yes. On custom fabric orders (typically starting around 100m+), we print wide-width cotton sheeting, percale, and linen blends on two-printer wide tables."
+      },
+      {
+            question: "Will your workshop tell me exact consumption per garment before bulk cutting?",
+            answer: "Yes. Once your proto-sample and graded tech pack clear fit approval, we share full marker yield figures before committing bulk yardage."
+      }
+],
+    leadCta: {
+      title: "Calculate Accurate Garment Consumption & Custom Bolt Widths",
+      description: "Send your graded size charts or sketches to get honest 44-inch vs 58-inch yield quotes and custom Jaipur printing minimums.",
+      primaryBtnText: "Request Pattern & Fabric Costing (/contact)",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "mixed-print-wholesale-order-trial-batch-textiles-india",
     slug: "mixed-print-wholesale-order-trial-batch-textiles-india",
     title: "Should You Order Mixed-Print Trial Lots or Single-Print Containers First?",

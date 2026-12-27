@@ -418,7 +418,7 @@ export const EDITORIAL_CALENDAR_SCHEDULE: BlogCalendarDay[] = [
     focusKeyword: '44 inch vs 58 inch cotton fabric width costing',
     category: 'Manufacturing',
     valueProp: 'Selvedge cut widths, tiered dress marker consumption, and wide two-artisan bedding tables.',
-    status: 'Queued',
+    status: 'PUBLISHED',
     linkedArticleId: '44-inch-vs-58-inch-cotton-fabric-width-costing'
   }
 ];
