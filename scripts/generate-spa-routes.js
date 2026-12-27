@@ -791,9 +791,9 @@ allRoutes.forEach((entry) => {
         <h3 style="font-size:18px;color:#9B332C;margin-bottom:8px;">Target Technical Sourcing Directory (${entry.clusterKeywords.length} Search Terms)</h3>
         <div style="display:flex;flex-wrap:wrap;gap:8px;">
           ${entry.clusterKeywords.slice(0, 60).map((k) => `
-            <a href="/shop?query=${encodeURIComponent(k.keyword || k)}" style="display:inline-block;padding:6px 14px;background:#FAF6F2;border:1px solid #E0D5C7;border-radius:20px;font-size:12px;color:#241A16;text-decoration:none;">
+            <span style="display:inline-block;padding:6px 14px;background:#FAF6F2;border:1px solid #E0D5C7;border-radius:20px;font-size:12px;color:#241A16;">
               ${escapeXml(k.keyword || k)}
-            </a>
+            </span>
           `).join('')}
         </div>
       </section>

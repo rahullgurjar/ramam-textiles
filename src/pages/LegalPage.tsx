@@ -38,10 +38,16 @@ export const LegalPage: React.FC<LegalPageProps> = ({ initialTab = 'privacy' }) 
       terms: 'Review wholesale B2B manufacturing terms, sample-first approval safeguards, and 60% advance milestone guidelines.',
       returns: 'Learn about our 48-hour transit defect guarantee, fabric exchange procedures, and unboxing verification rules.',
     };
+    const canonicalPaths: Record<string, string> = {
+      privacy: '/privacy-policy',
+      shipping: '/shipping-returns',
+      terms: '/terms-conditions',
+      returns: '/shipping-returns',
+    };
     setPageSEO({
       title: titles[activeTab] || DEFAULT_SEO.legal.title,
       description: descriptions[activeTab] || DEFAULT_SEO.legal.description,
-      path: '/legal',
+      path: canonicalPaths[activeTab] || '/privacy-policy',
     });
   }, [activeTab]);
 
