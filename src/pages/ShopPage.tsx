@@ -110,9 +110,9 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 font-royal-body">
-      {/* Page Header - Craft of Pink City Style */}
-      <div className="bg-[#FAF0EB] text-[#241A16] rounded-[32px] p-8 md:p-12 relative overflow-hidden border border-[#D4AF37]/40 shadow-sm">
+    <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-6 sm:space-y-8 font-royal-body">
+      {/* Page Header */}
+      <div className="bg-[#FAF0EB] text-[#241A16] rounded-[24px] sm:rounded-[32px] p-5 sm:p-8 md:p-12 relative overflow-hidden border border-[#D4AF37]/35 shadow-sm">
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-25"
           style={{ backgroundImage: `url('${resolveWebpImage('/products/tote-sanganeri-ruffle-lifestyle.jpg')}')` }}
@@ -389,7 +389,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
               </button>
             </div>
           ) : (
-            <div className={`grid grid-cols-1 sm:grid-cols-2 ${gridCols === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-6`}>
+            <div className={`grid grid-cols-2 ${gridCols === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-3 sm:gap-6`}>
               {filteredProducts.map(product => (
                 <ProductCard
                   key={product.id}

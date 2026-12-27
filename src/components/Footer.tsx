@@ -72,7 +72,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
   };
 
   return (
-    <footer className="bg-[#FAF5EE] text-[#241A16] border-t border-[#D4AF37]/35 pt-16 pb-12 shadow-sm relative overflow-hidden font-royal-body">
+    <footer className="bg-[#FAF5EE] text-[#241A16] border-t border-[#D4AF37]/30 pt-10 md:pt-16 pb-24 md:pb-12 shadow-sm relative overflow-hidden font-royal-body">
       {/* Subtle Jaipur Jaali Lattice Overlay */}
       <div className="absolute inset-0 bg-jaipur-jaali opacity-40 pointer-events-none" />
 

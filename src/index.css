@@ -99,6 +99,15 @@
   font-family: 'Cormorant Garamond', Georgia, serif;
 }
 
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -439,26 +448,26 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.55rem 1.35rem;
+  padding: 0.625rem 1.4rem;
   border-radius: 9999px;
-  background: linear-gradient(135deg, #DB2777 0%, #BE185D 50%, #9D174D 100%);
-  border: 1px solid rgba(251, 207, 232, 0.45);
-  color: #FFFFFF;
+  background: linear-gradient(135deg, #9B332C 0%, #832721 55%, #6B1E19 100%);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: #FFFDF9;
   font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(190, 24, 93, 0.32);
+  box-shadow: 0 4px 14px rgba(131, 39, 33, 0.25);
 }
 
 .pill-btn-rani:hover {
-  background: linear-gradient(135deg, #EC4899 0%, #DB2777 50%, #BE185D 100%);
+  background: linear-gradient(135deg, #AB3B33 0%, #9B332C 55%, #7E241E 100%);
   color: #FFFFFF;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(190, 24, 93, 0.45);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(131, 39, 33, 0.36);
 }
 
 .pill-btn-indigo {
@@ -787,12 +796,12 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #B81D5B;
+  background: #9B332C;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #981247;
+  background: #7A231E;
 }
 
 /* Form Styles */

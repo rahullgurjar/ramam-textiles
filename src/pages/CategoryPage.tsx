@@ -22,7 +22,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ categoryId, onNaviga
   });
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10 font-royal-body">
+    <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-6 sm:space-y-10 font-royal-body">
       {/* Breadcrumb */}
       <nav className="flex items-center gap-2 text-xs text-stone-500 font-royal-body">
         <button onClick={() => { onNavigate('/'); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="hover:text-[#9B332C] hover:underline font-royal-title font-bold">Atelier</button>
@@ -33,7 +33,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ categoryId, onNaviga
       </nav>
 
       {/* Category Hero Banner */}
-      <div className="relative rounded-[32px] overflow-hidden bg-[#FAF0EB] text-[#241A16] min-h-[260px] flex items-center p-8 sm:p-12 shadow-sm border border-[#D4AF37]/40">
+      <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden bg-[#FAF0EB] text-[#241A16] min-h-[200px] sm:min-h-[260px] flex items-center p-5 sm:p-10 md:p-12 shadow-sm border border-[#D4AF37]/35">
         <picture className="absolute inset-0 w-full h-full block">
           <source srcSet={resolveWebpImage(category.image)} type="image/webp" />
           <img
@@ -81,7 +81,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ categoryId, onNaviga
           </button>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-8">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6 lg:gap-8">
           {categoryProducts.map(product => (
             <ProductCard
               key={product.id}

@@ -3,10 +3,10 @@ import { Product } from '../types';
 import { useApp } from '../context/AppContext';
 import { resolveProductImage, resolveWebpImage, resolveAvifImage } from '../utils/imageUtils';
 import { buildWhatsAppPriceEnquiryUrl } from '../utils/whatsapp';
-import { 
-  ShoppingBag, 
-  Layers, 
-  Check, 
+import {
+  ShoppingBag,
+  Layers,
+  Check,
   FileText,
   MessageCircle,
   ArrowUpRight
@@ -21,7 +21,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
   const { addToInquiry, openQuickQuote } = useApp();
   const [currentImgIndex, setCurrentImgIndex] = useState(0);
   const [selectedColor, setSelectedColor] = useState(product.colors[0] || 'Natural');
-  const [selectedSize, setSelectedSize] = useState(product.sizes[0] || 'Standard');
+  const [selectedSize] = useState(product.sizes[0] || 'Standard');
   const [isAdded, setIsAdded] = useState(false);
 
   const handleQuickAdd = (e: React.MouseEvent) => {
@@ -41,13 +41,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
   };
 
   return (
-    <div 
+    <div
       onClick={handleCardClick}
       onMouseEnter={() => import('../pages/ProductDetailPage')}
-      className="group bg-[#FAF5EE] rounded-3xl border-2 border-[#D4AF37]/50 overflow-hidden shadow-md hover:shadow-2xl transition-all duration-400 flex flex-col justify-between cursor-pointer relative hover:-translate-y-1.5 hover:border-[#9B332C] jharokha-arch-card"
+      className="group bg-[#FCF9F4] rounded-2xl sm:rounded-3xl border border-[#D4AF37]/30 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between cursor-pointer relative hover:-translate-y-1 hover:border-[#9B332C]/65"
     >
-      {/* Image Gallery Container with Arch Contour */}
-      <div 
+      {/* Portrait Image Frame */}
+      <div
         className="relative aspect-[4/5] w-full overflow-hidden bg-[#F0E6D8]"
         onMouseEnter={() => {
           if (product.images.length > 1 && currentImgIndex !== 1) setCurrentImgIndex(1);
@@ -57,20 +57,20 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
         }}
       >
         <picture className="w-full h-full block">
-          <source 
-            srcSet={resolveAvifImage(product.images[currentImgIndex] || product.images[0])} 
-            type="image/avif" 
+          <source
+            srcSet={resolveAvifImage(product.images[currentImgIndex] || product.images[0])}
+            type="image/avif"
           />
-          <source 
-            srcSet={resolveWebpImage(product.images[currentImgIndex] || product.images[0])} 
-            type="image/webp" 
+          <source
+            srcSet={resolveWebpImage(product.images[currentImgIndex] || product.images[0])}
+            type="image/webp"
           />
-          <img 
-            src={resolveProductImage(product.images[currentImgIndex] || product.images[0])} 
+          <img
+            src={resolveProductImage(product.images[currentImgIndex] || product.images[0])}
             alt={product.name}
             width="600"
-            height="800"
-            className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-108"
+            height="750"
+            className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
             loading="lazy"
             decoding="async"
             onError={(e) => {
@@ -83,73 +83,52 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
           />
         </picture>
 
-        {/* Badges Overlay */}
-        <div className="absolute top-3 left-3 flex flex-col gap-1.5 z-10">
-          {product.category === 'bags' ? (
-            <span className="px-3 py-1 bg-[#1E295B] text-[#BFDBFE] text-[10px] font-bold tracking-wider uppercase rounded-full border border-[#60A5FA] shadow-md font-royal-title">
-              MOQ {product.moq} Pcs • Indigo &amp; Kantha
-            </span>
-          ) : product.category === 'women' ? (
-            <span className="px-3 py-1 bg-[#831843] text-[#FBCFE8] text-[10px] font-bold tracking-wider uppercase rounded-full border border-[#F472B6] shadow-md font-royal-title">
-              MOQ {product.moq} Pcs • Rani Pink
-            </span>
-          ) : (
-            <span className="px-3 py-1 bg-[#064E3B] text-[#A7F3D0] text-[10px] font-bold tracking-wider uppercase rounded-full border border-[#34D399] shadow-md font-royal-title">
-              MOQ {product.moq} Pcs • Artisan Craft
-            </span>
-          )}
-
-          {product.isFeatured && (
-            <span className="px-2.5 py-0.5 bg-[#B81D5B] text-white text-[9.5px] font-extrabold tracking-wider uppercase rounded-full shadow-md font-royal-title border border-[#F472B6]/40">
-              Jaipur Signature
-            </span>
-          )}
+        {/* Quiet Single MOQ Pill */}
+        <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 z-10">
+          <span className="inline-flex items-center px-2 sm:px-2.5 py-0.5 sm:py-1 bg-[#FAF5EE]/92 backdrop-blur-sm text-[#241A16] text-[9px] sm:text-[10px] font-semibold tracking-wider uppercase rounded-full border border-[#D4AF37]/40 shadow-sm font-royal-title">
+            MOQ {product.moq}+
+          </span>
         </div>
 
-        {/* Quick View Floating Action */}
-        <div className="absolute bottom-3 inset-x-3 opacity-0 group-hover:opacity-100 transition-opacity duration-250 flex gap-2 z-10">
+        {/* Desktop Quick Quote Hover */}
+        <div className="hidden sm:flex absolute bottom-3 inset-x-3 opacity-0 group-hover:opacity-100 transition-opacity duration-250 gap-2 z-10">
           <button
             onClick={(e) => {
               e.stopPropagation();
               openQuickQuote(product);
             }}
-            className="flex-1 py-2.5 px-3 bg-[#B81D5B] hover:bg-[#981247] text-white text-xs font-bold uppercase tracking-wider rounded-xl flex items-center justify-center gap-1.5 border border-[#B81D5B] shadow-xl transition-all font-royal-title"
+            className="flex-1 py-2.5 px-3 bg-[#241A16]/92 hover:bg-[#9B332C] backdrop-blur-sm text-[#FAF5EE] text-[11px] font-bold uppercase tracking-widest rounded-xl flex items-center justify-center gap-1.5 border border-[#D4AF37]/40 shadow-lg transition-all font-royal-title"
           >
-            <FileText className="w-3.5 h-3.5 text-white" />
+            <FileText className="w-3.5 h-3.5" />
             <span>Instant Quote</span>
           </button>
         </div>
       </div>
 
       {/* Product Information */}
-      <div className="p-4 sm:p-5 flex flex-col flex-grow justify-between bg-[#FAF5EE] font-royal-body">
+      <div className="p-3 sm:p-5 flex flex-col flex-grow justify-between bg-[#FCF9F4] font-royal-body">
         <div>
-          <div className="flex items-center justify-between text-[10px] text-stone-500 font-bold uppercase tracking-wider mb-1.5 font-royal-title">
-            <span className="flex items-center gap-1 text-[#BE185D]">
-              <span className={`w-2 h-2 rounded-full ${
-                product.category === 'bags' ? 'bg-[#2563EB]' : product.category === 'women' ? 'bg-[#EC4899]' : 'bg-[#059669]'
-              }`}></span>
-              <span>{product.collection}</span>
-            </span>
-            <span className="text-stone-400 font-mono">SKU: {product.sku}</span>
+          <div className="flex items-center justify-between gap-2 text-[9px] sm:text-[10px] text-[#9B332C] font-semibold uppercase tracking-[0.12em] mb-1 font-royal-title">
+            <span className="truncate">{product.collection}</span>
+            <span className="hidden sm:inline text-stone-400 font-mono shrink-0">{product.sku}</span>
           </div>
 
-          <h3 className="font-royal-heading text-sm sm:text-base font-bold text-[#1A1817] group-hover:text-[#9B332C] transition-colors line-clamp-2 leading-snug mb-1.5">
+          <h3 className="font-playfair text-[13px] sm:text-[16px] font-bold text-[#241A16] group-hover:text-[#9B332C] transition-colors line-clamp-2 leading-snug mb-1.5 sm:mb-2">
             {product.name}
           </h3>
 
-          <p className="text-xs text-stone-600 line-clamp-2 mb-3 leading-relaxed font-royal-body">
+          <p className="hidden sm:block text-xs text-stone-600 line-clamp-2 mb-3 leading-relaxed">
             {product.description}
           </p>
 
-          <div className="text-[11px] text-[#241A16] bg-[#FAF0EB] border border-[#EACAC0] p-2 rounded-xl mb-3 flex items-center gap-1.5 font-medium">
+          <div className="hidden sm:flex text-[11px] text-[#241A16] bg-[#FAF0EB] border border-[#EACAC0]/80 px-2.5 py-2 rounded-xl mb-3 items-center gap-1.5 font-medium">
             <Layers className="w-3.5 h-3.5 text-[#9B332C] shrink-0" />
             <span className="line-clamp-1">{product.fabric}</span>
           </div>
 
           {product.images.length > 1 && (
-            <div className="flex items-center gap-1.5 mb-3 flex-wrap">
-              {product.images.slice(0, 5).map((img, idx) => (
+            <div className="flex items-center gap-1 sm:gap-1.5 mb-2.5 sm:mb-3 flex-wrap">
+              {product.images.slice(0, 4).map((img, idx) => (
                 <button
                   key={`${product.id}-sw-${idx}`}
                   type="button"
@@ -160,10 +139,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
                   }}
                   title={product.colors[idx] || `Print Variant ${idx + 1}`}
                   aria-label={`Select ${product.colors[idx] || `Print Variant ${idx + 1}`}`}
-                  className={`w-7 h-7 rounded-lg overflow-hidden border transition-all shrink-0 ${
+                  className={`w-5 h-5 sm:w-6 sm:h-6 rounded-full overflow-hidden border transition-all shrink-0 touch-manipulation ${
                     currentImgIndex === idx
-                      ? 'border-2 border-[#9B332C] scale-105 shadow-sm'
-                      : 'border-[#D4AF37]/40 opacity-80 hover:opacity-100'
+                      ? 'border-2 border-[#9B332C] scale-110 shadow-sm'
+                      : 'border-[#D4AF37]/45 opacity-80 hover:opacity-100'
                   }`}
                 >
                   <img
@@ -175,29 +154,28 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
                   />
                 </button>
               ))}
-              {product.images.length > 5 && (
-                <span className="text-[10px] font-bold text-[#9B332C] bg-[#FAF0EB] px-2 py-1 rounded-lg border border-[#EACAC0] font-royal-title">
-                  +{product.images.length - 5} prints
+              {product.images.length > 4 && (
+                <span className="text-[9.5px] sm:text-[10px] font-bold text-[#9B332C] px-1.5 py-0.5 rounded-full bg-[#FAF0EB] border border-[#EACAC0] font-royal-title">
+                  +{product.images.length - 4}
                 </span>
               )}
             </div>
           )}
         </div>
 
-        {/* WhatsApp Price Enquiry & RFQ Action Block */}
-        <div className="pt-2.5 border-t border-[#D4AF37]/30 mt-auto">
-          <div className="flex items-center justify-between mb-3">
-            <div className="flex items-center gap-1.5 text-[11px] text-emerald-700 font-bold font-royal-title">
-              <MessageCircle className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-              <span>Price on WhatsApp</span>
+        {/* Bottom Actions */}
+        <div className="pt-2 sm:pt-3 border-t border-[#D4AF37]/25 mt-auto">
+          <div className="hidden sm:flex items-center justify-between mb-3">
+            <div className="flex items-center gap-1.5 text-[11px] text-[#165B46] font-bold font-royal-title">
+              <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+              <span>Wholesale Price on WhatsApp</span>
             </div>
-
             <span className="text-[11px] text-stone-500 font-medium">
-              Lead: {product.wholesaleTiers[0]?.leadTimeWeeks || '2-3 wks'}
+              {product.wholesaleTiers[0]?.leadTimeWeeks || '2-3 wks'}
             </span>
           </div>
 
-          <div className="flex gap-2">
+          <div className="flex gap-1.5 sm:gap-2">
             <a
               href={buildWhatsAppPriceEnquiryUrl({
                 productName: product.name,
@@ -209,27 +187,28 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
               target="_blank"
               rel="noopener noreferrer"
               onClick={e => e.stopPropagation()}
-              className="flex-1 py-2.5 px-3 min-h-[42px] text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-sm font-royal-title touch-manipulation bg-emerald-600 hover:bg-emerald-700 text-white border border-emerald-600 hover:shadow-md"
+              className="flex-1 py-2 px-2 sm:py-2.5 sm:px-3 min-h-[38px] sm:min-h-[42px] text-[10px] sm:text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center justify-center gap-1 sm:gap-1.5 shadow-sm font-royal-title touch-manipulation bg-[#165B46] hover:bg-[#0F4232] text-[#FAF5EE]"
               title="Enquire Price on WhatsApp (+91 70143 05557)"
             >
-              <MessageCircle className="w-3.5 h-3.5 text-white shrink-0" />
-              <span>WhatsApp Price</span>
+              <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+              <span className="sm:hidden">Enquire</span>
+              <span className="hidden sm:inline">WhatsApp Price</span>
             </a>
 
             <button
               onClick={handleQuickAdd}
-              className={`min-h-[42px] py-2.5 px-3 text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center justify-center gap-1 shadow-sm font-royal-title touch-manipulation ${
-                isAdded 
-                  ? 'bg-emerald-700 text-white' 
-                  : 'bg-[#B81D5B] hover:bg-[#981247] text-white hover:opacity-95 border border-[#B81D5B] hover:shadow-md'
+              className={`min-h-[38px] min-w-[38px] sm:min-h-[42px] sm:min-w-[42px] px-2.5 rounded-xl transition-all flex items-center justify-center font-royal-title touch-manipulation ${
+                isAdded
+                  ? 'bg-[#165B46] text-white'
+                  : 'bg-[#FAF0EB] hover:bg-[#9B332C] text-[#9B332C] hover:text-white border border-[#9B332C]/35'
               }`}
               title={`Add ${product.moq} pcs to RFQ Basket`}
               aria-label={`Add ${product.name} to RFQ Basket`}
             >
               {isAdded ? (
-                <Check className="w-4 h-4 text-white" />
+                <Check className="w-4 h-4" />
               ) : (
-                <ShoppingBag className="w-4 h-4 text-white" />
+                <ShoppingBag className="w-4 h-4" />
               )}
             </button>
 
@@ -238,11 +217,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
                 e.stopPropagation();
                 handleCardClick();
               }}
-              className="min-w-[42px] min-h-[42px] p-2 border border-[#B81D5B]/35 rounded-xl hover:bg-[#FDF2F8] hover:border-[#B81D5B] text-[#B81D5B] transition-colors flex items-center justify-center touch-manipulation"
+              className="hidden sm:flex min-w-[42px] min-h-[42px] p-2 border border-[#D4AF37]/40 rounded-xl hover:bg-[#FAF0EB] hover:border-[#9B332C] text-[#241A16] hover:text-[#9B332C] transition-colors items-center justify-center touch-manipulation"
               title="View full technical specs"
               aria-label={`View specs for ${product.name}`}
             >
-              <ArrowUpRight className="w-4 h-4 text-[#B81D5B]" />
+              <ArrowUpRight className="w-4 h-4" />
             </button>
           </div>
         </div>
