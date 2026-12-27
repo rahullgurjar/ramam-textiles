@@ -317,8 +317,8 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
                         onClick={() => toggleProduct(product)}
                         className={`px-4 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
                           isSelected
-                            ? 'bg-[#B81D5B] text-white shadow-md ring-2 ring-[#B81D5B]/30'
-                            : 'bg-white border border-[#D4AF37]/40 text-[#241A16] hover:border-[#B81D5B]/60 hover:text-[#B81D5B] hover:bg-[#FAF5EE]'
+                            ? 'bg-[#9B332C] text-[#FAF5EE] shadow-md ring-2 ring-[#9B332C]/25'
+                            : 'bg-white border border-[#D4AF37]/40 text-[#241A16] hover:border-[#9B332C]/60 hover:text-[#9B332C] hover:bg-[#FAF5EE]'
                         }`}
                       >
                         <span className="font-bold flex items-center">{isSelected ? <Check className="w-3.5 h-3.5" /> : '+'}</span>

@@ -173,8 +173,8 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 </span>
               )}
               {product.isFeatured && (
-                <span className="bg-[#B81D5B] text-white text-[10px] font-royal-title font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 border border-[#F472B6]/40">
-                  <Sparkles className="w-3 h-3 text-white" />
+                <span className="bg-[#241A16]/90 backdrop-blur-md text-[#FAF5EE] text-[10px] font-royal-title font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 border border-[#D4AF37]/45">
+                  <Sparkles className="w-3 h-3 text-[#E5C058]" />
                   <span>Jaipur Signature</span>
                 </span>
               )}
@@ -255,7 +255,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
         {/* Right Column: Product Actions, B2B Volume Pricing & Controls */}
         <div className="lg:col-span-5 space-y-6">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FDF0F3] border border-[#F3CAD6] text-[#C8376B] text-[11px] font-royal-title uppercase tracking-widest font-bold mb-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FAF0EB] border border-[#EACAC0] text-[#9B332C] text-[11px] font-royal-title uppercase tracking-widest font-bold mb-2">
               <span>{product.collection}</span>
             </div>
             <h1 className="font-playfair text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1F1612] leading-tight">

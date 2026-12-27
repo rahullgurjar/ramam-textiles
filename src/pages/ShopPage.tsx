@@ -189,12 +189,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
               {CATEGORIES.map(cat => {
                 const count = PRODUCTS.filter(p => p.category === cat.id).length;
                 const isSelected = selectedCategory === cat.id;
-                const activeColor = 
-                  cat.id === 'bags' 
-                    ? 'bg-[#1D4ED8] text-white font-bold shadow-md'
-                    : cat.id === 'women'
-                    ? 'bg-[#DB2777] text-white font-bold shadow-md'
-                    : 'bg-[#0E7490] text-white font-bold shadow-md';
+                const activeColor = 'bg-[#9B332C] text-[#FAF5EE] font-bold shadow-md';
 
                 return (
                   <button
@@ -207,9 +202,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
                     }`}
                   >
                     <span className="flex items-center gap-2">
-                      <span className={`w-2 h-2 rounded-full ${
-                        cat.id === 'bags' ? 'bg-[#2563EB]' : cat.id === 'women' ? 'bg-[#EC4899]' : 'bg-[#06B6D4]'
-                      }`}></span>
+                      <span className={`w-2 h-2 rounded-full ${isSelected ? 'bg-[#E5C058]' : 'bg-[#9B332C]/60'}`}></span>
                       <span>{cat.name}</span>
                     </span>
                     <span className="text-[10px] font-mono opacity-80">{count}</span>
@@ -328,43 +321,38 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs text-stone-600 font-bold font-royal-title">Active Filters:</span>
               {selectedCategory !== 'all' && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#EFF6FF] text-[#1D4ED8] border border-[#93C5FD] rounded-full text-xs font-semibold shadow-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB]"></span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF0EB] text-[#9B332C] border border-[#EACAC0] rounded-full text-xs font-semibold shadow-sm">
                   Category: {CATEGORIES.find(c => c.id === selectedCategory)?.name || selectedCategory}
                   <X className="w-3.5 h-3.5 cursor-pointer hover:text-red-700 ml-0.5" onClick={() => setSelectedCategory('all')} />
                 </span>
               )}
               {selectedCollection !== 'all' && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FDF2F8] text-[#BE185D] border border-[#F472B6] rounded-full text-xs font-semibold shadow-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#EC4899]"></span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF0EB] text-[#9B332C] border border-[#EACAC0] rounded-full text-xs font-semibold shadow-sm">
                   Collection: {selectedCollection}
                   <X className="w-3.5 h-3.5 cursor-pointer hover:text-red-700 ml-0.5" onClick={() => setSelectedCollection('all')} />
                 </span>
               )}
               {selectedFabric !== 'all' && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#ECFDF5] text-[#047857] border border-[#A7F3D0] rounded-full text-xs font-semibold shadow-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]"></span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF0EB] text-[#241A16] border border-[#D4AF37]/45 rounded-full text-xs font-semibold shadow-sm">
                   Fabric: {selectedFabric}
                   <X className="w-3.5 h-3.5 cursor-pointer hover:text-red-700 ml-0.5" onClick={() => setSelectedFabric('all')} />
                 </span>
               )}
               {selectedTechnique !== 'all' && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FFFBEB] text-[#B45309] border border-[#FDE68A] rounded-full text-xs font-semibold shadow-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#F59E0B]"></span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF0EB] text-[#241A16] border border-[#D4AF37]/45 rounded-full text-xs font-semibold shadow-sm">
                   Technique: {selectedTechnique}
                   <X className="w-3.5 h-3.5 cursor-pointer hover:text-red-700 ml-0.5" onClick={() => setSelectedTechnique('all')} />
                 </span>
               )}
               {searchQuery.trim() && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#ECFEFF] text-[#0E7490] border border-[#67E8F9] rounded-full text-xs font-semibold shadow-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#06B6D4]"></span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF0EB] text-[#9B332C] border border-[#EACAC0] rounded-full text-xs font-semibold shadow-sm">
                   Query: "{searchQuery}"
                   <X className="w-3.5 h-3.5 cursor-pointer hover:text-red-700 ml-0.5" onClick={() => setSearchQuery('')} />
                 </span>
               )}
               <button
                 onClick={resetFilters}
-                className="text-xs text-[#BE185D] hover:underline font-bold ml-1 font-royal-title"
+                className="text-xs text-[#9B332C] hover:underline font-bold ml-1 font-royal-title"
               >
                 Clear All
               </button>
