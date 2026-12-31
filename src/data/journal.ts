@@ -2,6 +2,99 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "quilted-cotton-diaper-mom-bag-wholesale-features",
+    slug: "quilted-cotton-diaper-mom-bag-wholesale-features",
+    title: "What Features Do Parents Expect in Quilted Cotton Diaper & Mom Bags?",
+    category: "B2B Sourcing",
+    readTime: "7 min read",
+    publishedDate: "December 31, 2026",
+    excerpt: "Design boutique-ready quilted cotton mom and diaper bags: insulated bottle sleeves, wipeable inner linings, stroller straps, and soft 60s cotton.",
+    coverImage: "/products/catalog/mom-bag/v01.jpg",
+    author: {
+      name: "Atelier Product Engineering Desk",
+      role: "Senior Luggage Pattern Designer at Ramam Textiles",
+      bio: "Developing functional heirloom baby, maternity, and travel carryalls crafted from breathable AZO-free Jaipur cotton."
+    },
+    contentSections: [
+      {
+            heading: "Why Boutique Parents Trade Plastic Nappy Totes for Quilted Cotton",
+            subheading: "Skin-Safe Breathable Fabrics Meets Multi-Pocket Structure",
+            body: "Modern maternity shoppers increasingly reject stiff PVC and glossy synthetic diaper backpacks.\n\nThey look for soft, washable pure cotton totes that double effortlessly as weekend carry-ons long after the toddler years."
+      },
+      {
+            heading: "1. Five Non-Negotiable Interior Construction Details",
+            subheading: "Turning Traditional Block Prints Into Functional Maternity Gear",
+            body: "A pretty outer Sanganeri floral print gets clicks, yet thoughtful interior architecture drives five-star reviews and wholesale reorders.\n\nOur Jaipur stitching floor builds practical compartments straight into 100% cotton shells.",
+            bullets: [
+                  "Two deep elasticized side pockets tailored cleanly for upright feeding bottles and thermoses",
+                  "Water-resistant inner lining so spilled lotion or damp bibs wipe dry cleanly in seconds",
+                  "Wide dual shoulder straps padded with thick cotton wadding for heavy stroller hanging",
+                  "Smooth brass dual-pull zippers operable easily with one free hand while carrying an infant"
+            ]
+      },
+      {
+            heading: "2. Why Pure Combed Batting Beats Rigid Chemical Foam",
+            subheading: "Gentle Cushioning Safe Around Sensitive Infant Skin",
+            body: "Cheap commercial factory bags rely on crumbly polyurethane foam sheets laminated with synthetic glue.\n\nPure carded cotton batting holds structured loft safely without harsh off-gassing and handles gentle washing cleanly."
+      },
+      {
+            quote: "Parents carry their diaper tote every single day for three years; stitched bar-tack seams at strap anchors decide whether your brand earns word-of-mouth referrals.",
+            body: "Pair quilted mom bags with matching bottle covers and wet pouches for high-value curated nursery gift bundles."
+      }
+],
+    tags: ["Quilted Mom Bag","Cotton Diaper Bag Wholesale","Baby Boutique Sourcing","Jaipur Quilted Totes"],
+    table: {
+      caption: "Boutique Mom Bag Component Checklist for Wholesale Buyers",
+      headers: [
+            "Feature Zone",
+            "Budget Mass Import",
+            "Ramam Atelier Construction"
+      ],
+      rows: [
+            [
+                  "Outer Shell",
+                  "Synthetic polyester weave",
+                  "100% Combed 60s Hand Block Cotton"
+            ],
+            [
+                  "Inner Cushioning",
+                  "Chemical polyurethane sponge",
+                  "Carded Pure Cotton Batting (220+ GSM)"
+            ],
+            [
+                  "Interior Finish",
+                  "Raw unlined seams",
+                  "Bound wipe-clean lining + twin bottle slots"
+            ],
+            [
+                  "Strap Anchors",
+                  "Single line lockstitch",
+                  "Box-stitched cross reinforcement + brass hardware"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Can your Jaipur workshop add matching quilted changing mats or stroller loops?",
+            answer: "Yes. On OEM and private-label runs starting from 25–50 units, we add detachable stroller D-rings, zip pouches, or coordinating quilted changing mats."
+      },
+      {
+            question: "Are the block print dyes baby-safe and non-toxic?",
+            answer: "All Ramam Textiles prints use certified AZO-free reactive and pigment dyes or natural botanical vats free from heavy metals."
+      },
+      {
+            question: "Which prints sell fastest for nursery and baby boutiques?",
+            answer: "Soft Sanganeri florals, gentle sage botanicals, cheerful yellow marigold motifs, and muted indigo checks perform best year-round."
+      }
+],
+    leadCta: {
+      title: "Develop Custom Quilted Mom & Baby Totes With Jaipur Artisans",
+      description: "Order low-MOQ boutique pilot runs or custom-sized maternity carryalls with your woven brand label.",
+      primaryBtnText: "Contact Atelier / Request Samples →",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "44-inch-vs-58-inch-cotton-fabric-width-costing",
     slug: "44-inch-vs-58-inch-cotton-fabric-width-costing",
     title: "44-Inch vs 58-Inch Fabric Width: How Bolt Width Changes Apparel Costing",
