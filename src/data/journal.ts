@@ -2,6 +2,94 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "quilted-toiletry-vanity-pouch-water-resistant-lining",
+    slug: "quilted-toiletry-vanity-pouch-water-resistant-lining",
+    title: "Inside vs Outside: Why Wipeable Linings Double Retail Sell-Through on Vanity Pouches",
+    category: "Quality Control",
+    readTime: "6 min read",
+    publishedDate: "December 31, 2026",
+    excerpt: "Prevent serum spills from ruining delicate hand-block exteriors: compare cotton vs water-resistant coated linings for wholesale cosmetic kits.",
+    coverImage: "/products/catalog/toiletry-pouch/v02.jpg",
+    author: {
+      name: "Quality & Merchandising Desk",
+      role: "Export QA Lead at Ramam Textiles",
+      bio: "Auditing interior seam binding, leak resistance, and cosmetic retail durability across thousands of export pouches."
+    },
+    contentSections: [
+      {
+            heading: "The #1 Customer Complaint on Artisan Fabric Makeup Bags",
+            subheading: "Why Uncoated Cotton Linings Stain on the Very First Trip",
+            body: "Hand block printed cotton looks irresistible on boutique display tables.\n\nHowever, if sunscreen or foundation leaks inside an unlined cotton pouch, dark oily stains bleed straight through the exterior print."
+      },
+      {
+            heading: "1. Comparing Interior Lining Options for Cosmetic Organizers",
+            subheading: "Balancing Liquid Protection With Flexible Quilted Softness",
+            body: "Choosing the right interior membrane depends on whether buyers store dry brushes or full liquid skincare bottles.",
+            bullets: [
+                  "Water-resistant coated poly-taffeta wipes spotless in seconds after liquid spills",
+                  "Plastic-free laminated cotton keeps an organic story while shielding outer botanicals",
+                  "Clean bias-tape bound seams prevent loose threads from catching on open lipsticks",
+                  "Base gussets keep tall cleanser bottles upright without tipping over"
+            ]
+      },
+      {
+            heading: "2. Why Gusset Proportions & Wide Zip Openings Matter Equally",
+            subheading: "Turning Single Pouches Into 3-Piece Gift Suites",
+            body: "Shoppers hate rummaging blindly inside narrow pencil-style makeup tubes.\n\nDeep boxed gussets paired with low-drop wrap zippers expose the full kit at one glance."
+      },
+      {
+            quote: "Beauty buyers fall in love with Sanganeri prints on the outside, yet they recommend your brand because the inside wipes clean after a leaky flight.",
+            body: "Inspect swatch cuts with our team before locking your next vanity pouch assortment."
+      }
+],
+    tags: ["Toiletry Pouch Wholesale","Waterproof Cosmetic Bag","Vanity Set Manufacturer","Jaipur Pouches"],
+    table: {
+      caption: "Cosmetic Pouch Lining Performance Comparison",
+      headers: [
+            "Interior Option",
+            "Liquid Spill Resistance",
+            "Best SKU Application"
+      ],
+      rows: [
+            [
+                  "Uncoated Cambric",
+                  "Low (absorbs oils quickly)",
+                  "Dry jewellery, knitwear & dry gift sleeves"
+            ],
+            [
+                  "Water-Resistant Wipeable Lining",
+                  "High (wipes dry cleanly)",
+                  "Vanity boxes, toiletry kits & shampoo caddies"
+            ],
+            [
+                  "Elastic Loop + Wipe Lining",
+                  "High + compartmentalized",
+                  "Skincare jars, hair stylers & grooming kits"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Does water-resistant lining make quilted cotton bags stiff?",
+            answer: "No. We pair lightweight supple inner linings with soft cotton batting so the pouch keeps an upright boxed drape without crinkling noisily."
+      },
+      {
+            question: "Can we choose matching printed cotton bias binding inside?",
+            answer: "Yes. Coordinating interior seam binding elevates unboxing presentation significantly for luxury skincare and cosmetic brands."
+      },
+      {
+            question: "What is your MOQ for lined 3-piece cosmetic pouch sets?",
+            answer: "Ready atelier silhouettes start at just 20–25 pieces or sets per colorway."
+      }
+],
+    leadCta: {
+      title: "Order Sample Lined Vanity & Toiletry Kits Direct From Jaipur",
+      description: "Test our wipeable interior finishes, brass zippers, and vibrant block prints firsthand with low wholesale minimums.",
+      primaryBtnText: "Request Vanity Swatch Kit →",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "quilted-cotton-diaper-mom-bag-wholesale-features",
     slug: "quilted-cotton-diaper-mom-bag-wholesale-features",
     title: "What Features Do Parents Expect in Quilted Cotton Diaper & Mom Bags?",
