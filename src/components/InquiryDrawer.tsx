@@ -232,7 +232,7 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                   Your Wholesale Basket is Empty
                 </h4>
                 <p className="text-xs text-stone-600 max-w-xs mx-auto font-light">
-                  Browse our apparel collections, quilted bags, and fabrics by meter to add items to your official quotation inquiry.
+                  Browse our quilted bags, vanity pouches, and home textiles to add items to your wholesale quotation inquiry.
                 </p>
                 <div className="pt-2 flex justify-center gap-3">
                   <button
@@ -335,7 +335,7 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                           </div>
 
                           <span className="text-[10px] text-[#9B332C] font-bold bg-[#F7ECE5] border border-[#9B332C]/30 px-2.5 py-0.5 rounded-full font-royal-title">
-                            MOQ {item.product.moq}
+                            Catalogue MOQ
                           </span>
                         </div>
                       </div>

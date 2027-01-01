@@ -229,7 +229,7 @@ export const SearchModal: React.FC<{ onNavigate: (path: string) => void }> = ({ 
                       <div>
                         <div className="flex items-center justify-between text-[10px] text-[#9B332C] font-bold uppercase font-royal-title">
                           <span>{product.category}</span>
-                          <span className="bg-[#FAF0EB] border border-[#EACAC0] px-1.5 py-0.5 rounded-full text-[#9B332C]">MOQ {product.moq}</span>
+                          <span className="bg-[#FAF0EB] border border-[#EACAC0] px-1.5 py-0.5 rounded-full text-[#9B332C]">Catalogue MOQ</span>
                         </div>
                         <h5 className="font-playfair text-xs font-bold text-[#241A16] group-hover:text-[#9B332C] transition-colors line-clamp-1 mt-0.5">
                           {product.name}

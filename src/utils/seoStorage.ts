@@ -159,12 +159,12 @@ function buildFactoryPages(): PageSEOData[] {
 
   // 1. Core Pages
   const coreMap: Array<{ path: string; name: string; type: PageType; key: string; focus: string; h1: string }> = [
-    { path: '/', name: 'Home Atelier', type: 'home', key: 'home', focus: 'Jaipur luxury textiles wholesale manufacturer', h1: 'Authentic Jaipur Artisan Textiles & Wholesale Manufacturing' },
-    { path: '/shop', name: 'Wholesale Catalog', type: 'shop', key: 'shop', focus: 'wholesale hand block print bags fabrics', h1: 'Wholesale Catalog & Ready-To-Order SKUs' },
-    { path: '/collections', name: 'Curated Sets & Heritage Editions', type: 'collection', key: 'collections', focus: 'artisan cotton bags vanity trios sets', h1: 'Curated Heritage Collections & Coordinated Sets' },
-    { path: '/custom-manufacturing', name: 'Custom Manufacturing & Private Label', type: 'custom', key: 'customManufacturing', focus: 'custom garment manufacturing Jaipur private label', h1: 'Bespoke Garment Manufacturing & Private Label OEM' },
-    { path: '/bulk-enquiry', name: 'Bulk Order & Wholesale Quotation', type: 'wholesale', key: 'bulkEnquiry', focus: 'bulk order quotation textile export India', h1: 'Request Wholesale Price Sheet & Bulk Quotation' },
-    { path: '/wholesale', name: 'Wholesale Buyer Portal', type: 'wholesale', key: 'wholesale', focus: 'Jaipur block print wholesale supplier low MOQ', h1: 'Wholesale Buyer Terms, FOB Pricing & Catalog' },
+    { path: '/', name: 'Home Atelier', type: 'home', key: 'home', focus: 'Wholesale Hand Block Print Quilted Bags Manufacturer in Jaipur', h1: 'Wholesale Hand Block Print Quilted Bags, Made in Jaipur' },
+    { path: '/shop', name: 'Wholesale Catalog', type: 'shop', key: 'shop', focus: 'wholesale hand block print bags pouches home textiles', h1: 'Wholesale Catalog & Ready-To-Order SKUs' },
+    { path: '/collections', name: 'Curated Sets & Heritage Editions', type: 'collection', key: 'collections', focus: 'artisan cotton bags vanity trios home textiles', h1: 'Curated Heritage Collections & Coordinated Sets' },
+    { path: '/custom-manufacturing', name: 'Custom Manufacturing & Private Label', type: 'custom', key: 'customManufacturing', focus: 'custom quilted bag manufacturing Jaipur private label', h1: 'Custom Hand Block Quilted Bags, Pouches & Home Textiles in Jaipur' },
+    { path: '/bulk-enquiry', name: 'Bulk Order & Wholesale Quotation', type: 'wholesale', key: 'bulkEnquiry', focus: 'bulk order quotation quilted bags pouches Jaipur', h1: 'Request Wholesale Price Sheet & Bulk Quotation' },
+    { path: '/wholesale', name: 'Wholesale Buyer Portal', type: 'wholesale', key: 'wholesale', focus: 'Wholesale Block Print Bags Pouches Jaipur Manufacturer', h1: 'Wholesale Hand Block Print Bags, Direct from Jaipur Manufacturer' },
     { path: '/craftsmanship', name: 'Heritage Handblock Craftsmanship', type: 'static', key: 'craftsmanship', focus: 'Bagru Dabu indigo hand block printing process', h1: 'The 400-Year Heritage of Jaipur Hand Block Printing' },
     { path: '/about', name: 'About Ramam Textiles Atelier', type: 'static', key: 'about', focus: 'Ramam Textiles Jaipur artisan workshop', h1: 'Master Printers & Heritage Craftsmen of Jaipur' },
     { path: '/lookbook', name: 'Editorial Lookbook', type: 'static', key: 'lookbook', focus: 'quilted cotton bags lookbook catalog styling', h1: 'Editorial Lookbook: High-Fashion Artisan Duffles' },
@@ -197,7 +197,7 @@ function buildFactoryPages(): PageSEOData[] {
       isFollowable: true,
       h1: item.h1,
       h2s: ['Heritage Hand Block Artistry', 'Export Grade Technical Standards', 'Direct Atelier Wholesale Inquiries'],
-      h3s: ['Organic Cotton Batting', 'Natural Indigo & Botanical Dyes', 'Low MOQ Custom Runs'],
+      h3s: ['Pure Cotton Quilting', 'Natural Indigo & Botanical Dyes', 'Private Label Packaging'],
       images: [
         {
           src: '/products/duffle-kantha-patchwork.jpg',
@@ -411,7 +411,7 @@ function buildFactoryPages(): PageSEOData[] {
       isFollowable: true,
       h1: p.name,
       h2s: ['Fabric & Craftsmanship Specifications', 'Volume Wholesale Pricing Tiers', 'Custom Brand Tagging'],
-      h3s: ['Pure Cambric Cotton 60s', 'Shock-Absorbing Batting', 'Azo-Free Botanical Dye'],
+      h3s: ['Pure Cambric Cotton 60s', 'Shock-Absorbing Batting', 'Natural Botanical Dye'],
       images: (p.images || ['/logo.png']).map((img, idx) => ({
         src: img,
         filename: img.split('/').pop() || `product-${idx}.jpg`,

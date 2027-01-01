@@ -31,37 +31,14 @@ function escapeXml(unsafe) {
   });
 }
 
-function clampTitle(rawTitle, siteSuffix = ' | Ramam Textiles') {
-  if (!rawTitle) return 'Ramam Textiles | Luxury Indian Textiles Jaipur';
-  let clean = String(rawTitle)
-    .trim()
-    .replace(/^Ramam Textiles\s*(\||\•|—|-)\s*/i, '')
-    .replace(/\s*(\||\•)\s*Ramam Textiles.*$/i, '')
-    .trim();
-
-  if (!clean) clean = 'Jaipur Handcrafted Textiles';
-  let result = clean + siteSuffix;
-
-  if (result.length > 60) {
-    const maxClean = Math.max(18, 60 - siteSuffix.length - 1);
-    let cut = clean.substring(0, maxClean);
-    const lastSpace = cut.lastIndexOf(' ');
-    if (lastSpace > 14) {
-      cut = cut.substring(0, lastSpace);
-    }
-    clean = cut.replace(/[,:;—\-\s]+$/, '') + '…';
-    result = clean + siteSuffix;
-  }
-  return result;
+function formatTitle(rawTitle) {
+  if (!rawTitle) return 'Wholesale Hand Block Print Quilted Bags Manufacturer in Jaipur | Ramam Textiles';
+  return String(rawTitle).trim();
 }
 
-function clampDescription(rawDesc) {
-  if (!rawDesc) return 'Authentic Jaipur luxury hand block prints, artisan apparel, quilted bags, and custom textiles direct from Rajasthan.';
-  const d = String(rawDesc).trim();
-  if (d.length <= 155) return d;
-  const trimmed = d.substring(0, 151);
-  const lastSpace = trimmed.lastIndexOf(' ');
-  return (lastSpace > 110 ? trimmed.substring(0, lastSpace) : trimmed).trim() + '...';
+function formatDescription(rawDesc) {
+  if (!rawDesc) return 'Ramam Textiles, Jaipur — manufacturer of hand block print quilted bags, pouches and home textiles. Private label available, export to all countries. Ask for our wholesale catalogue.';
+  return String(rawDesc).trim();
 }
 
 function toAbsoluteUrl(imgPath) {
@@ -81,142 +58,137 @@ async function loadTsModule(relPath) {
 
 const { CATEGORIES = [], PRODUCTS = [] } = await loadTsModule('src/data/products.ts');
 const { JOURNAL_ARTICLES = [] } = await loadTsModule('src/data/journal.ts');
-let allKeywordsMap = {};
-try {
-  const kwMod = await loadTsModule('src/data/allClusterKeywords.ts');
-  allKeywordsMap = kwMod.ALL_CLUSTER_KEYWORDS || {};
-} catch (e) {
-  console.warn('Could not load allClusterKeywords in generate-spa-routes:', e.message);
-}
 
 // Core Static Page Definitions
 const CORE_PAGE_SEO = {
   '/': {
-    title: 'Ramam Textiles | Luxury Indian Textiles & Apparel Jaipur',
-    description: 'Ramam Textiles in Jaipur crafts luxury hand block prints, artisan apparel, quilted bags, and custom textiles for global fashion brands.',
-    h1: 'Ramam Textiles — Luxury Indian Hand Block Prints & Artisan Apparel Manufacturer Jaipur',
-    snippet: 'Discover authentic Jaipur hand block prints, artisan apparel, quilted cotton duffle bags, and custom manufacturing direct from our Rajasthan atelier.'
+    title: 'Wholesale Hand Block Print Quilted Bags Manufacturer in Jaipur | Ramam Textiles',
+    description: 'Ramam Textiles, Jaipur — manufacturer of hand block print quilted bags, pouches and home textiles. Private label available, export to all countries. Ask for our wholesale catalogue.',
+    h1: 'Wholesale Hand Block Print Quilted Bags, Made in Jaipur',
+    snippet: 'Ramam Textiles manufactures hand block print quilted bags, pouches and home textiles in Jaipur with private label options and export to all countries.'
   },
   '/shop': {
-    title: 'Wholesale Catalog & Ready-To-Order SKUs | Ramam Textiles',
-    description: 'Explore artisan quilted travel duffles, vanity pouches, laptop sleeves, and pure cotton fabrics. Low MOQ wholesale orders direct from Jaipur craftsmen.',
-    h1: 'Jaipur Handcrafted Wholesale Catalog & Collections',
-    snippet: 'Order direct from our artisan workshop with low minimum order quantities (MOQ 20–25 units), worldwide express air cargo, and custom private-label branding.'
+    title: 'Wholesale Hand Block Print Bags, Pouches & Home Textiles Catalog | Ramam Textiles',
+    description: 'Explore hand block print quilted tote bags, sling bags, vanity pouches, and home textiles. MOQ differs per product in our wholesale catalogue — direct from Jaipur manufacturer.',
+    h1: 'Handcrafted Textile Catalog — Bags, Pouches & Home Textiles',
+    snippet: 'Explore quilted tote bags, sling bags, pouches, and home textiles in our 27-product wholesale catalogue. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.'
   },
   '/collections': {
-    title: 'Curated Sets & Heritage Editions | Ramam Textiles',
-    description: 'Discover coordinated sets including quilted weekender bags, nesting cosmetic vanity trios, and artisan organizers block-printed with heritage Bagru and Sanganeri motifs.',
-    h1: 'Curated Artisan Sets & Heritage Textile Editions',
-    snippet: 'Coordinated lifestyle bags, cosmetic vanity organizers, and tech sleeves handcrafted using traditional Bagru mud-resist Dabu dyeing and Sanganer block prints.'
+    title: 'Wholesale Hand Block Print Collections — Jaipur Manufacturer | Ramam Textiles',
+    description: 'Wholesale hand block print quilted bags, pouches, and home textiles from our Jaipur manufacturer studio for boutiques, resellers, and private label brands worldwide.',
+    h1: 'Wholesale Hand Block Print Collections',
+    snippet: 'Coordinated quilted bags, vanity pouches, and home textiles handcrafted in Jaipur for boutiques, resellers, and private label brands.'
   },
   '/custom-manufacturing': {
-    title: 'Custom Garment Manufacturing & OEM | Ramam Textiles',
-    description: 'Bespoke apparel production, custom wooden block carving, botanical dyeing, and private label packaging from our Jaipur atelier. Flexible minimums and global shipping.',
-    h1: 'Custom Manufacturing & Private Label Atelier Jaipur',
-    snippet: 'Full end-to-end manufacturing for global retail boutiques, fashion designers, and hospitality brands: custom woodblock carving, lab-dip color matching, and custom woven tags.'
+    title: 'Custom Private Label Quilted Bags & Pouches Manufacturer Jaipur | Ramam Textiles',
+    description: 'Custom hand block print quilted bags, pouches, and home textiles manufacturing with custom wooden block carving, own logo tags, and private label packaging in Jaipur.',
+    h1: 'Custom Hand Block Quilted Bags, Pouches & Home Textiles in Jaipur',
+    snippet: 'Custom quilted tote bags, pouches, and home textiles with your own design, custom wooden block carving, and private label tags.'
   },
   '/bulk-enquiry': {
-    title: 'Bulk Order & Wholesale Quote | Ramam Textiles',
-    description: 'Submit wholesale inquiries for custom printing, apparel, and quilted bags with low MOQs and worldwide air dispatch from Jaipur.',
-    h1: 'Request Wholesale Price Sheet & Bulk Order Quotation',
-    snippet: 'Connect with our Jaipur export coordinators for tiered wholesale pricing, proto-sample strike-offs, and custom manufacturing tech packs.'
+    title: 'Bulk Order & Wholesale Quotation Request | Ramam Textiles',
+    description: 'Submit wholesale requirements for bulk hand block print quilted bags, pouches, and home textiles. MOQ differs per product — request catalogue and quote from Jaipur.',
+    h1: 'Request Wholesale Catalogue & Bulk Order Quotation',
+    snippet: 'Submit your bulk order inquiry for hand block print quilted bags, pouches, and home textiles. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.'
   },
   '/wholesale': {
-    title: 'Wholesale Buyer Portal & Terms | Ramam Textiles',
-    description: 'Access manufacturer FOB pricing, tiered volume discounts, fabric specifications, and custom branding services for retail boutiques and lifestyle brands.',
-    h1: 'Direct Manufacturer Wholesale Terms & B2B Purchasing',
-    snippet: 'Competitive FOB pricing, volume tier discounts, strict international export quality inspection, and air courier dispatch to USA, UK, Europe, Australia, and UAE.'
+    title: 'Wholesale Block Print Bags & Pouches — Bulk Order, Private Label | Ramam Textiles Jaipur',
+    description: 'Wholesale hand block print quilted bags and pouches direct from Jaipur manufacturer for boutiques, resellers and brands. MOQ differs per product, private label available.',
+    h1: 'Wholesale Hand Block Print Bags, Direct from Jaipur Manufacturer',
+    snippet: 'Ramam Textiles manufactures hand block print quilted bags, pouches and home textiles in Jaipur. Boutiques, resellers and brands can order in bulk at manufacturer pricing — no middleman.',
+    isWholesalePage: true
   },
   '/craftsmanship': {
-    title: 'Bagru & Sanganer Handblock Heritage | Ramam Textiles',
-    description: 'Explore the 400-year-old artisanal process of hand block carving, botanical mud-resist Dabu dyeing, pure river washing, and traditional sun curing in Rajasthan.',
+    title: 'Bagru & Sanganer Hand Block Printing Heritage | Ramam Textiles',
+    description: 'Explore the 400-year-old artisanal process of hand block carving, botanical mud-resist Dabu dyeing, river washing, and sun curing for quilted bags and home textiles in Jaipur.',
     h1: 'The Living Heritage of Hand Block Printing in Rajasthan',
     snippet: 'Preserving four centuries of artisanal technique: hand-carved teak woodblocks, natural botanical pigments, fermented indigo vats, and sun-cured pure Indian cotton.'
   },
   '/lookbook': {
-    title: 'Editorial Lookbook & Lifestyle Catalog | Ramam Textiles',
-    description: 'High-fashion editorial showcase of handcrafted quilted cotton duffles, tote bags, and vanity pouches styled in Jaipur palatial architecture.',
-    h1: 'Editorial Lifestyle Lookbook — Jaipur Royal Palaces',
-    snippet: 'Visual style gallery showcasing our handcrafted quilted travel luggage, vanity cases, and resort lifestyle accessories in heritage Rajasthani architectural settings.'
+    title: 'Editorial Lookbook — Quilted Bags, Pouches & Home Textiles | Ramam Textiles',
+    description: 'Visual lookbook of handcrafted quilted cotton tote bags, sling bags, vanity pouches, and home textiles styled in Jaipur.',
+    h1: 'Editorial Lifestyle Lookbook — Jaipur Hand Block Prints',
+    snippet: 'Visual gallery showcasing handcrafted quilted tote bags, sling bags, vanity pouches, and home textiles crafted in Jaipur.'
   },
   '/blog': {
-    title: 'Jaipur Artisan Textile Blog & Guides | Ramam Textiles',
-    description: 'Expert technical guides on authentic Jaipur hand block printing, Bagru Dabu indigo dyeing, pure mulmul cotton sourcing, and private label apparel manufacturing.',
+    title: 'Jaipur Artisan Textile Blog & Sourcing Guides | Ramam Textiles',
+    description: 'Expert technical guides on Jaipur hand block printing, Bagru Dabu indigo dyeing, pure cotton quilting, and wholesale sourcing for boutiques and brands.',
     h1: 'Jaipur Artisan Textile Blog & Technical Sourcing Guides',
-    snippet: 'Comprehensive chronicles, natural dye chemistry, block vs screen print verification, and low-MOQ export guides for fashion founders.'
+    snippet: 'Guides on natural indigo dyeing, wooden block printing, cotton quilting, and wholesale sourcing from Jaipur.'
   },
   '/blogs': {
-    title: 'Jaipur Artisan Textile Blog & Guides | Ramam Textiles',
-    description: 'Expert technical guides on authentic Jaipur hand block printing, Bagru Dabu indigo dyeing, pure mulmul cotton sourcing, and private label apparel manufacturing.',
+    title: 'Jaipur Artisan Textile Blog Archive | Ramam Textiles',
+    description: 'Archive index of Ramam Textiles Jaipur technical guides on hand block printing, Bagru Dabu indigo dyeing, quilted bags, and wholesale sourcing.',
     h1: 'Jaipur Artisan Textile Blog & Technical Sourcing Guides',
-    snippet: 'Comprehensive chronicles, natural dye chemistry, block vs screen print verification, and low-MOQ export guides for fashion founders.',
+    snippet: 'Archive of Jaipur hand block printing guides and sourcing chronicles.',
     canonicalRoute: '/blog',
     robots: 'noindex, follow'
   },
   '/journal': {
-    title: 'Jaipur Artisan Textile Blog & Guides | Ramam Textiles',
-    description: 'Practical guides and deep dives on sourcing pure Indian cotton, discerning authentic woodblock prints, caring for botanical dyes, and private label best practices.',
+    title: 'Artisan Textile Sourcing Journal | Ramam Textiles',
+    description: 'Practical guides and deep dives on sourcing pure Indian cotton, discerning authentic woodblock prints, caring for botanical dyes, and private label wholesale ordering.',
     h1: 'Artisan Textile Insights & Global Sourcing Guides',
-    snippet: 'Technical articles on pure 60x60 cotton mulmul, natural indigo vat chemistry, ethical textile manufacturing, and private-label brand development.',
+    snippet: 'Technical articles on pure Indian cotton, natural indigo vat chemistry, and wholesale textile sourcing from Jaipur.',
     canonicalRoute: '/blog',
     robots: 'noindex, follow'
   },
   '/about': {
-    title: 'About Ramam Textiles | Jaipur Atelier | Ramam Textiles',
-    description: 'Meet the heritage craftsmen and master printers behind Ramam Textiles. Preserving traditional Indian textile arts while meeting rigorous international export standards.',
-    h1: 'Preserving Heritage Craftsmanship in the Pink City',
-    snippet: 'Founded in Jaipur, Rajasthan, Ramam Textiles bridges centuries-old Indian artisan heritage with rigorous modern commercial quality standards for discerning global clients.'
+    title: 'About Ramam Textiles | Hand Block Print Manufacturer in Jaipur',
+    description: 'Meet the Jaipur artisans and block printers behind Ramam Textiles, manufacturing hand block print quilted bags, pouches, and home textiles for global boutiques.',
+    h1: 'Preserving Hand Block Craftsmanship in Jaipur',
+    snippet: 'Ramam Textiles manufactures hand block print quilted bags, pouches, and home textiles in Jaipur, Rajasthan.'
   },
   '/contact': {
-    title: 'Contact Jaipur Atelier & Workshop | Ramam Textiles',
-    description: 'Direct communication desk for international buyers, retail store owners, and custom manufacturing inquiries. Visit our Jaipur workshop or schedule a video call.',
-    h1: 'Contact Our Jaipur Atelier & Export Desk',
-    snippet: 'Connect directly with our production coordinators for wholesale swatch requests, custom block printing inquiries, factory visits, or private-label quotes.'
+    title: 'Contact Jaipur Manufacturer — WhatsApp & Wholesale Desk | Ramam Textiles',
+    description: 'Contact Ramam Textiles in Jaipur, Rajasthan for wholesale quilted bags, pouches, and home textiles. Reach us on WhatsApp +91 70143 05557 or ramamtextiles@gmail.com.',
+    h1: 'Contact Our Jaipur Manufacturing Desk',
+    snippet: 'WhatsApp: +91 70143 05557 | Email: ramamtextiles@gmail.com | Hours: Mon-Sat 9 AM-7 PM | Location: Jaipur, Rajasthan.',
+    isContactPage: true
   },
   '/faq': {
-    title: 'Frequently Asked Questions & Buyer Guide | Ramam Textiles',
-    description: 'Clear answers on minimum order quantities, physical swatch sampling, payment terms, international air cargo transit times, and custom brand labeling.',
-    h1: 'Frequently Asked Questions & International Buyer Guide',
-    snippet: 'Clear technical guidance on order minimums (MOQ), international delivery transit times (3-7 days via DHL/FedEx Express), sampling protocols, and payment terms.'
+    title: 'Wholesale FAQ & Buyer Guide — MOQ, Catalogue & Export | Ramam Textiles',
+    description: 'Answers on product-wise catalogue MOQ, custom designs, private label tags, payment terms, and worldwide shipping from our Jaipur workshop.',
+    h1: 'Frequently Asked Questions & Buyer Guide',
+    snippet: 'Answers on MOQ, wholesale catalogue prices, custom designs, payment terms, and international export from Jaipur.'
   },
   '/track': {
-    title: 'Track Consignment & Dispatch | Ramam Textiles',
-    description: 'Real-time production and international courier tracking for wholesale textile consignments and custom manufacturing orders dispatched from Jaipur.',
-    h1: 'Track Consignment & International Air Freight Dispatch',
-    snippet: 'Real-time tracking for wholesale orders, fabric consignments, and custom manufacturing dispatches shipped via international express cargo.',
+    title: 'Track Wholesale Consignment & Dispatch | Ramam Textiles',
+    description: 'Production and courier dispatch tracking for wholesale quilted bags, pouches, and home textiles shipped from Jaipur.',
+    h1: 'Track Consignment & International Dispatch',
+    snippet: 'Real-time tracking for wholesale orders and custom manufacturing dispatches shipped from Jaipur.',
     robots: 'noindex, nofollow'
   },
   '/track-order': {
-    title: 'Track Consignment & Dispatch | Ramam Textiles',
-    description: 'Real-time production and international courier tracking for wholesale textile consignments and custom manufacturing orders dispatched from Jaipur.',
-    h1: 'Track Consignment & International Air Freight Dispatch',
-    snippet: 'Real-time tracking for wholesale orders, fabric consignments, and custom manufacturing dispatches shipped via international express cargo.',
+    title: 'Track Order & Consignment Status | Ramam Textiles',
+    description: 'Order status and dispatch tracking portal for Ramam Textiles wholesale consignments shipped from Jaipur.',
+    h1: 'Track Consignment & International Dispatch',
+    snippet: 'Track wholesale consignments and export air courier dispatches from Jaipur.',
     canonicalRoute: '/track',
     robots: 'noindex, nofollow'
   },
   '/shipping-returns': {
     title: 'Worldwide Shipping & Returns Policy | Ramam Textiles',
-    description: 'International export shipping timelines, customs duties, insured air freight, and quality inspection policy.',
+    description: 'International export shipping timelines, customs clearance, air freight dispatch, and wholesale quality inspection policy for Ramam Textiles.',
     h1: 'International Air Freight, Customs & Export Assurance',
-    snippet: 'Comprehensive shipping guidelines: insured international air cargo, customs clearance documentation, quality inspection approvals, and buyer protection.'
+    snippet: 'Worldwide courier delivery, export documentation, quality inspection approvals, and buyer protection.'
   },
   '/privacy-policy': {
     title: 'Privacy Policy | Ramam Textiles',
-    description: 'Privacy policy and client data protection standards at Ramam Textiles Jaipur.',
+    description: 'Privacy policy and client design confidentiality safeguards at Ramam Textiles Jaipur.',
     h1: 'Privacy Policy & Buyer Data Protection',
-    snippet: 'Our commitment to confidential client designs, proprietary block print patterns, and secure international transaction data protection.'
+    snippet: 'Protection for confidential buyer designs, custom prints, and wholesale order inquiries.'
   },
   '/terms-conditions': {
     title: 'Terms & Conditions | Ramam Textiles',
-    description: 'Official commercial terms, production milestones, sampling policies, and wholesale agreements.',
+    description: 'Commercial wholesale terms, production milestones, custom sampling agreements, and export conditions at Ramam Textiles.',
     h1: 'Commercial Terms, Production Milestones & Supply Agreement',
-    snippet: 'Clear and transparent commercial agreements for sampling approvals, production lead times, intellectual property protections, and international export delivery.'
+    snippet: 'Commercial terms for sampling approvals, production lead times, and international export.'
   },
   '/admin': {
     title: 'Staff & Admin Portal | Ramam Textiles',
-    description: 'Authorized personnel portal for reviewing and publishing artisan blogs, SEO authority calibration, and webhook gateways.',
+    description: 'Authorized personnel portal for reviewing and publishing artisan blogs and catalog operations at Ramam Textiles.',
     h1: 'Ramam Textiles Atelier Administration & Blog Review Suite',
-    snippet: 'Review and publish scheduled artisan blogs, audit E-E-A-T depth, and manage daily editorial pipelines.',
+    snippet: 'Authorized administration portal for Ramam Textiles.',
     robots: 'noindex, nofollow'
   },
   '/staff': {
@@ -248,68 +220,62 @@ const SEO_MASTER_CLUSTERS = [
   {
     slug: 'block-print-fabrics',
     route: '/collections/block-print-fabrics',
-    title: 'Hand Block Print Fabrics & Textiles | Ramam Textiles',
-    description: 'Explore authentic hand block print, Ajrakh, and Dabu artisan cotton fabrics. Ethical craftsmanship, vibrant natural dyes, and custom yardage. Shop today!',
-    h1: 'Hand Block Print Fabrics & Artisan Textiles Direct from Jaipur',
-    snippet: 'Explore authentic hand block print, Ajrakh, and Dabu artisan cotton fabrics. Ethical craftsmanship, vibrant natural dyes, and custom yardage directly from Jaipur artisans.',
+    title: 'Wholesale Hand Block Print Fabrics — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print cotton fabrics direct from our Jaipur manufacturer for boutiques, resellers, and private label brands. Pure Indian cotton yardage exported globally.',
+    h1: 'Wholesale Hand Block Print Fabrics, Direct from Jaipur Manufacturer',
+    snippet: 'Hand block print, Ajrakh, and Dabu cotton fabrics stamped in Jaipur for boutiques, resellers, and private label collections.',
     image: `${BASE_URL}/products/duffle-indigo.jpg`,
-    schemaType: 'CollectionPage',
-    clusterKeywords: allKeywordsMap['block-print-fabrics'] || []
+    schemaType: 'CollectionPage'
   },
   {
     slug: 'apparel-ethnic-wear',
     route: '/collections/apparel-ethnic-wear',
-    title: 'Block Print Apparel & Ethnic Wear | Ramam Textiles',
-    description: 'Discover handcrafted block print kurtis, ethnic dresses, and breathable artisan garments. Premium organic cotton fabrics tailored for elegance. Browse now!',
-    h1: 'Block Print Apparel & Handcrafted Ethnic Wear Collections',
-    snippet: 'Discover handcrafted block print kurtis, jackets, and breathable artisan cotton garments crafted in Jaipur for global fashion boutiques.',
+    title: 'Wholesale Artisanal Pouches & Soft Carryalls — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print quilted pouches, toiletry organizers, and travel sets from our Jaipur manufacturer for boutiques, resellers, and private label collections.',
+    h1: 'Wholesale Hand Block Print Pouches & Quilted Accessories',
+    snippet: 'Quilted pouches, vanity organizers, and travel accessories handcrafted with hand block prints in Jaipur for boutiques and resellers.',
     image: `${BASE_URL}/products/duffle-kantha-patchwork.jpg`,
-    schemaType: 'CollectionPage',
-    clusterKeywords: allKeywordsMap['apparel-ethnic-wear'] || []
+    schemaType: 'CollectionPage'
   },
   {
     slug: 'canvas-tote-bags',
     route: '/collections/canvas-tote-bags',
-    title: 'Quilted Cotton Bags & Canvas Totes | Ramam Textiles',
-    description: 'Shop handcrafted quilted cotton duffle bags, totes, and cosmetic pouches in bulk. Customizable block prints, cotton batting, and wholesale manufacturing pricing.',
-    h1: 'Quilted Cotton Bags & Canvas Totes Wholesale Jaipur',
-    snippet: 'Shop handcrafted quilted cotton duffle bags, everyday totes, and vanity pouches in bulk with customizable Jaipur hand block prints and low MOQs.',
+    title: 'Wholesale Quilted Tote & Sling Bags — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print quilted tote bags, sling bags, and cotton carryalls from our Jaipur manufacturer for boutiques, resellers, and private label brands.',
+    h1: 'Wholesale Quilted Tote & Sling Bags, Made in Jaipur',
+    snippet: 'Handcrafted quilted cotton tote bags, sling bags, and travel duffles with Jaipur hand block prints and private label options.',
     image: `${BASE_URL}/products/tote-sanganeri-ruffle-lifestyle.jpg`,
-    schemaType: 'CollectionPage',
-    clusterKeywords: allKeywordsMap['canvas-tote-bags'] || []
+    schemaType: 'CollectionPage'
   },
   {
     slug: 'wholesale-bulk-fabrics',
     route: '/collections/wholesale-bulk-fabrics',
-    title: 'Wholesale Textile Suppliers & Bulk | Ramam Textiles',
-    description: 'Source wholesale apparel, quilted bags, and artisan fabric direct from manufacturers. Low MOQs, global door-to-door delivery, and factory pricing.',
-    h1: 'Wholesale Textile Suppliers & Bulk Manufacturing in Jaipur',
-    snippet: 'Source wholesale quilted bags, apparel, and artisan fabric direct from Jaipur manufacturers with low MOQs and worldwide air courier delivery.',
+    title: 'Wholesale Bulk Hand Block Print Textiles — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print quilted bags, pouches, and home textiles direct from Jaipur manufacturer for boutiques, resellers, and private label sourcing worldwide.',
+    h1: 'Wholesale Quilted Bags, Pouches & Home Textiles — Jaipur Manufacturer',
+    snippet: 'Wholesale quilted bags, pouches, and home textiles direct from our Jaipur workshop with private label options and export to all countries.',
     image: `${BASE_URL}/products/duffle-pink-botanical.jpg`,
-    schemaType: 'CollectionPage',
-    clusterKeywords: allKeywordsMap['wholesale-bulk-fabrics'] || []
+    schemaType: 'CollectionPage'
   },
   {
     slug: 'home-living-decor',
     route: '/collections/home-living-decor',
-    title: 'Block Print Home Decor & Linens | Ramam Textiles',
-    description: 'Elevate your living space with artisanal block print cushion covers, quilted mats, table runners, placemats, and napkins direct from Jaipur.',
-    h1: 'Handcrafted Home Decor & Hand Block Print Living Furnishings',
+    title: 'Wholesale Block Print Home Textiles — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print home textiles — cushion covers, table runners, placemats, and napkins from our Jaipur manufacturer for boutiques, resellers, and private label stores.',
+    h1: 'Wholesale Hand Block Print Home Textiles — Cushion Covers & Table Linens',
     snippet: 'Artisanal block print cushion covers, quilted table runners, placemats, and napkins crafted with pure Indian cotton in Jaipur.',
     image: `${BASE_URL}/products/yoga-safari.jpg`,
-    schemaType: 'CollectionPage',
-    clusterKeywords: allKeywordsMap['home-living-decor'] || []
+    schemaType: 'CollectionPage'
   },
   {
     slug: 'craft-diy-supplies',
     route: '/collections/craft-diy-supplies',
-    title: 'Carved Wooden Blocks & Craft Supplies | Ramam Textiles',
-    description: 'Shop hand-carved wooden textile printing blocks, felt sheets, and premium DIY fabric materials. Perfect for printmakers and ateliers.',
-    h1: 'Carved Wooden Printing Blocks & DIY Textile Craft Supplies',
+    title: 'Wholesale Carved Wooden Printing Blocks — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand-carved wooden printing blocks and craft kits from our Jaipur manufacturer for boutiques, resellers, craft studios, and private label printmakers.',
+    h1: 'Wholesale Carved Wooden Printing Blocks & Textile Craft Supplies',
     snippet: 'Hand-carved Sheesham and Teak woodblock stamps and artisanal textile craft supplies directly from Jaipur workshops.',
     image: `${BASE_URL}/products/vanity-playing-cards.jpg`,
-    schemaType: 'CollectionPage',
-    clusterKeywords: allKeywordsMap['craft-diy-supplies'] || []
+    schemaType: 'CollectionPage'
   }
 ];
 
@@ -317,13 +283,13 @@ SEO_MASTER_CLUSTERS.forEach((cluster) => {
   allRoutes.push(cluster);
 });
 
-// 2. Categories
+// 2. Categories (Collection Views)
 CATEGORIES.forEach((cat) => {
   const catProducts = PRODUCTS.filter((p) => p.category === cat.id);
   allRoutes.push({
     route: `/category/${cat.slug}`,
-    title: `${cat.name} | Ramam Textiles`,
-    description: cat.description,
+    title: `Wholesale ${cat.name} — Hand Block Print | Ramam Textiles`,
+    description: `Wholesale ${cat.name.toLowerCase()} direct from our Jaipur manufacturer for boutiques, resellers, and private label brands. ${cat.description}`,
     h1: cat.name,
     snippet: `${cat.description} Explore ${catProducts.length} handcrafted wholesale SKUs.`,
     image: toAbsoluteUrl(cat.image),
@@ -334,10 +300,12 @@ CATEGORIES.forEach((cat) => {
 
 // 3. Products
 PRODUCTS.forEach((prod) => {
+  const sizeLabel = Array.isArray(prod.sizes) && prod.sizes.length ? prod.sizes[0] : 'Standard size';
+  const leadTimeLabel = prod.leadTime || '12-18 Days';
   allRoutes.push({
     route: `/product/${prod.slug}`,
-    title: `${prod.name} | Ramam Textiles`,
-    description: prod.description,
+    title: `${prod.name} Wholesale — Hand Block Print, Jaipur Manufacturer | Ramam Textiles`,
+    description: `Order ${prod.name} (${prod.sku}) in bulk directly from our Jaipur hand block print workshop. View size (${sizeLabel}), MOQ & ${leadTimeLabel} lead time on page — get wholesale catalogue on WhatsApp.`,
     h1: prod.name,
     snippet: `${prod.description}`,
     image: toAbsoluteUrl(prod.images && prod.images[0]),
@@ -364,7 +332,7 @@ JOURNAL_ARTICLES.forEach((art) => {
   allRoutes.push({
     route: `/blogs/${art.slug}`,
     title: `${art.title} | Ramam Textiles`,
-    description: art.excerpt,
+    description: `Editorial archive copy — ${art.excerpt}`,
     h1: art.title,
     snippet: art.excerpt,
     image: imgUrl,
@@ -377,7 +345,7 @@ JOURNAL_ARTICLES.forEach((art) => {
   allRoutes.push({
     route: `/journal/${art.slug}`,
     title: `${art.title} | Ramam Textiles`,
-    description: art.excerpt,
+    description: `Jaipur craft journal mirror — ${art.excerpt}`,
     h1: art.title,
     snippet: art.excerpt,
     image: imgUrl,
@@ -404,6 +372,17 @@ console.log(`Generating ${allRoutes.length} static entrypoint pages in dist/ for
 
 function buildRichStaticArticleHtml(art) {
   let html = '';
+
+  const textHint = `${art.title || ''} ${art.category || ''} ${(art.tags || []).join(' ')}`.toLowerCase();
+  const relProduct = (art.featuredProductSlug && PRODUCTS.find((p) => p.slug === art.featuredProductSlug)) ||
+    PRODUCTS.find((p) => textHint.includes('indigo') ? p.slug.includes('indigo') : textHint.includes('pouch') ? p.slug.includes('pouch') : p.slug === 'tote-bag') ||
+    PRODUCTS[0];
+  const col1 = textHint.includes('bag') || textHint.includes('tote') || textHint.includes('pouch') || textHint.includes('duffle')
+    ? { href: '/collections/canvas-tote-bags', label: 'Wholesale Quilted Tote & Sling Bags Collection' }
+    : { href: '/collections/block-print-fabrics', label: 'Wholesale Hand Block Print Fabrics Collection' };
+  const col2 = textHint.includes('cushion') || textHint.includes('home') || textHint.includes('linen') || textHint.includes('table')
+    ? { href: '/collections/home-living-decor', label: 'Wholesale Hand Block Print Home Textiles Collection' }
+    : { href: '/collections/wholesale-bulk-fabrics', label: 'Wholesale Bulk Hand Block Print Textiles' };
 
   if (art.author && art.author.name) {
     html += `
@@ -488,12 +467,16 @@ function buildRichStaticArticleHtml(art) {
   }
 
   html += `
-    <div style="margin:28px 0;padding:20px;background:#FDFCFA;border:1px solid #E8DFD8;border-radius:10px;">
-      <p style="margin:0 0 12px 0;font-weight:600;color:#241A16;">Ready to source authentic Jaipur hand block textiles and quilted accessories?</p>
+    <div style="margin:28px 0;padding:22px;background:#FAF5EE;border:1px solid #D4AF37;border-radius:12px;">
+      <p style="margin:0 0 10px 0;font-weight:700;color:#241A16;font-size:15px;">Explore Related Wholesale Hand Block Print Collections</p>
+      <ul style="margin:0 0 16px 0;padding-left:20px;color:#9B332C;font-size:14px;">
+        ${relProduct ? `<li style="margin-bottom:6px;"><a href="/product/${escapeXml(relProduct.slug)}" style="color:#9B332C;font-weight:600;text-decoration:underline;">${escapeXml(relProduct.name)} — Wholesale Jaipur Manufacturer</a></li>` : ''}
+        <li style="margin-bottom:6px;"><a href="${col1.href}" style="color:#9B332C;font-weight:600;text-decoration:underline;">${col1.label}</a></li>
+        <li style="margin-bottom:6px;"><a href="${col2.href}" style="color:#9B332C;font-weight:600;text-decoration:underline;">${col2.label}</a></li>
+      </ul>
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="/contact" style="display:inline-block;background:#9B332C;color:#FFFFFF;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:13px;">Contact Atelier / Start Sourcing &rarr;</a>
-        <a href="/shop" style="display:inline-block;border:1px solid #9B332C;color:#9B332C;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:13px;">Browse Wholesale Catalog</a>
-        <a href="/collections/block-print-fabrics" style="display:inline-block;border:1px solid #241A16;color:#241A16;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:13px;">Hand Block Print Collections</a>
+        <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#059669;color:#FFFFFF;padding:12px 22px;border-radius:9999px;text-decoration:none;font-weight:bold;font-size:13px;">Get Wholesale Catalogue on WhatsApp</a>
+        <a href="/contact" style="display:inline-block;border:1px solid #9B332C;color:#9B332C;padding:12px 20px;border-radius:9999px;text-decoration:none;font-weight:bold;font-size:13px;">Contact Atelier / Start Sourcing &rarr;</a>
       </div>
     </div>
   `;
@@ -508,17 +491,18 @@ function buildRichStaticProductHtml(p) {
     <div style="display:flex;gap:32px;flex-wrap:wrap;margin-top:20px;">
       <img src="${escapeXml(primaryImg)}" alt="${escapeXml(p.name)}" style="width:340px;height:425px;object-fit:cover;border-radius:10px;border:1px solid #E8DFD8;" />
       <div style="flex:1;min-width:280px;">
-        <p style="font-size:15px;font-weight:700;color:#9B332C;">Wholesale &amp; Custom Batch Inquiries &bull; Direct Jaipur Atelier</p>
+        <p style="font-size:15px;font-weight:700;color:#9B332C;">Wholesale &amp; Private Label Inquiries &bull; Direct Jaipur Manufacturer</p>
         <p style="margin:8px 0;"><strong>SKU:</strong> ${escapeXml(p.sku)}</p>
         <p style="margin:8px 0;"><strong>Collection:</strong> ${escapeXml(p.collection)}</p>
         <p style="margin:8px 0;"><strong>Fabric / Material:</strong> ${escapeXml(p.fabric)}</p>
         <p style="margin:8px 0;"><strong>Craft Technique:</strong> ${escapeXml(p.printTechnique)}</p>
-        <p style="margin:8px 0;"><strong>Minimum Order Quantity (MOQ):</strong> ${p.moq || 25} pieces</p>
-        <p style="margin:8px 0;"><strong>Lead Time:</strong> ${escapeXml(p.leadTime || '10-14 Days')}</p>
+        <p style="margin:8px 0;"><strong>Minimum Order Quantity (MOQ):</strong> MOQ is different for every product — it is clearly mentioned with each product in our catalogue.</p>
+        <p style="margin:8px 0;"><strong>Lead Time:</strong> ${escapeXml(p.leadTime || '12-18 Days')}</p>
         ${Array.isArray(p.colors) && p.colors.length ? `<p style="margin:8px 0;"><strong>Available Variants / Print Shades:</strong> ${escapeXml(p.colors.join(', '))}</p>` : ''}
         ${Array.isArray(p.sizes) && p.sizes.length ? `<p style="margin:8px 0;"><strong>Available Sizes:</strong> ${escapeXml(p.sizes.join(', '))}</p>` : ''}
         <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;">
-          <a href="/contact" style="display:inline-block;background:#9B332C;color:#FFFFFF;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;">Request Wholesale Price &amp; Quote</a>
+          <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#059669;color:#FFFFFF;padding:12px 24px;border-radius:9999px;text-decoration:none;font-weight:bold;">Get Catalogue on WhatsApp</a>
+          <a href="/contact" style="display:inline-block;background:#9B332C;color:#FFFFFF;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;">Request Wholesale Quote</a>
           <a href="/shop" style="display:inline-block;border:1px solid #9B332C;color:#9B332C;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold;">Browse Full Wholesale Catalog</a>
         </div>
       </div>
@@ -550,11 +534,11 @@ allRoutes.forEach((entry) => {
   const override = publishedOverrides[entry.route];
   const hasCleanTitleOverride = override && override.seoTitle && !override.seoTitle.includes('…') && !override.seoTitle.includes('Ramam Textiles •');
   const rawTitle = hasCleanTitleOverride ? override.seoTitle : entry.title;
-  const title = clampTitle(rawTitle);
+  const title = formatTitle(rawTitle);
 
   const hasCleanDescOverride = override && override.metaDescription && !override.metaDescription.endsWith('...');
   const rawDesc = hasCleanDescOverride ? override.metaDescription : entry.description;
-  const description = clampDescription(rawDesc);
+  const description = formatDescription(rawDesc);
 
   const targetCanonicalPath = entry.canonicalRoute || entry.route;
   let canonicalUrl = `${BASE_URL}${targetCanonicalPath}`;
@@ -747,24 +731,62 @@ allRoutes.forEach((entry) => {
     bodyContent = buildRichStaticArticleHtml(entry.articleData);
   } else if (entry.productData) {
     bodyContent = buildRichStaticProductHtml(entry.productData);
+  } else if (entry.isWholesalePage) {
+    bodyContent = `
+      <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
+        <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:10px;font-weight:600;">What We Make</h2>
+        <ul style="padding-left:20px;color:#554D47;font-size:15px;line-height:1.7;">
+          <li>Quilted tote bags, sling bags, pouches &amp; vanity sets, and home textiles.</li>
+          <li>Our catalogue has 27 products and we make many more custom quilted items.</li>
+          <li>Own design welcome for bulk wholesale and private label production.</li>
+        </ul>
+      </section>
+      <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
+        <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:10px;font-weight:600;">MOQ &amp; Private Label</h2>
+        <p style="font-size:15px;color:#554D47;line-height:1.7;margin-bottom:10px;">MOQ is different for every product — it is clearly mentioned with each product in our catalogue.</p>
+        <p style="font-size:15px;color:#554D47;line-height:1.7;margin-bottom:0;">Private label available with your own brand logo, woven neck/inside labels, hangtags, and boutique packaging.</p>
+      </section>
+      <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
+        <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:10px;font-weight:600;">How to Order</h2>
+        <ol style="padding-left:20px;color:#554D47;font-size:15px;line-height:1.8;">
+          <li>Ask for catalogue on WhatsApp</li>
+          <li>Choose product and print</li>
+          <li>Price confirmed per product</li>
+          <li>Production in Jaipur</li>
+          <li>Packing and dispatch — export to all countries</li>
+        </ol>
+      </section>
+      <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
+        <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:10px;font-weight:600;">FAQ</h2>
+        <p style="font-size:15px;color:#241A16;margin-bottom:6px;"><strong>Where do I get prices?</strong></p>
+        <p style="font-size:15px;color:#554D47;margin-bottom:12px;">In the catalogue / on WhatsApp as per product.</p>
+        <p style="font-size:15px;color:#241A16;margin-bottom:6px;"><strong>Can I send my own design?</strong></p>
+        <p style="font-size:15px;color:#554D47;margin-bottom:16px;">Yes.</p>
+        <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#059669;color:#FFFFFF;padding:14px 28px;border-radius:9999px;text-decoration:none;font-weight:bold;font-size:15px;">Get Catalogue on WhatsApp</a>
+      </section>
+    `;
+  } else if (entry.isContactPage) {
+    bodyContent = `
+      <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
+        <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:12px;font-weight:600;">Direct Jaipur Manufacturer Contact</h2>
+        <p style="font-size:15px;color:#554D47;margin:6px 0;"><strong>WhatsApp:</strong> <a href="https://wa.me/917014305557" style="color:#059669;font-weight:bold;text-decoration:none;">+91 70143 05557</a></p>
+        <p style="font-size:15px;color:#554D47;margin:6px 0;"><strong>Email:</strong> <a href="mailto:ramamtextiles@gmail.com" style="color:#9B332C;text-decoration:none;">ramamtextiles@gmail.com</a></p>
+        <p style="font-size:15px;color:#554D47;margin:6px 0;"><strong>Hours:</strong> Mon-Sat 9 AM-7 PM</p>
+        <p style="font-size:15px;color:#554D47;margin:6px 0 16px 0;"><strong>Location:</strong> Jaipur, Rajasthan</p>
+        <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#059669;color:#FFFFFF;padding:12px 24px;border-radius:9999px;text-decoration:none;font-weight:bold;font-size:14px;">Get Catalogue on WhatsApp</a>
+      </section>
+    `;
   } else {
     bodyContent = `
       <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
-        <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:10px;font-weight:600;">Authentic Jaipur Artisan Craftsmanship &amp; Heritage Printing</h2>
-        <p style="font-size:15px;color:#554D47;line-height:1.7;margin-bottom:0;">
-          Rooted in Rajasthan's historic textile settlements of Sanganer and Bagru, Ramam Textiles upholds four centuries of authentic hand block printing heritage using hand-carved Sheesham woodblocks, natural botanical mordants, fermented indigo vats, and combed Indian cotton.
-        </p>
-      </section>
-      <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
-        <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:10px;font-weight:600;">Direct Atelier Wholesale Sourcing &amp; Worldwide Export</h2>
-        <p style="font-size:15px;color:#554D47;line-height:1.7;margin-bottom:16px;">
-          We supply boutique retailers, fashion houses, and lifestyle brands globally with low minimum order quantities (20–25 units per style), custom woodblock development, Pantone matching, and insured express DHL/FedEx air freight.
+        <p style="font-size:15px;color:#554D47;line-height:1.7;margin-bottom:14px;">
+          MOQ is different for every product — it is clearly mentioned with each product in our catalogue. Ask on WhatsApp for wholesale quilted bags, pouches, and home textiles with private label options and export to all countries.
         </p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#059669;color:#FFFFFF;padding:10px 20px;border-radius:9999px;text-decoration:none;font-weight:bold;font-size:13px;">Get Catalogue on WhatsApp</a>
           <a href="/shop" style="display:inline-block;background:#9B332C;color:#FFFFFF;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:13px;">Browse Ready Catalog</a>
           <a href="/wholesale" style="display:inline-block;border:1px solid #9B332C;color:#9B332C;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:13px;">Wholesale Terms</a>
-          <a href="/bulk-enquiry" style="display:inline-block;border:1px solid #241A16;color:#241A16;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:bold;font-size:13px;">Request Bulk Quotation</a>
-          <a href="/contact" style="display:inline-block;border:1px solid #E8DFD8;color:#554D47;background:#FAF6F2;padding:10px 20px;border-radius:6px;text-decoration:none;font-size:13px;">Contact Jaipur Atelier</a>
+          <a href="/contact" style="display:inline-block;border:1px solid #E8DFD8;color:#554D47;background:#FAF6F2;padding:10px 20px;border-radius:6px;text-decoration:none;font-size:13px;">Contact Manufacturer</a>
         </div>
       </section>
     `;
@@ -782,21 +804,6 @@ allRoutes.forEach((entry) => {
           </div>
         `).join('')}
       </div>
-    `;
-  }
-
-  if (entry.clusterKeywords && entry.clusterKeywords.length > 0) {
-    bodyContent += `
-      <section style="margin-top:36px;padding:24px;border-radius:12px;background:#FDFCFA;border:1px solid #E8DFD8;">
-        <h3 style="font-size:18px;color:#9B332C;margin-bottom:8px;">Target Technical Sourcing Directory (${entry.clusterKeywords.length} Search Terms)</h3>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;">
-          ${entry.clusterKeywords.slice(0, 60).map((k) => `
-            <span style="display:inline-block;padding:6px 14px;background:#FAF6F2;border:1px solid #E0D5C7;border-radius:20px;font-size:12px;color:#241A16;">
-              ${escapeXml(k.keyword || k)}
-            </span>
-          `).join('')}
-        </div>
-      </section>
     `;
   }
 
@@ -842,8 +849,9 @@ allRoutes.forEach((entry) => {
           <a href="/bulk-enquiry" style="color:#7A6E65;text-decoration:none;">Bulk Quotation</a>
         </div>
         <p style="margin:0;">&copy; ${new Date().getFullYear()} Ramam Textiles, Jaipur, Rajasthan, India. All rights reserved.</p>
-        <p style="margin-top:6px;font-size:12px;color:#A0968E;">Authentic Hand Block Prints &bull; Quilted Bags &bull; Wholesale Apparel Export</p>
+        <p style="margin-top:6px;font-size:12px;color:#A0968E;">Authentic Jaipur hand block print quilted bags, pouches &amp; home textiles.<br />Direct wholesale manufacturer sourcing, private label options &amp; export to all countries.</p>
       </footer>
+      <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" aria-label="Get Catalogue on WhatsApp" style="position:fixed;bottom:20px;right:20px;z-index:9999;background:#059669;color:#FFFFFF;padding:12px 18px;border-radius:9999px;font-weight:700;font-size:13px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,0.2);">WhatsApp Catalogue</a>
     </div>
   `;
 

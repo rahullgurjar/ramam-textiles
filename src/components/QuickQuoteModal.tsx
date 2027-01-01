@@ -164,7 +164,7 @@ export const QuickQuoteModal: React.FC = () => {
                   <h4 className="font-playfair font-bold text-[#241A16] line-clamp-1">{activeQuoteProduct.name}</h4>
                   <p className="text-[11px] text-stone-600 font-light">{activeQuoteProduct.fabric}</p>
                   <div className="mt-1 flex items-center gap-2 text-[10px] text-stone-600 font-bold">
-                    <span>MOQ: {activeQuoteProduct.moq} Pcs</span>
+                    <span>MOQ: Mentioned in Catalogue</span>
                     <span>•</span>
                     <span>Lead Time: {activeQuoteProduct.leadTime}</span>
                   </div>

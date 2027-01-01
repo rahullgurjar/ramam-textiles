@@ -52,12 +52,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
 
               {/* Editorial Headline */}
               <h1 className="font-playfair text-[31px] sm:text-5xl md:text-6xl lg:text-[58px] xl:text-[66px] font-medium text-[#241A16] leading-[1.1] tracking-tight">
-                Authentic Hand Block Textiles &amp; Quilted Bags, <span className="italic font-editorial font-normal text-[#9B332C]">Crafted</span> in Jaipur.
+                Wholesale Hand Block Print Quilted Bags, Made in Jaipur
               </h1>
 
               {/* Subtext */}
               <p className="text-stone-700 font-royal-body text-[13px] sm:text-base lg:text-lg leading-relaxed max-w-xl">
-                Direct workshop manufacturing of pure cotton hand-block fabrics, channel-quilted travel duffles, and artisanal vanity cases for global boutiques.
+                Jaipur manufacturer of hand block print quilted bags, pouches and home textiles with private label options and export to all countries.
               </p>
 
               {/* Action Buttons */}
@@ -314,7 +314,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 {/* Craft Badges */}
                 <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                   {(activeCraftCluster === 'sanganer' 
-                    ? ['Pure Combed Cotton', 'Hand-Carved Teak Blocks', 'AZO-Free Pigments'] 
+                    ? ['Pure Combed Cotton', 'Hand-Carved Teak Blocks', 'Colorfast Botanical Dyes'] 
                     : activeCraftCluster === 'bagru' 
                     ? ['Fermented Indigo', 'Dabu Mud-Resist Clay', 'Riverbed Sun-Cured'] 
                     : ['Pure Cotton Batting', 'Dense Kantha Channels', 'Travel Durability']
@@ -749,9 +749,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#FAF0EB] text-[#9B332C] rounded-xl sm:rounded-2xl flex items-center justify-center mb-4 sm:mb-5 border border-[#EACAC0]">
                   <Scissors className="w-5 h-5 sm:w-6 sm:h-6 text-[#9B332C]" />
                 </div>
-                <h3 className="font-playfair text-lg sm:text-xl font-bold text-[#241A16] mb-1.5">Low MOQ &amp; Custom Labels</h3>
+                <h3 className="font-playfair text-lg sm:text-xl font-bold text-[#241A16] mb-1.5">Flexible MOQ &amp; Custom Labels</h3>
                 <p className="text-xs font-royal-body text-stone-600 leading-relaxed">
-                  Start with 20–25 pieces per style. Custom carved woodblocks, woven brand tags, and retail packaging tailored to your label.
+                  MOQ is different for every product — it is clearly mentioned with each product in our catalogue. Custom woven tags and retail packaging tailored to your label.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-[#D4AF37]/25 flex items-center justify-between text-[11px] font-royal-title font-bold text-[#9B332C]">

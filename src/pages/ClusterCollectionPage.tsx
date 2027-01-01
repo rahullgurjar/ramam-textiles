@@ -14,7 +14,6 @@ import {
   Search
 } from 'lucide-react';
 import { SEO_CLUSTERS, SEOClusterData } from '../data/seoClusters';
-import { ALL_CLUSTER_KEYWORDS, KeywordEntry } from '../data/allClusterKeywords';
 import { PRODUCTS } from '../data/products';
 import { resolveProductImage, resolveWebpImage } from '../utils/imageUtils';
 import { buildWhatsAppPriceEnquiryUrl } from '../utils/whatsapp';
@@ -29,16 +28,6 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
   const cluster: SEOClusterData = SEO_CLUSTERS[slug] || SEO_CLUSTERS['block-print-fabrics'];
   const [activeSubThemeIndex, setActiveSubThemeIndex] = useState(0);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
-  const [keywordSearch, setKeywordSearch] = useState('');
-  const [isKeywordListExpanded, setIsKeywordListExpanded] = useState(false);
-
-  const clusterKeywords: KeywordEntry[] = ALL_CLUSTER_KEYWORDS[cluster.slug] || [];
-  const filteredKeywords = clusterKeywords.filter(k => 
-    !keywordSearch || 
-    k.keyword.toLowerCase().includes(keywordSearch.toLowerCase()) ||
-    k.subTheme.toLowerCase().includes(keywordSearch.toLowerCase())
-  );
-  const visibleKeywords = isKeywordListExpanded ? filteredKeywords : filteredKeywords.slice(0, 48);
 
   // Set Dynamic Page SEO from Master Directory
   usePageSEO({
@@ -124,11 +113,11 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
             <div className="bg-white/70 backdrop-blur-sm border border-[#D4AF37]/30 rounded-2xl p-3 text-center">
               <span className="text-[11px] uppercase tracking-wider font-bold text-stone-500 block font-royal-title">MOQ</span>
-              <span className="font-playfair text-sm sm:text-base font-bold text-[#9B332C]">Low Atelier MOQ</span>
+              <span className="font-playfair text-sm sm:text-base font-bold text-[#9B332C]">Varies Per Product</span>
             </div>
             <div className="bg-white/70 backdrop-blur-sm border border-[#D4AF37]/30 rounded-2xl p-3 text-center">
-              <span className="text-[11px] uppercase tracking-wider font-bold text-stone-500 block font-royal-title">Certifications</span>
-              <span className="font-playfair text-sm sm:text-base font-bold text-[#9B332C]">AZO-Free • ISO 105</span>
+              <span className="text-[11px] uppercase tracking-wider font-bold text-stone-500 block font-royal-title">Dye Standard</span>
+              <span className="font-playfair text-sm sm:text-base font-bold text-[#9B332C]">Colorfast Botanical</span>
             </div>
             <div className="bg-white/70 backdrop-blur-sm border border-[#D4AF37]/30 rounded-2xl p-3 text-center">
               <span className="text-[11px] uppercase tracking-wider font-bold text-stone-500 block font-royal-title">Worldwide Freight</span>
@@ -205,7 +194,7 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
                 {activeSubTheme.name}
               </h3>
               <span className="text-xs font-royal-title uppercase tracking-wider text-stone-500 font-semibold">
-                Authentic Jaipur Craftsmanship
+                Jaipur Block Print Craft
               </span>
             </div>
             <p className="text-stone-700 font-royal-body text-sm sm:text-base leading-relaxed">
@@ -230,73 +219,6 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
           </div>
         )}
       </section>
-
-      {/* 3B. Complete Commercial Search Directory (Every Keyword from the Sheet) */}
-      {clusterKeywords.length > 0 && (
-        <section className="bg-white p-6 sm:p-10 rounded-[32px] border border-[#D4AF37]/35 shadow-sm space-y-6">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <div className="space-y-1">
-              <div className="flex items-center gap-2 text-xs font-royal-title uppercase tracking-widest text-[#9B332C] font-bold">
-                <FileText className="w-3.5 h-3.5" />
-                <span>Exhaustive Sourcing Matrix • Master Directory</span>
-              </div>
-              <h2 className="font-playfair text-2xl sm:text-3xl font-bold text-[#241A16]">
-                Target Search & Technical Sourcing Directory ({clusterKeywords.length} Terms)
-              </h2>
-              <p className="text-stone-600 font-royal-body text-sm leading-relaxed max-w-2xl">
-                Every verified search phrase and commercial fabric query mapped directly to our Jaipur manufacturing and printing workshop.
-              </p>
-            </div>
-
-            {/* Keyword Live Search Bar */}
-            <div className="relative w-full md:w-auto md:min-w-[300px]">
-              <Search className="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
-              <input
-                type="text"
-                value={keywordSearch}
-                onChange={e => setKeywordSearch(e.target.value)}
-                placeholder="Search keywords or sub-themes..."
-                className="w-full pl-10 pr-4 py-2.5 rounded-full border border-[#D4AF37]/40 bg-[#FAF5EE] text-xs font-medium text-[#241A16] placeholder:text-stone-400 focus:outline-none focus:border-[#9B332C] transition-colors"
-              />
-            </div>
-          </div>
-
-          {/* Keywords Tag Grid */}
-          <div className="flex flex-wrap gap-2 pt-2">
-            {visibleKeywords.map(k => (
-              <div
-                key={k.keyword}
-                onClick={() => {
-                  onNavigate(`/shop?query=${encodeURIComponent(k.keyword)}`);
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
-                }}
-                className="group inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#FAF5EE] hover:bg-[#9B332C] hover:text-white border border-[#D4AF37]/30 hover:border-[#9B332C] rounded-full text-xs transition-all cursor-pointer shadow-xs"
-                title={`Sub-Theme: ${k.subTheme} | Intent: ${k.intent} | Priority: ${k.priority}`}
-              >
-                <span className="font-medium">{k.keyword}</span>
-                {k.monthlySearches > 0 && (
-                  <span className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-white/80 group-hover:bg-white/20 text-stone-600 group-hover:text-white border border-black/5">
-                    {k.monthlySearches >= 1000 ? `${(k.monthlySearches / 1000).toFixed(0)}k/mo` : `${k.monthlySearches}/mo`}
-                  </span>
-                )}
-              </div>
-            ))}
-          </div>
-
-          {filteredKeywords.length > 48 && (
-            <div className="pt-2 text-center">
-              <button
-                onClick={() => setIsKeywordListExpanded(!isKeywordListExpanded)}
-                className="px-6 py-2.5 rounded-full text-xs font-royal-title font-bold text-[#9B332C] border border-[#9B332C]/40 hover:bg-[#9B332C] hover:text-white transition-all shadow-sm"
-              >
-                {isKeywordListExpanded 
-                  ? 'Show Less Keywords' 
-                  : `Show All ${filteredKeywords.length} Target Keywords →`}
-              </button>
-            </div>
-          )}
-        </section>
-      )}
 
       {/* 4. Curated Products Showcase */}
       {matchingProducts.length > 0 && (

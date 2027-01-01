@@ -86,7 +86,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
         {/* Quiet Single MOQ Pill */}
         <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 z-10">
           <span className="inline-flex items-center px-2 sm:px-2.5 py-0.5 sm:py-1 bg-[#FAF5EE]/92 backdrop-blur-sm text-[#241A16] text-[9px] sm:text-[10px] font-semibold tracking-wider uppercase rounded-full border border-[#D4AF37]/40 shadow-sm font-royal-title">
-            MOQ {product.moq}+
+            MOQ in Catalogue
           </span>
         </div>
 
@@ -202,7 +202,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
                   ? 'bg-[#165B46] text-white'
                   : 'bg-[#FAF0EB] hover:bg-[#9B332C] text-[#9B332C] hover:text-white border border-[#9B332C]/35'
               }`}
-              title={`Add ${product.moq} pcs to RFQ Basket`}
+              title="Add to RFQ Basket"
               aria-label={`Add ${product.name} to RFQ Basket`}
             >
               {isAdded ? (

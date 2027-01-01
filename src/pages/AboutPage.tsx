@@ -27,11 +27,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           </div>
 
           <h1 className="font-playfair text-3xl sm:text-5xl font-bold tracking-tight text-[#241A16] leading-tight">
-            Preserving Indian Textile Heritage, Empowering Global Modern Fashion.
+            Preserving Hand Block Craftsmanship in Jaipur.
           </h1>
 
           <p className="text-stone-700 font-royal-body text-base sm:text-lg leading-relaxed">
-            Ramam Textiles is a premier textile design house and wholesale apparel manufacturer established in Jaipur, Rajasthan. We bridge authentic traditional artisan guilds with modern international quality standards.
+            Ramam Textiles is a manufacturer of hand block print quilted bags, pouches, and home textiles established in Jaipur, Rajasthan. We bridge traditional artisan guilds with consistent quality standards.
           </p>
         </div>
       </div>
@@ -54,7 +54,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           </div>
           <h3 className="font-playfair text-xl font-bold text-[#1E295B]">Sustainable &amp; Pure Materials</h3>
           <p className="text-xs sm:text-sm font-royal-body text-stone-600 leading-relaxed">
-            We use only 100% natural, breathable long-staple Indian cotton, pure Mulberry and Chanderi silks, and certified azo-free herbal and mineral dyes.
+            We use 100% natural, breathable long-staple Indian cotton paired with traditional botanical and mineral dyes for quilted bags, pouches, and home textiles.
           </p>
         </div>
 

@@ -17,7 +17,7 @@ export const CraftsmanshipPage: React.FC<CraftsmanshipPageProps> = ({ onNavigate
       image: '/products/duffle-kantha-patchwork.jpg'
     },
     {
-      title: '2. Preparation of Natural & Azo-Free Dyes',
+      title: '2. Preparation of Natural & Botanical Dyes',
       location: 'Bagru Natural Dye Gardens',
       desc: 'We brew natural mineral and herbal dyes using pomegranate rind (yellow), madder root / manjistha (rich brick red), turmeric, rusted iron filings with jaggery (deep black kashish), and fermented indigo leaves.',
       image: '/products/duffle-indigo.jpg'

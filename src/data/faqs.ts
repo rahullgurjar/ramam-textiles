@@ -5,7 +5,7 @@ export const FAQS: FAQItem[] = [
     id: 'faq-1',
     category: 'Wholesale & MOQ',
     question: 'What is the Minimum Order Quantity (MOQ) for wholesale purchasing?',
-    answer: 'Our wholesale MOQs are designed to accommodate both emerging boutique labels and established international retailers. For ready-catalog apparel, MOQ starts at 25-35 units per style. For quilted bags and pouches, MOQ is 25-30 units. For fabrics by the meter, MOQ is 50 meters. You can mix and match standard size runs (XS to 2XL) within the same print family.'
+    answer: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue. Boutiques, resellers, and brands can request our full catalogue on WhatsApp (+91 70143 05557) to see product-wise minimum quantities for quilted bags, pouches, and home textiles.'
   },
   {
     id: 'faq-2',
@@ -29,13 +29,13 @@ export const FAQS: FAQItem[] = [
     id: 'faq-5',
     category: 'Fabrics & Quality',
     question: 'Are all textiles authentically handmade in Jaipur, Rajasthan?',
-    answer: 'Yes. Every piece is crafted in authentic artisan clusters across Jaipur, Sanganer, and Bagru. We utilize pure natural fibers, such as 60x60 combed cotton mulmul, high-density cotton cambric, organic European-grade linen, and pure Chanderi silk, dyed with AZO-free fast pigments or plant-based natural indigo.'
+    answer: 'Yes. Every quilted bag, pouch, and home textile is handcrafted in Jaipur, Rajasthan using 100% pure Indian cotton and natural botanical and colorfast dyes.'
   },
   {
     id: 'faq-6',
     category: 'Shipping & Export',
     question: 'Do you deliver across India and export internationally?',
-    answer: 'Yes! We deliver across 19,000+ postal PIN codes in India through express logistics partners including Bluedart, Delhivery, DTDC, and Speed Post (24-48 hr dispatch for ready stock). Internationally, we ship to over 40 countries (USA, UK, UAE, Europe, Australia) via insured DHL Express and FedEx Priority with full Certificate of Origin and export clearance.'
+    answer: 'Yes. We deliver across India and export to all countries via insured air express and freight logistics with full export documentation.'
   },
   {
     id: 'faq-7',

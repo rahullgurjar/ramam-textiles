@@ -30,8 +30,8 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
   const product = PRODUCTS.find(p => p.slug === slug) || PRODUCTS[0];
 
   usePageSEO({
-    title: `${product.name} | Ramam Textiles Jaipur`,
-    description: product.description,
+    title: `${product.name} Wholesale — Hand Block Print, Jaipur Manufacturer | Ramam Textiles`,
+    description: `Order ${product.name} (${product.sizes[0] || 'standard size'}, ${product.sku}) in bulk directly from Jaipur manufacturer. View size, MOQ and ${product.leadTime} lead time on page — get wholesale catalogue on WhatsApp.`,
     path: `/product/${product.slug}`,
     image: product.images[0]
   });
@@ -247,7 +247,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
             </div>
             <div className="p-3 bg-[#FAF5EE] rounded-2xl border border-[#D4AF37]/30 text-center shadow-sm">
               <span className="text-[10px] font-royal-title uppercase tracking-wider text-stone-500 block">Dyes</span>
-              <span className="text-xs font-bold text-[#241A16] mt-0.5 block">Azo-Free &amp; Colorfast</span>
+              <span className="text-xs font-bold text-[#241A16] mt-0.5 block">Botanical &amp; Colorfast</span>
             </div>
           </div>
         </div>
@@ -295,15 +295,18 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
               </a>
             </div>
 
-            {/* Interactive Quantity Slider */}
-            <div className="space-y-2 pt-2 border-t border-[#D4AF37]/25">
+            {/* MOQ Policy & Target Quantity */}
+            <div className="space-y-2.5 pt-2 border-t border-[#D4AF37]/25">
+              <p className="text-xs text-stone-700 leading-relaxed bg-white/70 border border-[#D4AF37]/30 rounded-xl p-2.5">
+                MOQ is different for every product — it is clearly mentioned with each product in our catalogue.
+              </p>
               <div className="flex justify-between text-xs font-royal-title font-bold text-[#241A16]">
                 <span>Select Target Quantity</span>
                 <span className="text-[#9B332C]">{quantity} Units</span>
               </div>
               <input
                 type="range"
-                min={product.moq}
+                min={5}
                 max={500}
                 step={5}
                 value={quantity}
@@ -320,7 +323,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
                   }`}
                 >
-                  MOQ {product.moq} pcs
+                  Catalogue MOQ
                 </button>
                 <button
                   type="button"
@@ -331,7 +334,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
                   }`}
                 >
-                  100 pcs (Bulk Tier 2)
+                  100 pcs (Bulk Batch)
                 </button>
                 <button
                   type="button"
@@ -575,7 +578,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
               <p className="text-base text-stone-600">{product.description}</p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
                 <div className="p-5 bg-[#F5EDE1] rounded-2xl border border-[#D4AF37]/30 shadow-sm">
-                  <h4 className="font-royal-title font-bold text-[#9B332C] text-xs uppercase tracking-wider mb-1.5">Authentic Jaipur Handcraft</h4>
+                  <h4 className="font-royal-title font-bold text-[#9B332C] text-xs uppercase tracking-wider mb-1.5">Jaipur Block Print Craft</h4>
                   <p className="text-xs text-stone-600 leading-relaxed">
                     Hand-stamped in Rajasthan using hand-carved Sheesham wood blocks. Subtle variations in shade or alignment are the authentic hallmarks of artisan heritage craftsmanship.
                   </p>
@@ -611,7 +614,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 </div>
                 <div className="bg-[#F5EDE1] p-4 rounded-xl border border-[#D4AF37]/30 flex justify-between items-center shadow-sm">
                   <span className="text-stone-500 font-medium font-royal-title uppercase">Dye Formulation:</span>
-                  <span className="font-bold text-[#241A16]">Azo-Free / Natural Fermented Indigo</span>
+                  <span className="font-bold text-[#241A16]">Botanical &amp; Natural Fermented Indigo</span>
                 </div>
                 <div className="bg-[#F5EDE1] p-4 rounded-xl border border-[#D4AF37]/30 flex justify-between items-center shadow-sm">
                   <span className="text-stone-500 font-medium font-royal-title uppercase">Export Carton Specs:</span>
@@ -624,25 +627,27 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
           {activeTab === 'wholesale' && (
             <div className="max-w-4xl space-y-4">
               <h3 className="font-playfair text-lg font-bold text-[#241A16]">
-                Wholesale Order Volume Tiers &amp; Production Lead Times
+                Wholesale Order MOQ &amp; Production Lead Times
               </h3>
+              <p className="text-xs sm:text-sm text-stone-700 bg-white/70 border border-[#D4AF37]/30 rounded-xl p-3">
+                MOQ is different for every product — it is clearly mentioned with each product in our catalogue.
+              </p>
               <div className="overflow-x-auto rounded-2xl border border-[#D4AF37]/35 shadow-md">
                 <table className="w-full text-left text-xs bg-[#FAF5EE]">
                   <thead className="bg-[#FAF0EB] text-[#6B2824] border-b border-[#D4AF37]/35 font-royal-title uppercase tracking-wider font-bold">
                     <tr>
-                      <th className="p-3.5">Order Quantity</th>
-                      <th className="p-3.5">Tier Category</th>
+                      <th className="p-3.5">Order Category</th>
+                      <th className="p-3.5">Minimum Order (MOQ)</th>
                       <th className="p-3.5">Price Enquiry</th>
                       <th className="p-3.5">Production Lead Time</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#D4AF37]/20 text-[#241A16]">
                     {[
-                      { label: 'Sample (1 - 10 pcs)', tier: 'Proto-Sample Run', qty: 5, lead: '3 - 5 Days', tinted: false },
-                      { label: `Tier 1 (${product.moq} - 99 pcs)`, tier: 'Standard Wholesale', qty: product.moq, lead: '12 - 15 Days', tinted: true },
-                      { label: 'Tier 2 (100 - 199 pcs)', tier: 'Bulk Boutique Discount', qty: 100, lead: '15 - 18 Days', tinted: false },
-                      { label: 'Tier 3 (200 - 499 pcs)', tier: 'Multi-Store Export Rate', qty: 200, lead: '20 - 25 Days', tinted: true },
-                      { label: 'Tier 4 (500+ pcs)', tier: 'Enterprise Contract Rate', qty: 500, lead: '25 - 30 Days', tinted: false },
+                      { label: 'Sample Request', tier: 'As per catalogue', qty: 1, lead: '3 - 5 Days', tinted: false },
+                      { label: 'Standard Wholesale Batch', tier: 'Mentioned per product in catalogue', qty: product.moq, lead: product.leadTime || '12 - 15 Days', tinted: true },
+                      { label: 'Boutique Restock / Mix Prints', tier: 'Private label options supported', qty: 100, lead: '15 - 18 Days', tinted: false },
+                      { label: 'Export / Custom Logo Batch', tier: 'Own design & tags welcome', qty: 200, lead: '20 - 25 Days', tinted: true },
                     ].map(row => (
                       <tr key={row.label} className={row.tinted ? 'bg-[#F7ECE5]/60 hover:bg-[#F7ECE5] transition-colors' : 'hover:bg-[#F0E6D8]/60 transition-colors'}>
                         <td className="p-3.5 font-semibold">{row.label}</td>

@@ -92,7 +92,7 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
             {isB2BPriceUnlocked ? 'B2B Wholesale Access Active' : 'Unlock Wholesale Tier Pricing'}
           </h3>
           <p className="text-xs text-stone-600 mt-1 font-royal-body">
-            Access exporter FOB rates, tiered MOQ discounts (25 - 1,000+ units), and production lead-time estimates.
+            Access direct Jaipur manufacturer catalogue details and request wholesale pricing. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.
           </p>
         </div>
 

@@ -31,11 +31,11 @@ export const PRODUCT_OPTIONS = [
 ];
 
 const VOLUME_TIERS = [
-  { id: 'trial', label: '25 - 50 pcs', desc: 'Sample Trial / Boutique Starter' },
-  { id: 'boutique', label: '51 - 150 pcs', desc: 'Popular Boutique Batch' },
-  { id: 'wholesale', label: '151 - 500 pcs', desc: 'Commercial Wholesale Volume' },
-  { id: 'volume', label: '500+ pcs', desc: 'Enterprise / Export Production' },
-  { id: 'fabric_meters', label: '100+ Meters', desc: 'Fabric Rolls by Meter' },
+  { id: 'trial', label: 'Boutique Starter Pack', desc: 'Catalogue MOQ Per Product' },
+  { id: 'boutique', label: 'Boutique Restock Batch', desc: 'Popular Store Assortment' },
+  { id: 'wholesale', label: 'Wholesale Volume Order', desc: 'Commercial Wholesale Batch' },
+  { id: 'volume', label: 'Private Label / Export', desc: 'Custom Production Batch' },
+  { id: 'fabric_meters', label: 'Running Yardage / Custom', desc: 'Custom Textile Quantities' },
 ];
 
 const CUSTOMIZATION_OPTIONS = [
@@ -68,7 +68,7 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
     }
     return ['Quilted Tote Bags', 'Vanity Boxes & Pouches'];
   });
-  const [volumeTier, setVolumeTier] = useState<string>('51 - 150 pcs');
+  const [volumeTier, setVolumeTier] = useState<string>('Boutique Restock Batch');
   const [customizations, setCustomizations] = useState<string[]>(['tags', 'sample']);
   const [notes, setNotes] = useState('');
   const [botHoneypot, setBotHoneypot] = useState('');
@@ -176,13 +176,13 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
             </h2>
             
             <p className="text-stone-600 font-royal-body text-xs sm:text-sm leading-relaxed">
-              Partner directly with our Sanganer &amp; Bagru printing units. Low minimums starting from 25 pieces per style, authentic vegetable dyes, and guaranteed air express door delivery worldwide.
+              Partner directly with our Jaipur manufacturing workshop. MOQ is different for every product — it is clearly mentioned with each product in our catalogue. Worldwide air express door delivery available.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-1 text-[11px] text-[#241A16] font-semibold">
               <span className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-emerald-600" />
-                <span>Low 25 Pcs MOQ</span>
+                <span>Product-Wise MOQ in Catalogue</span>
               </span>
               <span className="text-stone-400">•</span>
               <span className="flex items-center gap-1.5">

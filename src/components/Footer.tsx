@@ -85,10 +85,10 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
             </div>
             <div>
               <h4 className="font-royal-title text-sm text-[#241A16] font-bold mb-1">
-                Authentic Jaipur Atelier
+                Jaipur Hand Block Heritage
               </h4>
               <p className="text-xs text-stone-600 leading-relaxed">
-                Hand block-printed in Bagru &amp; Sanganer artisan quarters using AZO-free botanical and colorfast reactive dyes.
+                Hand block-printed in Jaipur using carved woodblocks, natural indigo vats, and pure Indian cotton.
               </p>
             </div>
           </div>
@@ -113,10 +113,10 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
             </div>
             <div>
               <h4 className="font-royal-title text-sm text-[#241A16] font-bold mb-1">
-                Low MOQ &amp; Custom Orders
+                Wholesale &amp; Private Label
               </h4>
               <p className="text-xs text-stone-600 leading-relaxed">
-                Starting from 25 pieces with bespoke Sheesham block carvings, strike-offs, and custom woven brand tags.
+                MOQ is different for every product — it is clearly mentioned with each product in our catalogue. Custom brand tags supported.
               </p>
             </div>
           </div>
@@ -233,7 +233,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
             </a>
 
             <p className="text-xs text-stone-600 leading-relaxed pr-2">
-              Ramam Textiles is an authentic Jaipur heritage artisan house based in Rajasthan, India. We supply luxury boutiques, independent retailers, and travel lifestyle brands worldwide with handcrafted quilted duffle bags, vanity cosmetic pouches, and pure block-printed cotton fabrics.
+              Ramam Textiles manufactures hand block print quilted bags, pouches, and home textiles in Jaipur, Rajasthan. We supply boutiques, resellers, and brands worldwide with direct manufacturer sourcing and custom private label production.
             </p>
 
             {/* Newsletter / B2B Catalog Form */}

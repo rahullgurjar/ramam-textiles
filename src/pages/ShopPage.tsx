@@ -127,7 +127,7 @@ export const ShopPage: React.FC<ShopPageProps> = ({ onNavigate, initialCategory,
             Handcrafted Textile Catalog
           </h1>
           <p className="text-stone-700 font-royal-body text-base md:text-lg leading-relaxed">
-            Browse our Jaipur hand block-printed apparel, quilted duffles, vanity pouches, and running pure cotton yardage. Direct artisan pricing with worldwide DHL/FedEx export logistics.
+            Browse our Jaipur hand block-printed quilted bags, vanity pouches, and home textiles. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.
           </p>
         </div>
       </div>

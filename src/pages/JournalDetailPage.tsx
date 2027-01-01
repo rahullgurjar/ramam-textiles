@@ -594,6 +594,74 @@ export const JournalDetailPage: React.FC<JournalDetailPageProps> = ({ slug, onNa
         </section>
       )}
 
+      {/* Contextual Internal Links + Wholesale Catalogue WhatsApp CTA */}
+      <section className="bg-[#FAF5EE] rounded-3xl p-6 sm:p-8 border border-[#D4AF37]/40 shadow-sm space-y-4">
+        <div className="space-y-1">
+          <span className="text-[11px] font-royal-title uppercase tracking-widest text-[#9B332C] font-bold">
+            Explore Related Wholesale Collections
+          </span>
+          <h3 className="font-playfair text-xl font-bold text-[#241A16]">
+            Direct From Our Jaipur Manufacturing Workshop
+          </h3>
+        </div>
+
+        <ul className="space-y-2 text-sm font-royal-body text-[#241A16]">
+          {featuredProduct && (
+            <li>
+              <a
+                href={`/product/${featuredProduct.slug}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate(`/product/${featuredProduct.slug}`);
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="text-[#9B332C] font-semibold hover:underline"
+              >
+                {featuredProduct.name} — Wholesale Hand Block Print Specifications →
+              </a>
+            </li>
+          )}
+          <li>
+            <a
+              href="/collections/canvas-tote-bags"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/collections/canvas-tote-bags');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className="text-[#9B332C] font-semibold hover:underline"
+            >
+              Wholesale Quilted Tote &amp; Sling Bags Collection →
+            </a>
+          </li>
+          <li>
+            <a
+              href="/collections/home-living-decor"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/collections/home-living-decor');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className="text-[#9B332C] font-semibold hover:underline"
+            >
+              Wholesale Hand Block Print Home Textiles &amp; Cushion Covers →
+            </a>
+          </li>
+        </ul>
+
+        <div className="pt-2">
+          <a
+            href="https://wa.me/917014305557"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold font-royal-title uppercase tracking-wider shadow-md transition-colors"
+          >
+            <span>Get Wholesale Catalogue on WhatsApp</span>
+            <ArrowRight className="w-4 h-4" />
+          </a>
+        </div>
+      </section>
+
       {/* Official Atelier Instagram Spotlight Card */}
       <div className="bg-[#FAF0EB] rounded-3xl p-6 sm:p-7 border border-[#EACAC0] shadow-sm flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
         <div className="flex items-center gap-4">

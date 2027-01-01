@@ -9,93 +9,93 @@ export interface SEOProps {
 
 export const DEFAULT_SEO: Record<string, { title: string; description: string }> = {
   home: {
-    title: 'Ramam Textiles | Luxury Indian Textiles & Apparel Jaipur',
-    description: 'Ramam Textiles in Jaipur crafts luxury hand block prints, artisan apparel, quilted bags, and custom textiles for global fashion brands.'
+    title: 'Wholesale Hand Block Print Quilted Bags Manufacturer in Jaipur | Ramam Textiles',
+    description: 'Ramam Textiles, Jaipur — manufacturer of hand block print quilted bags, pouches and home textiles. Private label available, export to all countries. Ask for our wholesale catalogue.'
   },
   shop: {
-    title: 'Wholesale Catalog & Ready-To-Order SKUs | Ramam Textiles Jaipur',
-    description: 'Explore artisan quilted travel duffles, vanity pouches, laptop sleeves, and pure cotton fabrics. Low MOQ wholesale orders direct from Jaipur craftsmen.'
+    title: 'Wholesale Hand Block Print Bags, Pouches & Home Textiles Catalog | Ramam Textiles',
+    description: 'Explore hand block print quilted tote bags, sling bags, vanity pouches, and home textiles. MOQ differs per product in our wholesale catalogue — direct from Jaipur manufacturer.'
   },
   collections: {
-    title: 'Curated Sets & Heritage Editions | Ramam Textiles Jaipur',
-    description: 'Discover coordinated sets including quilted weekender bags, nesting cosmetic vanity trios, and artisan organizers block-printed with heritage Bagru and Sanganeri motifs.'
+    title: 'Wholesale Hand Block Print Collections — Jaipur Manufacturer | Ramam Textiles',
+    description: 'Wholesale hand block print quilted bags, pouches, and home textiles from our Jaipur manufacturer studio for boutiques, resellers, and private label brands worldwide.'
   },
   customManufacturing: {
-    title: 'Custom Garment Manufacturing & Private Label OEM | Ramam Textiles Jaipur',
-    description: 'Bespoke apparel production, custom wooden block carving, botanical dyeing, and private label packaging from our Jaipur atelier. Flexible minimums and global shipping.'
+    title: 'Custom Private Label Quilted Bags & Pouches Manufacturer Jaipur | Ramam Textiles',
+    description: 'Custom hand block print quilted bags, pouches, and home textiles manufacturing with custom wooden block carving, own logo tags, and private label packaging in Jaipur.'
   },
   bulkEnquiry: {
-    title: 'Bulk Order & Wholesale Quotation Request | Ramam Textiles Jaipur',
-    description: 'Submit your wholesale requirements for bulk production, custom printing runs, or private label catalog manufacturing. Get instant quotation and swatch proofs.'
+    title: 'Bulk Order & Wholesale Quotation Request | Ramam Textiles',
+    description: 'Submit wholesale requirements for bulk hand block print quilted bags, pouches, and home textiles. MOQ differs per product — request catalogue and quote from Jaipur.'
   },
   wholesale: {
-    title: 'Wholesale Buyer Portal & Direct Atelier Terms | Ramam Textiles Jaipur',
-    description: 'Access manufacturer FOB pricing, tiered volume discounts, fabric specifications, and custom branding services for retail boutiques and lifestyle brands.'
+    title: 'Wholesale Block Print Bags & Pouches — Bulk Order, Private Label | Ramam Textiles Jaipur',
+    description: 'Wholesale hand block print quilted bags and pouches direct from Jaipur manufacturer for boutiques, resellers and brands. MOQ differs per product, private label available.'
   },
   craftsmanship: {
-    title: 'The Bagru & Sanganer Handblock Printing Heritage | Ramam Textiles Jaipur',
-    description: 'Explore the 400-year-old artisanal process of hand block carving, botanical mud-resist Dabu dyeing, pure river washing, and traditional sun curing in Rajasthan.'
+    title: 'Bagru & Sanganer Hand Block Printing Heritage | Ramam Textiles',
+    description: 'Explore the 400-year-old artisanal process of hand block carving, botanical mud-resist Dabu dyeing, river washing, and sun curing for quilted bags and home textiles in Jaipur.'
   },
   about: {
-    title: 'About Ramam Textiles | Authentic Jaipur Artisan Atelier & Workshop',
-    description: 'Meet the heritage craftsmen and master printers behind Ramam Textiles. Preserving traditional Indian textile arts while meeting rigorous international export standards.'
+    title: 'About Ramam Textiles | Hand Block Print Manufacturer in Jaipur',
+    description: 'Meet the Jaipur artisans and block printers behind Ramam Textiles, manufacturing hand block print quilted bags, pouches, and home textiles for global boutiques.'
   },
   lookbook: {
-    title: 'Editorial Lookbook & Lifestyle Catalog | Ramam Textiles Jaipur',
-    description: 'High-fashion editorial showcase of handcrafted quilted cotton duffles, tote bags, and vanity pouches styled in Jaipur palatial architecture.'
+    title: 'Editorial Lookbook — Quilted Bags, Pouches & Home Textiles | Ramam Textiles',
+    description: 'Visual lookbook of handcrafted quilted cotton tote bags, sling bags, vanity pouches, and home textiles styled in Jaipur.'
   },
   blog: {
     title: 'Jaipur Artisan Textile Blog & Sourcing Guides | Ramam Textiles',
-    description: 'Expert technical guides on authentic Jaipur hand block printing, Bagru Dabu indigo dyeing, pure mulmul cotton sourcing, and private label apparel manufacturing.'
+    description: 'Expert technical guides on Jaipur hand block printing, Bagru Dabu indigo dyeing, pure cotton quilting, and wholesale sourcing for boutiques and brands.'
   },
   journal: {
     title: 'Textile Sourcing Journal & Artisan Insights | Ramam Textiles',
-    description: 'Practical guides and deep dives on sourcing pure Indian cotton, discerning authentic woodblock prints, caring for botanical dyes, and private label best practices.'
+    description: 'Practical guides on sourcing pure Indian cotton, verifying authentic woodblock prints, caring for natural dyes, and private label wholesale ordering.'
   },
   contact: {
-    title: 'Contact Jaipur Atelier & Production Workshop | Ramam Textiles',
-    description: 'Direct communication desk for international buyers, retail store owners, and custom manufacturing inquiries. Visit our Jaipur workshop or schedule a video call.'
+    title: 'Contact Jaipur Manufacturer — WhatsApp & Wholesale Desk | Ramam Textiles',
+    description: 'Contact Ramam Textiles in Jaipur, Rajasthan for wholesale quilted bags, pouches, and home textiles. Reach us on WhatsApp +91 70143 05557 or ramamtextiles@gmail.com.'
   },
   trackOrder: {
-    title: 'Track Consignment & Production Dispatch | Ramam Textiles',
-    description: 'Real-time production and international courier tracking for wholesale textile consignments and custom manufacturing orders dispatched from Jaipur.'
+    title: 'Track Wholesale Consignment & Dispatch | Ramam Textiles',
+    description: 'Production and courier dispatch tracking for wholesale quilted bags, pouches, and home textiles shipped from Jaipur.'
   },
   faq: {
-    title: 'Frequently Asked Questions & Buyer Knowledge Base | Ramam Textiles',
-    description: 'Clear answers on minimum order quantities, physical swatch sampling, payment terms, international air cargo transit times, and custom brand labeling.'
+    title: 'Wholesale FAQ & Buyer Guide — MOQ, Catalogue & Export | Ramam Textiles',
+    description: 'Answers on product-wise catalogue MOQ, custom designs, private label tags, payment terms, and worldwide shipping from our Jaipur workshop.'
   },
   legal: {
     title: 'Customer Protection, Shipping Terms & Policies | Ramam Textiles',
-    description: 'Comprehensive guidelines on international worldwide shipping, quality guarantees, wholesale terms, sample approval safeguards, and customer privacy.'
+    description: 'Guidelines on international shipping, wholesale order policies, quality checks, and customer privacy at Ramam Textiles Jaipur.'
   },
   admin: {
-    title: 'Atelier Staff Console & Admin Verification | Ramam Textiles',
-    description: 'Authorized administrative terminal for lead reconciliation, Google Sheets order tracking, and export dispatch verification.'
+    title: 'Atelier Staff Console & Admin Portal | Ramam Textiles',
+    description: 'Authorized staff portal for catalog administration, editorial publishing, and order inquiry management at Ramam Textiles.'
   },
-  // Master SEO Clusters from WEBSITE CLUSTER SERP & METADATA DIRECTORY.xlsx
+  // Master SEO Clusters
   clusterBlockPrintFabrics: {
-    title: 'Hand Block Print Fabrics & Artisan Textiles | Buy Online',
-    description: 'Explore authentic hand block print, Ajrakh, and Dabu artisan cotton fabrics. Ethical craftsmanship, vibrant natural dyes, and custom yardage. Shop today!'
+    title: 'Wholesale Hand Block Print Fabrics — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print cotton fabrics direct from our Jaipur manufacturer workshop for boutiques, resellers, and brands with private label and custom block printing.'
   },
   clusterApparelEthnicWear: {
-    title: 'Block Print Apparel & Ethnic Wear Collections',
-    description: 'Discover handcrafted block print kurtis, ethnic dresses, and breathable artisan garments. Premium organic cotton fabrics tailored for elegance. Browse now!'
+    title: 'Wholesale Handcrafted Cotton Layers & Artisanal Styles — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print cotton pouches, quilted accessories, and artisanal layers direct from Jaipur manufacturer for boutiques and resellers with private label options.'
   },
   clusterCanvasToteBags: {
-    title: 'Canvas Tote Bags Wholesale & Custom Printed Totes',
-    description: 'Shop eco-friendly canvas tote bags in bulk. Customizable block prints, heavy-duty cotton, and wholesale manufacturing pricing. Request your instant quote!'
+    title: 'Wholesale Quilted Tote & Sling Bags — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print quilted tote bags, sling bags, and cotton carryalls from our Jaipur manufacturer for boutiques, resellers, and private label brands.'
   },
   clusterWholesaleBulkFabrics: {
-    title: 'Wholesale Fabric Suppliers & Bulk Textile Manufacturing',
-    description: 'Source wholesale apparel and artisan fabric direct from manufacturers. Low MOQs, global door-to-door delivery, and factory pricing. Partner with us today!'
+    title: 'Wholesale Bulk Hand Block Print Textiles — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print quilted bags, pouches, and home textiles direct from Jaipur manufacturer for boutiques, resellers, and bulk private label sourcing.'
   },
   clusterHomeLivingDecor: {
-    title: 'Handcrafted Home Decor & Block Print Living Furnishings',
-    description: 'Elevate your living space with artisanal block print cushion covers, throws, table linens, and heavy upholstery fabrics. Bring craft home—order online!'
+    title: 'Wholesale Block Print Home Textiles — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand block print home textiles including cushion covers, table runners, placemats, and napkins from our Jaipur manufacturer for boutiques, resellers, and private label stores.'
   },
   clusterCraftDiySupplies: {
-    title: 'Carved Wooden Printing Blocks & DIY Textile Craft Kits',
-    description: 'Shop hand-carved wooden textile printing blocks, felt sheets, and premium DIY fabric materials. Perfect for printmakers and artisans. Start crafting today!'
+    title: 'Wholesale Carved Wooden Printing Blocks & Craft Kits — Hand Block Print | Ramam Textiles',
+    description: 'Wholesale hand-carved wooden printing blocks and craft kits direct from our Jaipur manufacturer for boutiques, studios, resellers, and private label workshops.'
   }
 };
 

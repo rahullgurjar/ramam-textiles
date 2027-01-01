@@ -59,11 +59,11 @@ export const CustomManufacturingPage: React.FC<CustomManufacturingPageProps> = (
           </div>
 
           <h1 className="font-playfair text-3xl sm:text-5xl font-bold tracking-tight text-[#241A16] leading-tight">
-            Bring Your Apparel &amp; Textile Visions to Life in Jaipur
+            Custom Hand Block Quilted Bags, Pouches &amp; Home Textiles in Jaipur
           </h1>
 
           <p className="text-stone-700 font-royal-body text-base sm:text-lg leading-relaxed">
-            From custom wooden block carving to full-scale garment manufacturing, we partner with emerging fashion labels, luxury boutiques, and global retailers. Low minimums, certified eco dyes, and reliable turnaround.
+            From custom wooden block carving to private label quilted bags, pouches, and home textiles, we partner with boutiques, resellers, and lifestyle brands worldwide.
           </p>
 
           <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3.5 pt-2">

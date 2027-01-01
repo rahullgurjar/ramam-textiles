@@ -60,13 +60,13 @@ export const PRODUCTS: Product[] = [
       'Channel quilted with soft shock-absorbing batting',
       'Candy-striped piping with matching pull handle',
       'Smooth heavy-duty zip closure with lined interior',
-      'Custom brand label stitching available on MOQ 25 pcs'
+      'Private label brand tag stitching and custom packaging available'
     ],
     specifications: {
       fabric: '100% Combed Cambric Cotton 60s',
       gsm: '220 GSM (Quilted with batting)',
       dimensions: '8.5" L x 4.5" W x 4.5" H',
-      dyeType: 'Azo-Free Pigment Screen & Hand Block Stamp',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Spot clean or gentle cold hand wash; do not tumble dry',
       origin: 'Jaipur, Rajasthan, India',
       packaging: 'Individually polybagged; 50 pcs per export master carton',
@@ -114,7 +114,7 @@ export const PRODUCTS: Product[] = [
       fabric: 'Heavy Cotton Canvas (100% Pure Cotton with Dense Batting)',
       gsm: '280 GSM composite',
       dimensions: '13.5" Length x 6.5" Width x 5.5" Height',
-      dyeType: 'Azo-Free Reactive Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Wipe clean with damp cloth; hand wash cold inside out',
       origin: 'Jaipur, Rajasthan, India',
       packaging: 'Packed with shape-retaining foam; 25 pcs per master carton',
@@ -162,7 +162,7 @@ export const PRODUCTS: Product[] = [
       fabric: '100% Combed Cambric Cotton 60s with Poly Batting',
       gsm: '220 GSM',
       dimensions: 'Large (10"x6"x4.5"), Medium (8.5"x5"x3.5"), Small (7"x4"x3")',
-      dyeType: 'Certified Azo-Free Fast Pigment',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Spot clean or hand wash cold; line dry in shade',
       origin: 'Sanganer, Jaipur, Rajasthan, India',
       packaging: 'Nested set tied with jute ribbon & brand cardstock tag; 25 sets/carton',
@@ -258,7 +258,7 @@ export const PRODUCTS: Product[] = [
       fabric: '100% Pure Cotton with Natural Breathable Batting',
       gsm: '240 GSM',
       dimensions: 'Large (10.5"x6.5"x4.5"), Medium (8.5"x5"x4"), Small (7"x4"x3")',
-      dyeType: 'Azo-Free Non-Toxic Botanical Fast Inks',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Cold wash gentle cycle; air dry naturally',
       origin: 'Jaipur, Rajasthan, India',
       packaging: 'Individually banded & boxed; 25 sets per master export box',
@@ -306,7 +306,7 @@ export const PRODUCTS: Product[] = [
       fabric: '100% Combed Cambric Cotton 60s with Poly Batting',
       gsm: '230 GSM',
       dimensions: 'Large (10.5"x6"x4.5"), Medium (8.5"x5"x4"), Small (7"x4"x3")',
-      dyeType: 'Certified Fast Azo-Free Pigment Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Cold hand wash gentle; dry flat in shade',
       origin: 'Jaipur, Rajasthan, India',
       packaging: 'Nested 3-piece bundle with cardstock wrap; 25 sets per master carton',
@@ -450,7 +450,7 @@ export const PRODUCTS: Product[] = [
       fabric: 'Heavy 100% Pure Cotton Canvas (280+ GSM Quilted)',
       gsm: '320 GSM composite',
       dimensions: '19" Length x 10" Diameter x 10" Height',
-      dyeType: 'Natural Indigo Vat & Azo-Free Reactive Dyes',
+      dyeType: 'Natural Indigo Vat & Botanical Fast Dyes',
       washCare: 'Cold water spot clean or gentle machine wash inside out',
       origin: 'Bagru / Jaipur, Rajasthan, India',
       packaging: 'Packed with silica gel & moisture barrier; 20 pcs per export carton',
@@ -498,7 +498,7 @@ export const PRODUCTS: Product[] = [
       fabric: '100% Pure Cotton with Dense Poly-Cotton Batting',
       gsm: '300 GSM composite',
       dimensions: '18" Length x 10" Diameter x 9.5" Height',
-      dyeType: 'Azo-Free Non-Toxic Fast Pigments',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Cold wash gentle cycle; air dry naturally',
       origin: 'Jaipur, Rajasthan, India',
       packaging: 'Individually wrapped with barcode label; 20 pcs per carton',
@@ -546,7 +546,7 @@ export const PRODUCTS: Product[] = [
       fabric: '100% Combed Mulmul & Cambric Cotton',
       gsm: '240 GSM (Quilted with soft inner filling)',
       dimensions: '16" Height x 14" Width x 5" Base Gusset',
-      dyeType: 'Certified Azo-Free Eco Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash; dry in shade',
       origin: 'Sanganer, Jaipur, India',
       packaging: 'Flat packed with tissue; 30 pcs per export master carton',
@@ -690,9 +690,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Tote Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 18 x 14 x 6 in, 16 x 14 x 5 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Tote Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 18 x 14 x 6 in, 16 x 14 x 5 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 18 x 14 x 6 in, 16 x 14 x 5 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -701,7 +701,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '18 x 14 x 6 in | 16 x 14 x 5 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -746,9 +746,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Shoulder Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 9 x 5 x 3 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Shoulder Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 9 x 5 x 3 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 9 x 5 x 3 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -757,7 +757,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '9 x 5 x 3 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -802,9 +802,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Sling Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 10 x 7 x 4 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Sling Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 10 x 7 x 4 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 10 x 7 x 4 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -813,7 +813,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '10 x 7 x 4 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -858,9 +858,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Backpack stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 10 x 12 in, 14 x 12 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Backpack stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 10 x 12 in, 14 x 12 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 10 x 12 in, 14 x 12 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -869,7 +869,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '10 x 12 in | 14 x 12 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -914,9 +914,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Laptop Sleeve stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 13 in, 14 in, 16 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Laptop Sleeve stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 13 in, 14 in, 16 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 13 in, 14 in, 16 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -925,7 +925,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '13 in | 14 in | 16 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -970,9 +970,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Duffel Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 18 x 11 x 9 in, 20 x 12 x 10 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Duffel Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 18 x 11 x 9 in, 20 x 12 x 10 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 18 x 11 x 9 in, 20 x 12 x 10 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -981,7 +981,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '18 x 11 x 9 in | 20 x 12 x 10 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1026,9 +1026,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Mini Duffel Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 12 x 7 x 6 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Mini Duffel Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 12 x 7 x 6 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 12 x 7 x 6 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1037,7 +1037,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '12 x 7 x 6 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1082,9 +1082,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Mom Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 21 x 15 x 2.5 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Mom Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 21 x 15 x 2.5 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 21 x 15 x 2.5 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1093,7 +1093,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '21 x 15 x 2.5 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1138,9 +1138,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Yoga Mat Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 30 x 6 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Yoga Mat Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 30 x 6 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 30 x 6 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1149,7 +1149,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '30 x 6 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1194,9 +1194,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Mini Tote Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 12 x 12 x 5 in, 13 x 11 x 5 in, 9 x 11 x 5 in with a low wholesale MOQ of 15 pcs.',
+    description: 'Handcrafted Jaipur block-printed Mini Tote Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 12 x 12 x 5 in, 13 x 11 x 5 in, 9 x 11 x 5 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 15 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 12 x 12 x 5 in, 13 x 11 x 5 in, 9 x 11 x 5 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1205,7 +1205,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '12 x 12 x 5 in | 13 x 11 x 5 in | 9 x 11 x 5 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1220,7 +1220,7 @@ export const PRODUCTS: Product[] = [
     slug: 'toiletry-pouch',
     name: 'Quilted Cotton Toiletry Pouch',
     sku: 'RT-CAT-11',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Toiletry Pouches',
     images: [
@@ -1250,9 +1250,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Toiletry Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 10 x 5 x 5 in, 9 x 4 x 4 in, 6 x 4 x 4 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Toiletry Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 10 x 5 x 5 in, 9 x 4 x 4 in, 6 x 4 x 4 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 10 x 5 x 5 in, 9 x 4 x 4 in, 6 x 4 x 4 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1261,7 +1261,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '10 x 5 x 5 in | 9 x 4 x 4 in | 6 x 4 x 4 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1276,7 +1276,7 @@ export const PRODUCTS: Product[] = [
     slug: 'vanity-bag',
     name: 'Quilted Cotton Vanity Bag',
     sku: 'RT-CAT-12',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Vanity Bags',
     images: [
@@ -1306,9 +1306,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Vanity Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 10 x 7 x 5 in with a low wholesale MOQ of 15 pcs.',
+    description: 'Handcrafted Jaipur block-printed Vanity Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 10 x 7 x 5 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 15 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 10 x 7 x 5 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1317,7 +1317,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '10 x 7 x 5 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1332,7 +1332,7 @@ export const PRODUCTS: Product[] = [
     slug: 'shaving-man-pouch',
     name: 'Quilted Cotton Shaving Man Pouch',
     sku: 'RT-CAT-13',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Travel Grooming Pouches',
     images: [
@@ -1362,9 +1362,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Shaving Man Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 10 x 6 x 4 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Shaving Man Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 10 x 6 x 4 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 10 x 6 x 4 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1373,7 +1373,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '10 x 6 x 4 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1418,9 +1418,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Dyson Styler Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 16 x 6 x 6 in, 13 x 5 x 5 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Dyson Styler Bag stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 16 x 6 x 6 in, 13 x 5 x 5 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 16 x 6 x 6 in, 13 x 5 x 5 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1429,7 +1429,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '16 x 6 x 6 in | 13 x 5 x 5 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1444,7 +1444,7 @@ export const PRODUCTS: Product[] = [
     slug: 'pencil-pouch',
     name: 'Quilted Cotton Pencil Pouch',
     sku: 'RT-CAT-15',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Stationery Pouches',
     images: [
@@ -1474,9 +1474,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Pencil Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 9 x 3.5 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Pencil Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 9 x 3.5 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 9 x 3.5 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1485,7 +1485,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '9 x 3.5 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1500,7 +1500,7 @@ export const PRODUCTS: Product[] = [
     slug: 'flat-pouch',
     name: 'Quilted Cotton Flat Pouch',
     sku: 'RT-CAT-16',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Flat Cosmetic Pouches',
     images: [
@@ -1530,9 +1530,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Flat Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 10 x 8 in, 8 x 6 in, 5 x 7 in, 5 x 4 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Flat Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 10 x 8 in, 8 x 6 in, 5 x 7 in, 5 x 4 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 10 x 8 in, 8 x 6 in, 5 x 7 in, 5 x 4 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1541,7 +1541,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '10 x 8 in | 8 x 6 in | 5 x 7 in | 5 x 4 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1556,7 +1556,7 @@ export const PRODUCTS: Product[] = [
     slug: 'flat-scalloped-pouch',
     name: 'Quilted Cotton Flat Scalloped Pouch',
     sku: 'RT-CAT-17',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Scalloped Pouches',
     images: [
@@ -1586,9 +1586,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Flat Scalloped Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 9 x 6 in, 8 x 6 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Flat Scalloped Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 9 x 6 in, 8 x 6 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 9 x 6 in, 8 x 6 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1597,7 +1597,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '9 x 6 in | 8 x 6 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1612,7 +1612,7 @@ export const PRODUCTS: Product[] = [
     slug: 'dumpling-frill-pouch',
     name: 'Quilted Cotton Dumpling & Frill Pouch',
     sku: 'RT-CAT-18',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Frill Pouches',
     images: [
@@ -1642,9 +1642,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Dumpling & Frill Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 8 x 6 x 4 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Dumpling & Frill Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 8 x 6 x 4 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 8 x 6 x 4 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1653,7 +1653,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '8 x 6 x 4 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1668,7 +1668,7 @@ export const PRODUCTS: Product[] = [
     slug: 'jewellery-pouch',
     name: 'Quilted Cotton Jewellery Pouch',
     sku: 'RT-CAT-19',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Jewellery Organizers',
     images: [
@@ -1698,9 +1698,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Jewellery Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 18 x 9 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Jewellery Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 18 x 9 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 18 x 9 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1709,7 +1709,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '18 x 9 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1724,7 +1724,7 @@ export const PRODUCTS: Product[] = [
     slug: 'small-coin-pouch',
     name: 'Quilted Cotton Small Coin Pouch',
     sku: 'RT-CAT-20',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
     subcategory: 'Coin Pouches',
     images: [
@@ -1754,9 +1754,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Small Coin Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 4 in, 6 in with a low wholesale MOQ of 100 pcs.',
+    description: 'Handcrafted Jaipur block-printed Small Coin Pouch stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 4 in, 6 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 100 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 4 in, 6 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1765,7 +1765,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '4 in | 6 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1810,9 +1810,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Wine Bottle Cover stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 13 x 4 x 4 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Wine Bottle Cover stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 13 x 4 x 4 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 13 x 4 x 4 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1821,7 +1821,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '13 x 4 x 4 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -1836,9 +1836,9 @@ export const PRODUCTS: Product[] = [
     slug: 'jacket-half-sleeve',
     name: 'Quilted Cotton Half-Sleeve Jacket',
     sku: 'RT-CAT-22A',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
-    subcategory: 'Quilted Apparel',
+    subcategory: 'Quilted Accessories',
     images: [
       '/products/catalog/jacket-half-sleeve/v01.jpg',
       '/products/catalog/jacket-half-sleeve/v02.jpg',
@@ -1862,9 +1862,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Half-Sleeve Jacket stitched with quilted Cotton and Fiber construction. Available across 10 distinct print & colour variants in sizes S, M, L with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Half-Sleeve Jacket stitched with quilted Cotton and Fiber construction. Available across 10 distinct print & colour variants in sizes S, M, L. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: S, M, L',
       'Material: Cotton and Fiber hand-quilted construction',
       '10 artisanal hand block-print color variants ready for selection',
@@ -1873,12 +1873,12 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: 'S | M | L',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
     },
-    tags: ['Quilted Cotton Half-Sleeve Jacket', 'Quilted Apparel', 'Ramam Textiles', 'Jaipur Block Print', 'Cotton and Fiber', 'Wholesale'],
+    tags: ['Quilted Cotton Half-Sleeve Jacket', 'Quilted Cotton', 'Ramam Textiles', 'Jaipur Block Print', 'Cotton and Fiber', 'Wholesale'],
     inStock: true,
     isFeatured: true,
     isNew: true
@@ -1888,9 +1888,9 @@ export const PRODUCTS: Product[] = [
     slug: 'jacket-full-sleeve',
     name: 'Quilted Cotton Full-Sleeve Jacket',
     sku: 'RT-CAT-22B',
-    collection: 'Artisan Pouches & Apparel Collection',
+    collection: 'Artisan Pouches & Quilted Collection',
     category: 'women',
-    subcategory: 'Quilted Apparel',
+    subcategory: 'Quilted Accessories',
     images: [
       '/products/catalog/jacket-full-sleeve/v01.jpg',
       '/products/catalog/jacket-full-sleeve/v02.jpg',
@@ -1918,9 +1918,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Full-Sleeve Jacket stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes S, M, L with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Full-Sleeve Jacket stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes S, M, L. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: S, M, L',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1929,12 +1929,12 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: 'S | M | L',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
     },
-    tags: ['Quilted Cotton Full-Sleeve Jacket', 'Quilted Apparel', 'Ramam Textiles', 'Jaipur Block Print', 'Cotton and Fiber', 'Wholesale'],
+    tags: ['Quilted Cotton Full-Sleeve Jacket', 'Quilted Cotton', 'Ramam Textiles', 'Jaipur Block Print', 'Cotton and Fiber', 'Wholesale'],
     inStock: true,
     isFeatured: true,
     isNew: true
@@ -1974,9 +1974,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Festive Stockings stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 18 in, 16 in with a low wholesale MOQ of 20 pcs.',
+    description: 'Handcrafted Jaipur block-printed Festive Stockings stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 18 in, 16 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 20 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 18 in, 16 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -1985,7 +1985,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '18 in | 16 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -2030,9 +2030,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Cushion Cover stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 20 x 20 in, 18 x 18 in, 16 x 16 in with a low wholesale MOQ of 10 pcs.',
+    description: 'Handcrafted Jaipur block-printed Cushion Cover stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in sizes 20 x 20 in, 18 x 18 in, 16 x 16 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 10 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Sizes: 20 x 20 in, 18 x 18 in, 16 x 16 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -2041,7 +2041,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '20 x 20 in | 18 x 18 in | 16 x 16 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -2086,9 +2086,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Table Mat & Runner Set stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size Mat 18 x 12 in, Runner 90 x 14 in with a low wholesale MOQ of 5 Sets.',
+    description: 'Handcrafted Jaipur block-printed Table Mat & Runner Set stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size Mat 18 x 12 in, Runner 90 x 14 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 5 Sets for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: Mat 18 x 12 in, Runner 90 x 14 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -2097,7 +2097,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: 'Mat 18 x 12 in, Runner 90 x 14 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -2142,9 +2142,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Dining Placemat stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 18 x 12 in with a low wholesale MOQ of 40 pcs.',
+    description: 'Handcrafted Jaipur block-printed Dining Placemat stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 18 x 12 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 40 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 18 x 12 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -2153,7 +2153,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '18 x 12 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true
@@ -2198,9 +2198,9 @@ export const PRODUCTS: Product[] = [
     customizationAvailable: true,
     privateLabelAvailable: true,
     leadTime: '12-18 Days',
-    description: 'Handcrafted Jaipur block-printed Napkin stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 20 x 20 in with a low wholesale MOQ of 40 pcs.',
+    description: 'Handcrafted Jaipur block-printed Napkin stitched with quilted Cotton and Fiber construction. Available across 14 distinct print & colour variants in size 20 x 20 in. MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
     highlights: [
-      'MOQ: 40 Pieces for B2B wholesale & private label orders',
+      'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       'Available Size: 20 x 20 in',
       'Material: Cotton and Fiber hand-quilted construction',
       '14 artisanal hand block-print color variants ready for selection',
@@ -2209,7 +2209,7 @@ export const PRODUCTS: Product[] = [
     specifications: {
       fabric: 'Cotton and Fiber',
       dimensions: '20 x 20 in',
-      dyeType: 'AZO-Free & Botanical Block Print Dyes',
+      dyeType: 'Botanical & Colorfast Block Print Dyes',
       washCare: 'Gentle cold hand wash or spot clean; line dry in shade',
       origin: 'Jaipur, Rajasthan, India',
       exportReady: true

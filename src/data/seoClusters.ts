@@ -54,32 +54,32 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
     clusterHub: 'Block Print & Artisan Textiles',
     targetPageType: 'Collection / Pillar Hub',
     mainTargetKeyword: 'hand block print fabric',
-    seoTitle: 'Hand Block Print Fabrics & Artisan Textiles | Buy Online',
-    titleLength: 56,
-    metaDescription: 'Explore authentic hand block print, Ajrakh, and Dabu artisan cotton fabrics. Ethical craftsmanship, vibrant natural dyes, and custom yardage. Shop today!',
-    descriptionLength: 153,
+    seoTitle: 'Wholesale Hand Block Print Fabrics — Hand Block Print | Ramam Textiles',
+    titleLength: 69,
+    metaDescription: 'Wholesale hand block print cotton fabrics direct from our Jaipur manufacturer for boutiques, resellers, and private label brands. Pure Indian cotton yardage exported globally.',
+    descriptionLength: 179,
     monthlySearchVolume: 248000,
     keywordCount: 171,
     heroImage: '/products/duffle-indigo.jpg',
-    tagline: 'Centuries-old Rajasthani block carving, natural indigo mud resist, and pure handloom yardage.',
-    h1: 'Hand Block Print Fabrics & Artisan Textiles Direct from Jaipur',
+    tagline: 'Rajasthani woodblock carving, natural indigo mud resist, and pure cotton yardage.',
+    h1: 'Wholesale Hand Block Print Fabrics, Direct from Jaipur Manufacturer',
     h2s: [
-      'Authentic Jaipur Hand Block Printing Heritage',
-      'Ajrakh, Dabu & Sanganeri Fabric Collections by the Meter',
-      'Technical Fabric Weights: 60s Mulmul to 20s Heavy Cambric',
-      'Wholesale Bolt Sourcing & Low MOQ Custom Dyeing'
+      'Jaipur Hand Block Printing Heritage',
+      'Ajrakh, Dabu & Sanganeri Cotton Collections',
+      'Fabric Specifications for Quilted Bags, Pouches & Home Textiles',
+      'Wholesale Sourcing & Catalogue MOQ Policy'
     ],
     h3s: [
-      '100% GOTS Organic Cotton Batting & Fabric Bases',
+      '100% Pure Indian Cotton & Quilted Batting Bases',
       'Fermented Indigo, Alizarin Red & Botanical Dyes',
-      'AZO-Free Eco-Certified Fastness Standards (ISO 105)'
+      'Colorfast Botanical & Natural Mordant Standards'
     ],
-    introParagraph: 'Welcome to Ramam Textiles’ premier artisan yardage hub. Each meter of our hand block printed fabric is stamped by master Chippa artisans in Bagru and Sanganer using hand-carved teak woodblocks and natural plant-derived dyes. Whether you require exquisite double-sided Ajrakh geometric prints, mud-resist Dabu indigo, or airy Sanganeri florals, we supply high-grade yardage for independent designers, ateliers, and global fashion labels.',
+    introParagraph: 'Welcome to Ramam Textiles’ hand block printed cotton hub in Jaipur. Our artisans stamp pure cotton textiles for quilted bags, pouches, home textiles, and custom wholesale orders for boutiques, resellers, and private label brands.',
     textileSpecs: {
-      material: '100% Pure Indian Cotton (Mulmul, Cambric, Cotton Silk & Chanderi)',
-      weaveGsm: '60 GSM (Mulmul) to 180 GSM (Heavy Cambric & Sheeting)',
-      dyeType: 'Pure Fermented Botanical Indigo, Harda, Alum & AZO-Free Reactive Dyes',
-      moq: '25 Meters per print/colorway (Low Atelier MOQ)',
+      material: '100% Pure Indian Cotton (Mulmul, Cambric, Duck Canvas & Quilted Cotton)',
+      weaveGsm: '60 GSM (Mulmul) to 280+ GSM (Heavy Canvas & Quilted Bases)',
+      dyeType: 'Fermented Botanical Indigo, Harda, Alum & Colorfast Block Dyes',
+      moq: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       leadTime: 'Ready inventory ships in 24-48 hrs; Custom yardage runs 10-18 business days'
     },
     subThemes: [
@@ -109,29 +109,29 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
         description: 'Mythological narrative prints, peacocks, tree of life, and floral vine patterns stamped with natural tannins and milk-cured cotton.'
       },
       {
-        name: 'Hand Block Cotton & Silk',
-        topKeywords: ['hand block print cotton fabric', 'block print silk fabric', 'block print linen fabric', 'cotton block print fabric wholesale', 'indian block print fabric'],
-        description: 'High thread-count cambric cotton, breezy mulmul, chanderi, and modal silk yardage tailored for luxury apparel and home textiles.'
+        name: 'Hand Block Cotton Yardage',
+        topKeywords: ['hand block print cotton fabric', 'block print linen fabric', 'cotton block print fabric wholesale', 'indian block print fabric'],
+        description: 'High thread-count cambric cotton, breezy mulmul, and cotton linen yardage tailored for quilted bags, pouches, and home textiles.'
       }
     ],
     faqs: [
       {
-        question: 'What is the minimum order quantity (MOQ) for hand block printed fabric yardage?',
-        answer: 'For in-stock catalog yardage, our minimum order quantity is just 25 meters. For custom woodblock development or bespoke colorway dyeing, the MOQ is 50 meters per colorway.'
+        question: 'What is the minimum order quantity (MOQ) for hand block printed fabric?',
+        answer: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.'
       },
       {
-        question: 'Are the dyes colorfast and safe for skin and export?',
-        answer: 'Yes. All our natural botanical dyes are carefully fixed with organic mordants (harda and alum), and our modern commercial colorways use strictly AZO-Free, EU REACH-compliant reactive dyes with an ISO 105 colorfastness rating of Grade 4+.'
+        question: 'Are the dyes colorfast and reliable for wholesale buyers?',
+        answer: 'Yes. All our botanical and natural block dyes are carefully fixed with traditional mordants (harda and alum) for lasting colorfastness.'
       },
       {
-        question: 'Can I order fabric swatch booklets before placing a bulk yardage order?',
+        question: 'Can I order fabric swatch booklets before placing a bulk order?',
         answer: 'Absolutely. We offer curated Physical Fabric Swatch Kits containing swatches of 60s mulmul, 40s cambric, Dabu indigo, Ajrakh, and quilted cotton batting with express international DHL/FedEx delivery.'
       }
     ],
     relatedClusters: [
-      { slug: 'apparel-ethnic-wear', name: 'Apparel & Ethnic Wear Collections' },
-      { slug: 'wholesale-bulk-fabrics', name: 'Wholesale Fabric Suppliers & Bulk Manufacturing' },
-      { slug: 'canvas-tote-bags', name: 'Canvas Tote Bags Wholesale' }
+      { slug: 'apparel-ethnic-wear', name: 'Artisanal Pouches & Soft Carryalls' },
+      { slug: 'wholesale-bulk-fabrics', name: 'Wholesale Bulk Hand Block Print Textiles' },
+      { slug: 'canvas-tote-bags', name: 'Wholesale Quilted Tote & Sling Bags' }
     ]
   },
 
@@ -139,76 +139,76 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
     id: 'cluster-2',
     slug: 'apparel-ethnic-wear',
     path: '/collections/apparel-ethnic-wear',
-    clusterHub: 'Apparel & Ethnic Wear',
+    clusterHub: 'Artisanal Pouches & Soft Carryalls',
     targetPageType: 'Category Page',
-    mainTargetKeyword: 'block print ethnic wear apparel',
-    seoTitle: 'Block Print Apparel & Ethnic Wear Collections',
-    titleLength: 45,
-    metaDescription: 'Discover handcrafted block print kurtis, ethnic dresses, and breathable artisan garments. Premium organic cotton fabrics tailored for elegance. Browse now!',
-    descriptionLength: 155,
+    mainTargetKeyword: 'wholesale hand block print bags pouches',
+    seoTitle: 'Wholesale Hand Block Print Pouches & Soft Carryalls — Hand Block Print | Ramam Textiles',
+    titleLength: 85,
+    metaDescription: 'Wholesale hand block print quilted pouches, toiletry organizers, and travel sets from our Jaipur manufacturer for boutiques, resellers, and private label collections.',
+    descriptionLength: 162,
     monthlySearchVolume: 47400,
     keywordCount: 76,
     heroImage: '/products/duffle-kantha-patchwork.jpg',
-    tagline: 'Breathable artisan kurtis, dresses, and coordinate sets tailored with authentic Jaipur prints.',
-    h1: 'Block Print Apparel & Handcrafted Ethnic Wear Collections',
+    tagline: 'Channel-quilted pouches, vanity sets, and travel accessories handcrafted in Jaipur.',
+    h1: 'Wholesale Hand Block Print Pouches & Quilted Accessories',
     h2s: [
-      'Artisan Tailored Kurtis, Tunics & Boho Resort Dresses',
-      'Hand Block Printed Cotton Sarees & Kota Doria Drapes',
-      'Unstitched Jaipuri Suit Material with Pure Mulmul Dupattas',
-      'Private Label OEM Garment Manufacturing with Custom Branding'
+      'Quilted Cosmetic Pouches & Nesting Vanity Organizers',
+      'Sanganeri Floral & Bagru Indigo Travel Bags',
+      'Pure Cotton Quilted Storage & Everyday Pouches',
+      'Private Label Tags, Own Design & Custom Wholesale'
     ],
     h3s: [
-      'Pre-Shrunk Sanforized Organic Cotton 60s & 40s',
-      'Reinforced French Seams & Premium Tailoring Standards',
-      'Custom Woven Tags, Hangtags & Eco-Packaging'
+      '100% Pure Indian Cotton with Soft Batting',
+      'Reinforced Stitching & Heavy-Duty Brass Zippers',
+      'Custom Woven Brand Tags & Boutique Packaging'
     ],
-    introParagraph: 'Step into effortless artisan elegance with Ramam Textiles’ apparel and ethnic wear collection. Handcrafted from 100% breathable Jaipur cotton, our garments feature authentic Sanganeri motifs, Bagru indigo prints, and hand-embroidered Kantha accents. Designed for resort boutiques, conscious fashion labels, and modern retail collections, every garment combines royal Indian heritage with contemporary relaxed silhouettes.',
+    introParagraph: 'Ramam Textiles manufactures hand block print quilted bags, pouches, and home textiles in Jaipur. This curated line highlights boutique-ready quilted organizers, vanity bags, and travel carryalls crafted for wholesale buyers, resellers, and private label brands.',
     textileSpecs: {
-      material: '100% Combed Cotton, Mulmul Voile, Chanderi & Kota Doria',
-      weaveGsm: '70 GSM (Breezy Voile) to 140 GSM (Durable Cotton Cambric)',
-      dyeType: 'AZO-Free Botanical Mordants & Non-Toxic Fast Colors',
-      moq: '25 Pieces per style (Mix sizes XS to XXL)',
-      leadTime: 'Stock styles ship within 48 hrs; Custom cut & sew runs 14-21 days'
+      material: '100% Combed Indian Cotton Cambric & Quilted Cotton Batting',
+      weaveGsm: '120 GSM Cotton Shell + Pure Cotton Quilted Fill',
+      dyeType: 'Botanical Mordants & Colorfast Block Print Dyes',
+      moq: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
+      leadTime: 'Stock styles ship within 48 hrs; Custom bulk runs 12-18 days'
     },
     subThemes: [
       {
-        name: 'Kurtis & Tunics',
-        topKeywords: ['hand block printed kurtas', 'sanganeri kurti', 'sanganeri print kurti', 'block print kurtis wholesale', 'jaipuri cotton kurti'],
-        description: 'A-line, straight cut, and flared tunics with delicate wooden button details, side slits, and artisanal block motifs.'
+        name: 'Quilted Vanity Pouches',
+        topKeywords: ['quilted cosmetic pouch wholesale', 'block print vanity bag', 'sanganeri pouch bulk', 'jaipur quilted makeup bag'],
+        description: 'Structured cosmetic organizers and vanity trios featuring YKK zippers and quilted cotton padding.'
       },
       {
-        name: 'Sarees & Drapes',
-        topKeywords: ['block print cotton sarees', 'hand block print cotton sarees', 'hand block printed kota doria sarees', 'sanganeri print cotton sarees online', 'ajrakh block print sarees', 'mul cotton indigo sarees'],
-        description: 'Feather-light 5.5-meter pure mulmul, kota doria, and chanderi sarees complete with matching running blouse piece.'
+        name: 'Flat & Scalloped Pouches',
+        topKeywords: ['quilted flat pouch', 'scalloped cotton pouch', 'hand block print zipper pouch', 'travel organizer pouch wholesale'],
+        description: 'Compact flat, frill, and scalloped zipper pouches ideal for travel essentials and boutique gift sets.'
       },
       {
-        name: 'Suits & Dress Material',
-        topKeywords: ['jaipuri cotton suits with cotton dupatta', 'block printed suits', 'jaipur print dress material', 'hand block printed cotton suits', 'sanganeri print suits wholesale', 'ajrakh hand block print suits'],
-        description: 'Three-piece unstitched luxury cotton salwar suit sets featuring coordinate top, bottom, and 2.5-meter floral mulmul dupattas.'
+        name: 'Jewellery & Toiletry Kits',
+        topKeywords: ['quilted jewellery pouch', 'cotton toiletry bag wholesale', 'shaving man pouch block print', 'nesting pouch set jaipur'],
+        description: 'Functional toiletry kits and compartmentalized jewellery organizers stitched from hand block printed cotton.'
       },
       {
-        name: 'Dupattas & Sets',
-        topKeywords: ['block printed churidar materials', 'jaipuri cotton dupatta', 'cotton jaipuri dupatta', 'jaipur cotton dupatta', 'jaipuri print dupatta cotton'],
-        description: 'Hand-stamped cotton mulmul and chanderi silk dupattas framed with intricate border woodblocks and handmade tassels.'
+        name: 'Dyson & Hair Tool Cases',
+        topKeywords: ['dyson airwrap quilted case', 'hair styler travel bag cotton', 'quilted tech organizer sleeve', 'block print laptop sleeve'],
+        description: 'Cushioned quilted cases tailored for hair styling tools, laptops, and delicate travel accessories.'
       },
       {
-        name: 'Ready-to-Wear',
-        topKeywords: ['block print clothes', 'indian block print clothes', 'sanganeri print dress', 'wholesale organic cotton clothing', 'boho block print maxi dress'],
-        description: 'Resort maxi dresses, tiered smocked frocks, kimono robes, and loungewear crafted for conscious warm-weather wardrobes.'
+        name: 'Private Label Editions',
+        topKeywords: ['private label quilted bags', 'custom logo cotton pouch wholesale', 'own design block print bag', 'jaipur bag manufacturer'],
+        description: 'Custom woven brand labels, hangtags, and bespoke wooden block prints tailored for independent stores and resellers.'
       }
     ],
     faqs: [
       {
-        question: 'Do you offer custom private-label garment manufacturing for fashion brands?',
-        answer: 'Yes! We specialize in private label manufacturing for international boutiques. We provide full-package production: pattern drafting, fabric block printing, sample creation, grading (XS to 3XL), custom woven neck tags, hangtags, and barcoding.'
+        question: 'Do you offer custom private-label manufacturing for boutiques and brands?',
+        answer: 'Yes. We manufacture hand block print quilted bags, pouches, and home textiles with your own woven brand logo labels, hangtags, and custom print selections.'
       },
       {
-        question: 'Are the garments pre-washed to prevent shrinking?',
-        answer: 'Yes. All our fabrics undergo natural river and tub pre-washing before cutting, ensuring residual shrinkage is strictly kept under 2% under standard cold-wash care.'
+        question: 'Are your cotton bags and pouches pre-washed?',
+        answer: 'Yes. All base cotton fabrics undergo pre-washing before quilting and stitching to help maintain shape and colorfastness.'
       },
       {
-        question: 'Can I purchase unstitched dress material sets in wholesale volume?',
-        answer: 'Yes. We offer bulk wholesale packs of Jaipuri cotton 3-piece suit materials with matching mulmul dupattas with tiered volume discounts starting at 20 sets.'
+        question: 'How is MOQ decided across different pouches and bags?',
+        answer: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.'
       }
     ],
     relatedClusters: [
@@ -225,32 +225,32 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
     clusterHub: 'Bags & Totes',
     targetPageType: 'B2B / Bulk Category',
     mainTargetKeyword: 'cotton canvas tote bags bulk',
-    seoTitle: 'Cotton Canvas Tote Bags in Bulk & Wholesale Custom Totes',
-    titleLength: 56,
-    metaDescription: 'Shop eco-friendly cotton canvas tote bags in bulk. Customizable block prints, heavy-duty fabric, and wholesale manufacturing pricing. Request your instant quote!',
-    descriptionLength: 160,
+    seoTitle: 'Wholesale Quilted Tote & Canvas Bags — Hand Block Print | Ramam Textiles',
+    titleLength: 74,
+    metaDescription: 'Wholesale hand block print quilted tote bags, sling bags, and cotton carryalls from our Jaipur manufacturer for boutiques, resellers, and private label brands.',
+    descriptionLength: 162,
     monthlySearchVolume: 38150,
     keywordCount: 416,
     heroImage: '/products/tote-sanganeri-ruffle-lifestyle.jpg',
-    tagline: 'Heavyweight cotton canvas, channel-quilted batting, and bespoke block-printed tote bags.',
-    h1: 'Cotton Canvas Tote Bags Wholesale & Custom Printed Totes',
+    tagline: 'Channel-quilted cotton bags, ruffle weekenders, sling bags, and bespoke hand block-printed totes.',
+    h1: 'Wholesale Quilted Tote & Sling Bags, Made in Jaipur',
     h2s: [
-      'Heavy-Duty Eco-Friendly Cotton Canvas Totes in Bulk',
-      'Artisanal Quilted & Ruffle-Trim Lifestyle Handbags',
-      'Custom Screen & Handblock Logo Printing for Boutiques',
-      'Volume B2B Manufacturing Tiers & Global Air Cargo Dispatch'
+      'Quilted Cotton Tote Bags & Everyday Carryalls in Bulk',
+      'Artisanal Sling Bags, Backpacks & Ruffle Handbags',
+      'Custom Wooden Block & Private Label Printing for Boutiques',
+      'Wholesale Catalogue Ordering & Global Export Dispatch'
     ],
     h3s: [
       'Reinforced Box-X Handle Stitching & Internal Zip Pockets',
-      '10oz to 16oz Unbleached & Organic Canvas Weaves',
+      '100% Pure Indian Cotton Canvas & Quilted Cambric',
       'Washable Natural Cotton Batting Core'
     ],
-    introParagraph: 'Replace single-use synthetics with premium artisanal utility. Ramam Textiles manufactures heavy-duty, reusable cotton canvas tote bags, romantic ruffle weekenders, and channel-quilted shoulder carryalls. Handcrafted in our Jaipur atelier, our bags combine durable 10oz–16oz cotton canvas with heritage block prints and reinforced cross-stitched webbing handles, making them ideal for lifestyle retailers, corporate gifting, and luxury resort boutiques.',
+    introParagraph: 'Ramam Textiles manufactures channel-quilted tote bags, sling bags, backpacks, and travel duffles in Jaipur. Combining 100% pure cotton with heritage block prints and reinforced cross-stitched handles, our bags are crafted for boutiques, resellers, and private label brands worldwide.',
     textileSpecs: {
-      material: '100% Heavy-Duty Cotton Duck Canvas (10oz, 12oz, 14oz, 16oz) & Quilted Cambric',
-      weaveGsm: '280 GSM to 450 GSM Heavy Canvas + 120 GSM Pure Cotton Batting Fill',
-      dyeType: 'Organic GOTS Pigment Dyes & Traditional Handblock Resist',
-      moq: '50 Pieces for stock prints; 100 Pieces for custom branded logo prints',
+      material: '100% Pure Cotton Cambric & Heavy Cotton Canvas with Cotton Batting',
+      weaveGsm: '180 GSM to 450 GSM Canvas + Pure Cotton Batting Fill',
+      dyeType: 'Colorfast Botanical & Natural Handblock Dyes',
+      moq: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       leadTime: 'Stock models ship in 24-72 hrs; Custom production 10-15 business days'
     },
     subThemes: [
@@ -303,39 +303,39 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
     clusterHub: 'Wholesale & Bulk Fabrics',
     targetPageType: 'Wholesale Hub',
     mainTargetKeyword: 'wholesale fabric suppliers in bulk',
-    seoTitle: 'Wholesale Fabric Suppliers & Bulk Textile Manufacturing',
-    titleLength: 55,
-    metaDescription: 'Source wholesale apparel and artisan fabric direct from manufacturers. Low MOQs, global door-to-door delivery, and factory pricing. Partner with us today!',
-    descriptionLength: 154,
+    seoTitle: 'Wholesale Bulk Hand Block Print Textiles — Hand Block Print | Ramam Textiles',
+    titleLength: 77,
+    metaDescription: 'Wholesale hand block print quilted bags, pouches, and home textiles direct from Jaipur manufacturer for boutiques, resellers, and private label sourcing worldwide.',
+    descriptionLength: 162,
     monthlySearchVolume: 65950,
     keywordCount: 513,
     heroImage: '/products/duffle-pink-botanical.jpg',
-    tagline: 'Direct manufacturer FOB rates, certified OEKO-TEX mills, and export textile logistics.',
-    h1: 'Wholesale Fabric Suppliers & Bulk Textile Manufacturing in Jaipur',
+    tagline: 'Direct Jaipur manufacturer pricing, private label production, and export to all countries.',
+    h1: 'Wholesale Quilted Bags, Pouches & Home Textiles — Jaipur Manufacturer',
     h2s: [
-      'Direct Textile Mill & Artisan Workshop Sourcing',
-      'Low MOQ Bulk Fabric Bolts: Pure Cotton, Linen, Silk & Rayon',
-      'End-to-End Export Logistics: Air Cargo & Ocean Freight to 45+ Countries',
-      'Custom Pattern Development, Sampling & Lab Dip Approvals'
+      'Direct Jaipur Workshop Wholesale Manufacturing',
+      'Quilted Bags, Pouches, Tote Bags & Home Textiles',
+      'Export Logistics: Air Cargo & Ocean Freight to All Countries',
+      'Custom Print Development & Private Label Tagging'
     ],
     h3s: [
-      'Tiered Volume Wholesale Discounts (50m, 200m, 1,000m+)',
-      'Export Grade Quality Inspection (AQL 2.5 Standards)',
-      'Transparent FOB Invoicing & Full HS Code Compliance'
+      'Product-Wise MOQ Clearly Mentioned in Catalogue',
+      'Export Grade Quality Inspection Standards',
+      'Full Export & Customs Documentation'
     ],
-    introParagraph: 'Cut out middlemen and source direct from Jaipur’s premier textile atelier. Ramam Textiles is a verified bulk supplier and manufacturer of premium apparel, craft, and upholstery fabrics for international fashion designers, retail chains, and fabric distributors. With state-of-the-art print tables, artisan carving workshops, and strict AQL 2.5 quality control, we ensure consistent color matching, durable handfeel, and guaranteed on-time air and sea delivery worldwide.',
+    introParagraph: 'Cut out middlemen and source hand block print quilted bags, pouches, and home textiles directly from Ramam Textiles in Jaipur. We manufacture for boutiques, resellers, and lifestyle brands with private label logo/tag options, custom design welcome, and global shipping to all countries.',
     textileSpecs: {
-      material: '100% Indian Cotton, Pure Linen, Mulberry Silk, Bamboo Hemp & Modal',
-      weaveGsm: '55 GSM Ultra-Light Voile to 450 GSM Heavy Duck Canvas & Upholstery',
-      dyeType: 'Certified AZO-Free Reactive, Pigment & Natural Indigo/Vegetable Dyes',
-      moq: '50 Meters per design for custom runs; No MOQ for in-stock showroom bolts',
-      leadTime: 'Express air dispatch 3-7 days via DHL/FedEx; Ocean FCL/LCL 20-35 days'
+      material: '100% Pure Indian Cotton Cambric, Duck Canvas & Quilted Sheeting',
+      weaveGsm: '120 GSM Quilted Cambric to 450 GSM Heavy Canvas',
+      dyeType: 'Botanical Natural Indigo, Vegetable Dyes & Colorfast Block Prints',
+      moq: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
+      leadTime: 'Express air dispatch 3-7 days via DHL/FedEx; Bulk production 12-25 days'
     },
     subThemes: [
       {
-        name: 'Bulk Apparel Fabrics',
-        topKeywords: ['wholesale fabric suppliers in bulk', 'wholesale clothing fabric', 'cotton fabric wholesale suppliers', 'wholesale fabric for clothing designers', 'bulk buy fabric online'],
-        description: 'Consistent high-volume rolls of combed cambric, mulmul, poplin, twill, and viscose crepe for fashion manufacturing.'
+        name: 'Quilted Bags & Pouches Bulk',
+        topKeywords: ['wholesale quilted bags', 'block print pouch manufacturer jaipur', 'quilted cosmetic bag bulk', 'wholesale tote bags india'],
+        description: 'Tote bags, sling bags, travel duffles, backpacks, and vanity pouch sets from our 27-product wholesale catalogue.'
       },
       {
         name: 'Artisan Block Print Wholesale',
@@ -369,8 +369,8 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
     ],
     relatedClusters: [
       { slug: 'block-print-fabrics', name: 'Hand Block Print Fabrics & Yardage' },
-      { slug: 'apparel-ethnic-wear', name: 'Apparel & Ethnic Wear Collections' },
-      { slug: 'canvas-tote-bags', name: 'Wholesale Canvas Tote Bags' }
+      { slug: 'apparel-ethnic-wear', name: 'Artisanal Pouches & Soft Carryalls' },
+      { slug: 'canvas-tote-bags', name: 'Wholesale Quilted Tote & Sling Bags' }
     ]
   },
 
@@ -381,33 +381,33 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
     clusterHub: 'Home & Living Furnishings',
     targetPageType: 'Category Page',
     mainTargetKeyword: 'hand block print home decor furnishings',
-    seoTitle: 'Handcrafted Home Decor & Block Print Living Furnishings',
-    titleLength: 55,
-    metaDescription: 'Elevate your living space with artisanal block print cushion covers, throws, table linens, and heavy upholstery fabrics. Bring craft home—order online!',
-    descriptionLength: 151,
+    seoTitle: 'Wholesale Block Print Home Textiles — Hand Block Print | Ramam Textiles',
+    titleLength: 72,
+    metaDescription: 'Wholesale hand block print home textiles — cushion covers, table runners, placemats, and napkins from our Jaipur manufacturer for boutiques, resellers, and private label stores.',
+    descriptionLength: 179,
     monthlySearchVolume: 5400,
     keywordCount: 29,
     heroImage: '/products/yoga-safari.jpg',
-    tagline: 'Artisanal table linens, hand-quilted bedcovers, and statement block-printed cushion covers.',
-    h1: 'Handcrafted Home Decor & Hand Block Print Living Furnishings',
+    tagline: 'Artisanal table linens, quilted mats, placemats, napkins, and statement block-printed cushion covers.',
+    h1: 'Wholesale Hand Block Print Home Textiles — Cushion Covers & Table Linens',
     h2s: [
       'Artisanal Block-Printed Cushion Covers & Pillow Shams',
-      'Table Linens: Hand-Stamped Table Runners & Cloth Napkins',
-      'Layered Quilted Bedspreads & Reversible Dohars',
-      'Heavy Cotton Upholstery & Curtain Drapery Fabrics'
+      'Table Linens: Hand-Stamped Table Runners, Placemats & Napkins',
+      'Quilted Table Mats & Festive Stockings',
+      'Custom Private Label Home Textile Batches'
     ],
     h3s: [
-      '100% Breathable Indian Cotton with Organic Fillers',
-      'YKK Concealed Zippers & Mitered Corner Hemming',
-      'Colorfast Botanical Pigments Safe for Daily Family Living'
+      '100% Breathable Indian Cotton with Quilted Batting',
+      'Concealed Zippers & Mitered Corner Hemming',
+      'Colorfast Botanical Dyes Safe for Daily Living'
     ],
-    introParagraph: 'Infuse authentic warmth, heritage texture, and soulful craftsmanship into interior spaces. Ramam Textiles curates bespoke home furnishings and living decor hand-printed in Jaipur. From elegant dining table settings featuring botanical tablecloths and matching napkins to plush, channel-quilted cotton bedcovers and decorative cushion covers, our home collection brings centuries of Rajasthani architectural elegance into contemporary homes.',
+    introParagraph: 'Infuse authentic warmth and handcrafted texture into boutique home collections. Ramam Textiles manufactures wholesale hand block print cushion covers, table mat & runner sets, dining placemats, cloth napkins, and quilted home textiles in Jaipur.',
     textileSpecs: {
-      material: '100% Heavy Cotton Sheeting, Duck Canvas, Linen Blend & Pure Mulmul',
-      weaveGsm: '140 GSM (Dohar Voile) to 350 GSM (Drapery & Upholstery Canvas)',
-      dyeType: 'Wash-Durable AZO-Free Botanical Reactive Dyes',
-      moq: '20 Pieces per home decor style / 10 Sets for Table Linen ensembles',
-      leadTime: 'Stock home accents dispatch in 48 hrs; Custom hotel/boutique runs 12-18 days'
+      material: '100% Heavy Cotton Sheeting, Duck Canvas & Quilted Cambric',
+      weaveGsm: '140 GSM to 350 GSM Pure Cotton Canvas & Quilted Cotton',
+      dyeType: 'Wash-Durable Botanical Reactive Dyes',
+      moq: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
+      leadTime: 'Stock home accents dispatch in 48 hrs; Custom boutique runs 12-18 days'
     },
     subThemes: [
       {
@@ -459,15 +459,15 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
     clusterHub: 'Craft & DIY Supplies',
     targetPageType: 'Specialty Page',
     mainTargetKeyword: 'wooden printing blocks & textile craft supplies',
-    seoTitle: 'Carved Wooden Printing Blocks & Textile Craft Supplies',
-    titleLength: 54,
-    metaDescription: 'Shop hand-carved wooden textile printing blocks, felt sheets, and premium DIY fabric materials. Perfect for printmakers and artisans. Start crafting today!',
-    descriptionLength: 155,
+    seoTitle: 'Wholesale Carved Wooden Printing Blocks — Hand Block Print | Ramam Textiles',
+    titleLength: 76,
+    metaDescription: 'Wholesale hand-carved wooden printing blocks and craft kits from our Jaipur manufacturer for boutiques, resellers, craft studios, and private label printmakers.',
+    descriptionLength: 161,
     monthlySearchVolume: 1650,
     keywordCount: 34,
     heroImage: '/products/vanity-playing-cards.jpg',
     tagline: 'Hand-carved seasoned teak woodblocks, natural dye pigments, and artisan printmaking kits.',
-    h1: 'Carved Wooden Printing Blocks & DIY Textile Craft Supplies',
+    h1: 'Wholesale Carved Wooden Printing Blocks & Textile Craft Supplies',
     h2s: [
       'Master Artisan Hand-Carved Teak & Sheesham Woodblocks',
       'DIY Textile Printing Starter Kits for Artists & Schools',
@@ -479,12 +479,12 @@ export const SEO_CLUSTERS: Record<string, SEOClusterData> = {
       'Oil-Cured for Decades of Smooth Printing on Cotton, Paper & Clay',
       'Non-Toxic Craft Textile Inks & Organic Wool Felt Inking Pads'
     ],
-    introParagraph: 'Experience the magic of traditional printmaking in your own studio. Ramam Textiles supplies genuine hand-carved wooden printing blocks, craft materials, and DIY textile printing kits direct from our Jaipur woodcarving workshops. Carved from seasoned Sheesham and Teak wood by multi-generational master carvers, our blocks are built for printmakers, textile students, ceramic artists, and DIY craft enthusiasts around the world.',
+    introParagraph: 'Experience traditional Jaipur block carving in your studio or retail assortment. Ramam Textiles supplies wholesale hand-carved wooden printing blocks and printmaking supplies directly from our Jaipur workshop for boutiques, resellers, schools, and private label brands.',
     textileSpecs: {
       material: 'Seasoned Teak (Sagwan) & Indian Rosewood (Sheesham) Hardwood',
       weaveGsm: 'N/A (Tooling Hardness: 650-700 kg/m³ density; Oil-cured)',
       dyeType: 'Pure Cold-Pressed Linseed Oil Curing + Non-Toxic Acrylic & Botanical Inks',
-      moq: '5 Blocks per design / 10 DIY Printmaking Starter Kits',
+      moq: 'MOQ is different for every product — it is clearly mentioned with each product in our catalogue.',
       leadTime: 'In-stock wooden blocks ship in 24 hrs; Bespoke vector carving takes 5-7 days'
     },
     subThemes: [

@@ -162,7 +162,7 @@ export const TrackOrderPage: React.FC = () => {
               </div>
               <div>
                 <span className="text-[10px] text-[#9B332C] font-mono">4-Point Quality Inspection</span>
-                <h4 className="font-royal-title font-bold text-[#241A16] text-sm">Passed Tensile &amp; Azo-Free Dye Fastness Inspection</h4>
+                <h4 className="font-royal-title font-bold text-[#241A16] text-sm">Passed Tensile &amp; Colorfastness Inspection</h4>
                 <p className="text-xs font-royal-body text-stone-600">Individually polybagged and packed into moisture-resistant export master cartons.</p>
               </div>
             </div>

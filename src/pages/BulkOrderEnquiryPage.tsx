@@ -54,7 +54,7 @@ export const BulkOrderEnquiryPage: React.FC<BulkOrderEnquiryPageProps> = ({ onNa
             Bulk Order &amp; Wholesale Quotations
           </h1>
           <p className="text-xs sm:text-sm text-stone-200 mt-1 max-w-xl font-light">
-            Flexible production minimums starting at 25 units. Handcrafted woodblock printing, export packaging, and global air dispatch.
+            MOQ is different for every product — it is clearly mentioned with each product in our catalogue. Handcrafted woodblock printing, export packaging, and global air dispatch.
           </p>
         </div>
       </div>
@@ -121,7 +121,7 @@ export const BulkOrderEnquiryPage: React.FC<BulkOrderEnquiryPageProps> = ({ onNa
           <div className="p-4 bg-white/70 rounded-2xl border border-[#D4AF37]/25 space-y-1.5">
             <h4 className="font-royal-title font-bold text-[#241A16]">What is the Minimum Order Quantity (MOQ)?</h4>
             <p className="text-stone-600 leading-relaxed">
-              Our standard MOQ is only 25 pieces per style for bags and duffles, and 50 meters for running fabric. You can mix assorted prints and colors within the batch.
+              MOQ is different for every product — it is clearly mentioned with each product in our catalogue. You can also mix prints and colourways within an eligible order.
             </p>
           </div>
 

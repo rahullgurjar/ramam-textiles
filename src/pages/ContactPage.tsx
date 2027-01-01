@@ -113,8 +113,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
-                  <strong className="text-[#241A16] block font-royal-title text-sm">Main Studio &amp; Production Workshop:</strong>
-                  <span className="text-stone-600">Sanganer &amp; Bagru Artisan Industrial Zone, Jaipur, Rajasthan 302020, India</span>
+                  <strong className="text-[#241A16] block font-royal-title text-sm">Location:</strong>
+                  <span className="text-stone-600">Jaipur, Rajasthan</span>
                 </div>
               </div>
 
@@ -123,19 +123,18 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                   <Phone className="w-4 h-4" />
                 </div>
                 <div>
-                  <strong className="text-[#241A16] block font-royal-title text-sm">Direct Telephone &amp; WhatsApp:</strong>
-                  <div className="flex flex-wrap items-center gap-2.5 mt-0.5">
-                    <a href="tel:+917014305557" className="text-[#9B332C] font-semibold hover:underline" title="Call Jaipur Workshop">
-                      +91 70143 05557
-                    </a>
+                  <strong className="text-[#241A16] block font-royal-title text-sm">WhatsApp:</strong>
+                  <div className="flex flex-wrap items-center gap-2.5 mt-1">
                     <a
                       href="https://wa.me/917014305557"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold hover:bg-emerald-600 hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition-colors"
                       title="Chat on WhatsApp (+91 70143 05557)"
                     >
-                      WhatsApp Chat <ExternalLink className="w-3 h-3" />
+                      <MessageSquare className="w-3.5 h-3.5" />
+                      <span>+91 70143 05557</span>
+                      <ExternalLink className="w-3 h-3" />
                     </a>
                   </div>
                 </div>
@@ -146,7 +145,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                   <Mail className="w-4 h-4" />
                 </div>
                 <div>
-                  <strong className="text-[#241A16] block font-royal-title text-sm">Official Commercial Email:</strong>
+                  <strong className="text-[#241A16] block font-royal-title text-sm">Email:</strong>
                   <a href="mailto:ramamtextiles@gmail.com" className="text-[#9B332C] font-semibold hover:underline" title="Email Ramam Textiles">
                     ramamtextiles@gmail.com
                   </a>
@@ -158,8 +157,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                   <Clock className="w-4 h-4" />
                 </div>
                 <div>
-                  <strong className="text-[#241A16] block font-royal-title text-sm">Studio Working Hours (IST):</strong>
-                  <span className="text-stone-600">Monday - Saturday: 9:30 AM - 7:30 PM (IST)</span>
+                  <strong className="text-[#241A16] block font-royal-title text-sm">Hours:</strong>
+                  <span className="text-stone-600">Mon-Sat 9 AM-7 PM</span>
                 </div>
               </div>
 

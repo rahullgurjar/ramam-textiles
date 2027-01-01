@@ -34,26 +34,26 @@ export const CustomManufacturingWizard: React.FC = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const categories = [
-    { id: 'Quilted Bags & Pouches', title: 'Quilted Bags & Pouches', desc: 'Duffles, Vanity Boxes, Totes, Cosmetic Kits, Tech Sleeves', icon: ShoppingBag },
-    { id: 'Women Apparel', title: 'Women Apparel', desc: 'Dresses, Kurtas, Kaftans, Co-ords, Tops', icon: Shirt },
-    { id: 'Men Fashion', title: 'Men Fashion', desc: 'Short Kurtas, Resort Shirts, Bandhgalas', icon: User },
-    { id: 'Fabrics by Meter', title: 'Running Fabric by Meter', desc: 'Bulk Yardage for Designers & Garment Houses', icon: Scissors },
-    { id: 'Home & Living', title: 'Home & Living', desc: 'Quilts, Cushion Covers, Table Runners, Napkins', icon: Home },
+    { id: 'Quilted Tote Bags', title: 'Quilted Tote Bags', desc: 'Ruffle Totes, Shoulder Bags, Everyday Carryalls, Laptop Sleeves', icon: ShoppingBag },
+    { id: 'Sling Bags & Duffles', title: 'Sling Bags & Duffles', desc: 'Travel Duffles, Slings, Backpacks, Mom Bags', icon: Shirt },
+    { id: 'Pouches & Vanity Sets', title: 'Pouches & Vanity Sets', desc: 'Cosmetic Vanity Trios, Flat Pouches, Hair Styler Cases', icon: User },
+    { id: 'Custom Block Printing', title: 'Custom Block Printing', desc: 'Exclusive Block Prints & Custom Fabric Rolls', icon: Scissors },
+    { id: 'Home & Living', title: 'Home Textiles', desc: 'Cushion Covers, Table Runners, Placemats, Napkins', icon: Home },
   ];
 
   const fabrics = [
-    { id: '100% Pure Cambric 60s Cotton', name: '60s Pure Cambric Cotton', gsm: '85 GSM', desc: 'Finest hand feel, breathable, ideal for high-end resort wear and summer dresses' },
-    { id: 'Jaipur Mulmul Cotton (Muslin)', name: 'Pure Mulmul Muslin Cotton', gsm: '70 GSM', desc: 'Cloud-soft sheer luxury cotton, quintessential for royal Rajasthani kurtas & dupattas' },
-    { id: 'Chanderi Silk Cotton Blend', name: 'Chanderi Silk Cotton', gsm: '95 GSM', desc: 'Subtle festive sheen, crisp drape, perfect for luxury contemporary occasion wear' },
+    { id: '100% Pure Cambric 60s Cotton', name: '60s Pure Cambric Cotton', gsm: '85 GSM', desc: 'Fine, breathable cotton ideal for quilted accessories and lining' },
+    { id: 'Jaipur Mulmul Cotton (Muslin)', name: 'Pure Mulmul Muslin Cotton', gsm: '70 GSM', desc: 'Soft hand block cotton for lightweight layering and table textiles' },
+    { id: 'Quilted Pure Cotton Sheeting', name: 'Quilted Cotton Sheeting', gsm: '180 GSM', desc: 'Soft hand-block printed pure cotton quilted with breathable cotton filling' },
     { id: 'Heavy Cotton Canvas / Duck (Quilted)', name: 'Heavy Canvas 280+ GSM', gsm: '280 GSM', desc: 'Sturdy weave with poly-cotton batting, specialized for duffles & vanity boxes' },
-    { id: 'Organic Linen Cotton Blend', name: 'Organic Linen Cotton', gsm: '120 GSM', desc: 'Rich textural slub, natural cooling properties for modern minimalist fashion' },
+    { id: 'Organic Linen Cotton Blend', name: 'Organic Linen Cotton', gsm: '120 GSM', desc: 'Textural cotton-linen weave suited for table runners, cushions, and carryalls' },
   ];
 
   const techniques = [
     { id: 'Heritage Wooden Hand Block Print', name: 'Jaipur Wooden Hand Block Print', desc: 'Single or multi-color hand block carved in Sheesham wood by master artisans' },
     { id: 'Bagru Dabu Mud Resist & Natural Indigo', name: 'Bagru Dabu Mud Resist Indigo', desc: 'Ancient clay-resist method, dipped in natural fermentation indigo vats' },
     { id: 'Sanganeri Delicate Botanical Print', name: 'Sanganeri Botanical Precision', desc: 'Fine-line floral bootis and royal bel motifs with crisp sharpness' },
-    { id: 'Natural Vegetable & Mineral Eco Dyeing', name: 'Azo-Free / Natural Herbal Dye', desc: 'Certified eco-friendly dyes using pomegranate rind, madder root, turmeric & iron' },
+    { id: 'Natural Vegetable & Mineral Eco Dyeing', name: 'Botanical / Natural Herbal Dye', desc: 'Natural dyes using pomegranate rind, madder root, turmeric & iron' },
     { id: 'Screen Printing (High Volume / Sharp Patterns)', name: 'Precision Flatbed Screen Print', desc: 'Cost-effective for high volume (500m+) or multi-tone geometric patterns' },
   ];
 

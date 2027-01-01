@@ -15,8 +15,8 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ categoryId, onNaviga
   const categoryProducts = PRODUCTS.filter(p => p.category === category.id);
 
   usePageSEO({
-    title: `${category.name} | Ramam Textiles Jaipur`,
-    description: category.description,
+    title: `Wholesale ${category.name} — Hand Block Print | Ramam Textiles`,
+    description: `Wholesale ${category.name.toLowerCase()} direct from our Jaipur manufacturer for boutiques, resellers, and private label brands. ${category.description}`,
     path: `/category/${category.id}`,
     image: category.image
   });

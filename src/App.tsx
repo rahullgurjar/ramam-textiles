@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, Suspense, lazy } from 'react';
+import { MessageCircle } from 'lucide-react';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { Toast } from './components/Toast';
@@ -194,6 +195,7 @@ export const App: React.FC = () => {
     // 1. Maintain technically perfect, self-referencing canonical tag across SPA route changes
     updateCanonicalTag(currentPath);
 
+    // 2. Track SPA route transition in Google Tag Manager dataLayer & Google Analytics (gtag.js)
     // 2. Track SPA route transition in Google Tag Manager dataLayer, GA4 (gtag.js), and Meta Pixel
     if (typeof window !== 'undefined') {
       window.dataLayer = window.dataLayer || [];
@@ -379,6 +381,19 @@ export const App: React.FC = () => {
 
       {/* Mobile Quick Thumb Navigation Bar */}
       <MobileBottomBar currentPath={currentPath} onNavigate={navigate} />
+
+      {/* Fixed Floating WhatsApp Button (Every Page - Bottom Right) */}
+      <a
+        href="https://wa.me/917014305557"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp for Wholesale Catalogue"
+        title="Get Wholesale Catalogue on WhatsApp (+91 70143 05557)"
+        className="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl border border-emerald-400/50 transition-transform hover:scale-105 font-royal-title text-xs font-bold tracking-wider"
+      >
+        <MessageCircle className="w-5 h-5" />
+        <span className="hidden sm:inline">WhatsApp Catalogue</span>
+      </a>
 
       {/* Interactive Drawers & Modals (Lazy Loaded on Demand) */}
       <Suspense fallback={null}>
