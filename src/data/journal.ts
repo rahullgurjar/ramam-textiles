@@ -2,6 +2,99 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "private-label-quilted-dyson-airwrap-storage-case-supplier",
+    slug: "private-label-quilted-dyson-airwrap-storage-case-supplier",
+    title: "Sourcing Private-Label Quilted Hair Styler & Dyson Cases Direct From Jaipur",
+    category: "B2B Sourcing",
+    readTime: "7 min read",
+    publishedDate: "January 1, 2027",
+    excerpt: "Capture booming travel beauty demand: custom-fitted quilted cotton cases sized for Dyson Airwrap wands, curling barrels, and salon brushes.",
+    coverImage: "/products/catalog/dyson-bag/v01.jpg",
+    author: {
+      name: "Beauty & Tech Accessories Desk",
+      role: "Product Development Coordinator at Ramam Textiles",
+      bio: "Engineering structured padded cotton luggage engineered around luxury salon appliances and fragile travel gear."
+    },
+    contentSections: [
+      {
+            heading: "Why Quilted Styler Cases Are a High-Margin Breakout Category",
+            subheading: "Solving Luxury Hair Tool Storage Without Bulky Hard Boxes",
+            body: "Luxury multi-styler hair wands ship inside heavy leatherette boxes built for home dressers—not airline carry-ons.\n\nTravelers happily pay boutique prices for lightweight quilted cotton cases that pack flat inside suitcases while cushioning costly attachments."
+      },
+      {
+            heading: "1. Exact Internal Engineering Required for Styler Protection",
+            subheading: "Padding Density, Elastic Barrel Slots & Dual Clamshell Zippers",
+            body: "Resizing a generic flat bag fails immediately because cylindrical curling barrels bang together in transit.",
+            bullets: [
+                  "Minimum 13.5 x 6.5 x 5.5 inch footprint accommodates long styler bodies and cords",
+                  "Dense 260–280 GSM cotton batting walls absorb luggage impact cleanly",
+                  "Sewn elasticized inner slot straps anchor up to 6 cylindrical barrels individually",
+                  "Flat lay-open zipper geometry lets travelers grab tools from crowded hotel sinks"
+            ]
+      },
+      {
+            heading: "2. High-Converting Colorways & Gifting Presentation",
+            subheading: "From Heritage Stripes to Floral Sanganeri Salon Kits",
+            body: "Warm candy-stripe trims, cheerful florals, and contrasting piping frame beauty cases like upscale resort accessories.\n\nMany salons pair a styler case with a matching coin or hair-clip pouch for holiday gifting."
+      },
+      {
+            quote: "Appliance protection hinges on quilted batting recovery and strong dual sliders—our Jaipur cases keep delicate hair barrels separated from cords at 35,000 feet.",
+            body: "Customize outer prints, internal pocket counts, and satin ribbon labels cleanly from small test batches."
+      }
+],
+    tags: ["Dyson Airwrap Case Wholesale","Hair Styler Bag","Beauty Organizer Manufacturer","Jaipur Quilted"],
+    table: {
+      caption: "Quilted Styler Case Technical Specification Matrix",
+      headers: [
+            "Component",
+            "Standard Atelier Spec",
+            "Custom OEM Option"
+      ],
+      rows: [
+            [
+                  "Dimensions",
+                  "13.5 x 6.5 x 5.5 in",
+                  "Tailored for Airwrap, Supersonic or Shark"
+            ],
+            [
+                  "Cushioning Core",
+                  "280 GSM Dense Cotton Batting",
+                  "Upgraded double-loft quilted barrier"
+            ],
+            [
+                  "Barrel Holders",
+                  "6 Elasticized internal compartments",
+                  "Custom zippered mesh + wand divider"
+            ],
+            [
+                  "Minimum Order",
+                  "20–25 Pcs per colorway",
+                  "Custom weave/block runs from 50–100 pcs"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Does the 13.5 inch quilted case fit both standard and long Dyson Airwrap barrels?",
+            answer: "Yes. The elongated 13.5-inch rectangular silhouette comfortably holds the main wand alongside standard or long curling barrels and diffuser attachments."
+      },
+      {
+            question: "Can hair salons add woven brand labels and monogram packaging?",
+            answer: "Yes. We weave and stitch custom brand labels inside the lid along with matching hangtags starting from low workshop minimums."
+      },
+      {
+            question: "How fast can trial air-freight shipments reach the USA or Europe?",
+            answer: "In-stock prints dispatch quickly and transit globally via DHL or FedEx Express air cargo within 4 to 7 business days."
+      }
+],
+    leadCta: {
+      title: "Launch Private-Label Quilted Styler Cases With Jaipur Makers",
+      description: "Request ready catalog prints or submit appliance dimensions for bespoke beauty organizer sampling.",
+      primaryBtnText: "Start Hair Case Inquiry →",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "quilted-toiletry-vanity-pouch-water-resistant-lining",
     slug: "quilted-toiletry-vanity-pouch-water-resistant-lining",
     title: "Inside vs Outside: Why Wipeable Linings Double Retail Sell-Through on Vanity Pouches",
