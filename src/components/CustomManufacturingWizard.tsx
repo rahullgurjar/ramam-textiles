@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { 
-  Sparkles, CheckCircle2, ArrowRight, ArrowLeft, Send, ShieldCheck, 
+import {
+  Sparkles, CheckCircle2, ArrowRight, ArrowLeft, Send, ShieldCheck,
   Layers, Palette, Scissors, PackageCheck, FileText, Award, Mail,
   ShoppingBag, Shirt, User, Home, AlertCircle
 } from 'lucide-react';
@@ -58,12 +58,12 @@ export const CustomManufacturingWizard: React.FC = () => {
   ];
 
   const toggleService = (srv: string) => {
-    setCustomServices(prev => 
+    setCustomServices(prev =>
       prev.includes(srv) ? prev.filter(s => s !== srv) : [...prev, srv]
     );
   };
 
-  const handleFinish = (e: React.FormEvent) => {
+  const handleFinish = async (e: React.FormEvent) => {
     e.preventDefault();
     setFormError(null);
 
@@ -84,7 +84,7 @@ export const CustomManufacturingWizard: React.FC = () => {
       return;
     }
 
-    submitToGoogleSheet({
+    const res = await submitToGoogleSheet({
       formType: 'Custom Manufacturing Studio Brief',
       name: contactName,
       brand: brandName || 'N/A',
@@ -99,6 +99,12 @@ export const CustomManufacturingWizard: React.FC = () => {
       techPackNotes: techPackNotes || 'N/A',
       submittedAt: new Date().toISOString()
     });
+    if (!res.success) {
+      const err = res.error || 'Unable to submit custom brief. Please try again.';
+      setFormError(err);
+      showToast(err, 'error');
+      return;
+    }
     setIsSubmitted(true);
     showToast('Custom Manufacturing brief created successfully! Our tech-pack team is reviewing it.', 'success');
   };
@@ -120,15 +126,14 @@ export const CustomManufacturingWizard: React.FC = () => {
           </div>
           <div className="flex items-center gap-2">
             {[1, 2, 3, 4].map(s => (
-              <div 
-                key={s} 
-                className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-royal-title font-bold transition-all ${
-                  step === s 
-                    ? 'bg-[#9B332C] text-white ring-4 ring-[#9B332C]/20 scale-105 shadow-md' 
-                    : step > s 
-                      ? 'bg-[#B81D5B] text-white border border-[#D4AF37]/50' 
-                      : 'bg-[#FAF5EE] text-[#241A16]/60 border border-[#D4AF37]/35'
-                }`}
+              <div
+                key={s}
+                className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-royal-title font-bold transition-all ${step === s
+                  ? 'bg-[#9B332C] text-white ring-4 ring-[#9B332C]/20 scale-105 shadow-md'
+                  : step > s
+                    ? 'bg-[#B81D5B] text-white border border-[#D4AF37]/50'
+                    : 'bg-[#FAF5EE] text-[#241A16]/60 border border-[#D4AF37]/35'
+                  }`}
               >
                 {step > s ? <CheckCircle2 className="w-4 h-4" /> : s}
               </div>
@@ -146,7 +151,7 @@ export const CustomManufacturingWizard: React.FC = () => {
             Manufacturing Brief Received!
           </h4>
           <p className="text-stone-700 font-royal-body leading-relaxed text-sm md:text-base">
-            Thank you <strong className="text-[#0B241C]">{contactName}</strong> from <strong className="text-[#0B241C]">{brandName || 'your brand'}</strong>. 
+            Thank you <strong className="text-[#0B241C]">{contactName}</strong> from <strong className="text-[#0B241C]">{brandName || 'your brand'}</strong>.
             Our master sampling master and technical merchandising team in Jaipur will analyze your specifications and email you an exact cost breakdown, sampling timeline, and fabric swatches at <strong>{email}</strong> within 24 hours.
           </p>
 
@@ -189,11 +194,10 @@ export const CustomManufacturingWizard: React.FC = () => {
                       key={c.id}
                       type="button"
                       onClick={() => setCategory(c.id)}
-                      className={`p-4 rounded-2xl border text-left transition-all ${
-                        category === c.id 
-                          ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-md scale-[1.02]' 
-                          : 'border-[#D4AF37]/30 bg-[#F5EDE1] hover:border-[#9B332C] text-[#241A16]'
-                      }`}
+                      className={`p-4 rounded-2xl border text-left transition-all ${category === c.id
+                        ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-md scale-[1.02]'
+                        : 'border-[#D4AF37]/30 bg-[#F5EDE1] hover:border-[#9B332C] text-[#241A16]'
+                        }`}
                     >
                       <c.icon className="w-6 h-6 mb-2 text-[#9B332C]" />
                       <div className="font-royal-title font-bold text-sm text-[#241A16]">{c.title}</div>
@@ -217,11 +221,10 @@ export const CustomManufacturingWizard: React.FC = () => {
                       key={f.id}
                       type="button"
                       onClick={() => setFabric(f.id)}
-                      className={`p-4 rounded-2xl border text-left transition-all ${
-                        fabric === f.id 
-                          ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-md' 
-                          : 'border-[#D4AF37]/30 bg-[#F5EDE1] hover:border-[#9B332C] text-[#241A16]'
-                      }`}
+                      className={`p-4 rounded-2xl border text-left transition-all ${fabric === f.id
+                        ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-md'
+                        : 'border-[#D4AF37]/30 bg-[#F5EDE1] hover:border-[#9B332C] text-[#241A16]'
+                        }`}
                     >
                       <div className="flex items-center justify-between">
                         <span className="font-royal-title font-bold text-sm text-[#241A16]">{f.name}</span>
@@ -263,11 +266,10 @@ export const CustomManufacturingWizard: React.FC = () => {
                       key={t.id}
                       type="button"
                       onClick={() => setTechnique(t.id)}
-                      className={`p-4 rounded-2xl border text-left transition-all ${
-                        technique === t.id 
-                          ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-md' 
-                          : 'border-[#D4AF37]/30 bg-[#F5EDE1] hover:border-[#9B332C] text-[#241A16]'
-                      }`}
+                      className={`p-4 rounded-2xl border text-left transition-all ${technique === t.id
+                        ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-md'
+                        : 'border-[#D4AF37]/30 bg-[#F5EDE1] hover:border-[#9B332C] text-[#241A16]'
+                        }`}
                     >
                       <div className="font-royal-title font-bold text-sm text-[#241A16]">{t.name}</div>
                       <p className="text-xs text-stone-600 mt-1">{t.desc}</p>
@@ -294,11 +296,10 @@ export const CustomManufacturingWizard: React.FC = () => {
                       key={q}
                       type="button"
                       onClick={() => setQuantity(q)}
-                      className={`p-3.5 rounded-xl border text-center font-royal-title font-bold text-xs transition-all ${
-                        quantity === q 
-                          ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#9B332C] shadow-md' 
-                          : 'border-[#D4AF37]/30 bg-[#F5EDE1] text-[#241A16] hover:border-[#9B332C]'
-                      }`}
+                      className={`p-3.5 rounded-xl border text-center font-royal-title font-bold text-xs transition-all ${quantity === q
+                        ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#9B332C] shadow-md'
+                        : 'border-[#D4AF37]/30 bg-[#F5EDE1] text-[#241A16] hover:border-[#9B332C]'
+                        }`}
                     >
                       {q}
                     </button>
@@ -353,11 +354,10 @@ export const CustomManufacturingWizard: React.FC = () => {
                         key={srv.title}
                         type="button"
                         onClick={() => toggleService(srv.title)}
-                        className={`p-4 rounded-2xl border text-left transition-all flex items-start gap-3 ${
-                          isChecked 
-                            ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-sm' 
-                            : 'border-[#D4AF37]/30 bg-[#F5EDE1] text-[#241A16] hover:border-[#9B332C]'
-                        }`}
+                        className={`p-4 rounded-2xl border text-left transition-all flex items-start gap-3 ${isChecked
+                          ? 'border-2 border-[#9B332C] bg-[#FAF0EB] text-[#241A16] shadow-sm'
+                          : 'border-[#D4AF37]/30 bg-[#F5EDE1] text-[#241A16] hover:border-[#9B332C]'
+                          }`}
                       >
                         <div className={`w-5 h-5 rounded-md mt-0.5 flex items-center justify-center flex-shrink-0 ${isChecked ? 'bg-[#9B332C] text-white' : 'border border-[#D4AF37]/60 bg-[#FAF5EE]'}`}>
                           {isChecked && <CheckCircle2 className="w-4 h-4" />}
@@ -417,7 +417,7 @@ export const CustomManufacturingWizard: React.FC = () => {
                   </h4>
                 </div>
                 <p className="text-xs text-stone-600 mb-4 font-royal-body">Where should our export department send the formal quotation and tech proposal?</p>
-                
+
                 {formError && (
                   <div className="mb-4 p-3 bg-red-50 border border-red-200 rounded-xl text-red-700 text-xs flex items-center gap-2">
                     <AlertCircle className="w-4 h-4 shrink-0 text-red-600" />

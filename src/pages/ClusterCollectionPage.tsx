@@ -289,7 +289,7 @@ export const ClusterCollectionPage: React.FC<ClusterCollectionPageProps> = ({ sl
                     onClick={e => e.stopPropagation()}
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-royal-title font-bold text-[11px] uppercase tracking-wider shadow-sm transition-colors"
                   >
-                    <span>WhatsApp Price</span>
+                    <span>WhatsApp</span>
                   </a>
                   <span className="text-[#9B332C] font-royal-title font-bold uppercase tracking-wider group-hover:underline inline-flex items-center gap-1">
                     <span>View Specifications</span>

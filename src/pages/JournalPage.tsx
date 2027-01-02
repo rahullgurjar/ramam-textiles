@@ -11,12 +11,11 @@ interface JournalPageProps {
 }
 
 export const JournalPage: React.FC<JournalPageProps> = ({ onNavigate }) => {
-  const isBlogPath = typeof window !== 'undefined' && (window.location.pathname.includes('/blog') || window.location.pathname.includes('/blogs'));
-  const basePath = isBlogPath ? '/blog' : '/journal';
+  const basePath = '/blog';
 
   usePageSEO({
-    title: 'Ramam Textiles • Artisan Blog & Sourcing Journal',
-    description: 'Explore in-depth technical guides, Bagru Dabu indigo dyeing chemistry, pure mulmul cotton sourcing, and private label apparel manufacturing in Jaipur.',
+    title: 'Jaipur Artisan Textile Blog & Sourcing Guides | Ramam Textiles',
+    description: 'Expert technical guides on Jaipur hand block printing, Bagru Dabu indigo dyeing, pure cotton quilting, and wholesale sourcing for boutiques and brands.',
     path: basePath
   });
 

@@ -139,11 +139,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
                   }}
                   title={product.colors[idx] || `Print Variant ${idx + 1}`}
                   aria-label={`Select ${product.colors[idx] || `Print Variant ${idx + 1}`}`}
-                  className={`w-5 h-5 sm:w-6 sm:h-6 rounded-full overflow-hidden border transition-all shrink-0 touch-manipulation ${
-                    currentImgIndex === idx
-                      ? 'border-2 border-[#9B332C] scale-110 shadow-sm'
-                      : 'border-[#D4AF37]/45 opacity-80 hover:opacity-100'
-                  }`}
+                  className={`w-5 h-5 sm:w-6 sm:h-6 rounded-full overflow-hidden border transition-all shrink-0 touch-manipulation ${currentImgIndex === idx
+                    ? 'border-2 border-[#9B332C] scale-110 shadow-sm'
+                    : 'border-[#D4AF37]/45 opacity-80 hover:opacity-100'
+                    }`}
                 >
                   <img
                     src={resolveProductImage(img)}
@@ -188,20 +187,18 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onNavigate })
               rel="noopener noreferrer"
               onClick={e => e.stopPropagation()}
               className="flex-1 py-2 px-2 sm:py-2.5 sm:px-3 min-h-[38px] sm:min-h-[42px] text-[10px] sm:text-xs font-bold uppercase tracking-wider rounded-xl transition-all flex items-center justify-center gap-1 sm:gap-1.5 shadow-sm font-royal-title touch-manipulation bg-[#165B46] hover:bg-[#0F4232] text-[#FAF5EE]"
-              title="Enquire Price on WhatsApp (+91 70143 05557)"
+              title="Chat on WhatsApp"
             >
               <MessageCircle className="w-3.5 h-3.5 shrink-0" />
-              <span className="sm:hidden">Enquire</span>
-              <span className="hidden sm:inline">WhatsApp Price</span>
+              <span>WhatsApp</span>
             </a>
 
             <button
               onClick={handleQuickAdd}
-              className={`min-h-[38px] min-w-[38px] sm:min-h-[42px] sm:min-w-[42px] px-2.5 rounded-xl transition-all flex items-center justify-center font-royal-title touch-manipulation ${
-                isAdded
-                  ? 'bg-[#165B46] text-white'
-                  : 'bg-[#FAF0EB] hover:bg-[#9B332C] text-[#9B332C] hover:text-white border border-[#9B332C]/35'
-              }`}
+              className={`min-h-[38px] min-w-[38px] sm:min-h-[42px] sm:min-w-[42px] px-2.5 rounded-xl transition-all flex items-center justify-center font-royal-title touch-manipulation ${isAdded
+                ? 'bg-[#165B46] text-white'
+                : 'bg-[#FAF0EB] hover:bg-[#9B332C] text-[#9B332C] hover:text-white border border-[#9B332C]/35'
+                }`}
               title="Add to RFQ Basket"
               aria-label={`Add ${product.name} to RFQ Basket`}
             >

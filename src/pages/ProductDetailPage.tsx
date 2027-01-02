@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { 
-  ArrowLeft, CheckCircle2, ShieldCheck, Truck, Sparkles, Heart, 
+import {
+  ArrowLeft, CheckCircle2, ShieldCheck, Truck, Sparkles, Heart,
   Share2, Layers, HelpCircle, Package, Award, Scissors,
   Plus, Minus, Info, ChevronRight, FileText, Download, Star,
   ZoomIn, MessageCircle, Ruler, Maximize2, X
@@ -20,11 +20,11 @@ interface ProductDetailPageProps {
 }
 
 export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNavigate }) => {
-  const { 
-    addToInquiry, 
-    openQuickQuote, 
+  const {
+    addToInquiry,
+    openQuickQuote,
     showToast,
-    openPolicyModal 
+    openPolicyModal
   } = useApp();
 
   const product = PRODUCTS.find(p => p.slug === slug) || PRODUCTS[0];
@@ -81,24 +81,24 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-10 sm:space-y-12 font-royal-body pb-20 md:pb-24 lg:pb-12">
-      
+
       {/* Breadcrumb Navigation */}
       <nav className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs text-stone-500 tracking-wider">
-        <button 
+        <button
           onClick={() => { onNavigate('/'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
           className="hover:text-[#C8376B] hover:underline transition-colors"
         >
           Home
         </button>
         <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-        <button 
+        <button
           onClick={() => { onNavigate('/shop'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
           className="hover:text-[#C8376B] hover:underline transition-colors"
         >
           Jaipur Atelier
         </button>
         <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-        <button 
+        <button
           onClick={() => { onNavigate(`/category/${product.category}`); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
           className="hover:text-[#C8376B] hover:underline capitalize transition-colors"
         >
@@ -110,10 +110,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
 
       {/* Main Product Showcase Section */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-        
+
         {/* Left Column: Image Gallery with Lightbox Zoom */}
         <div className="lg:col-span-7 space-y-4">
-          <div 
+          <div
             onClick={() => setIsZoomOpen(true)}
             className="relative aspect-[4/5] rounded-[32px] overflow-hidden bg-[#F0E6D8] shadow-xl border border-[#D4AF37]/35 group cursor-zoom-in"
           >
@@ -202,21 +202,20 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                     setActiveImageIndex(idx);
                     if (product.colors[idx]) setSelectedColor(product.colors[idx]);
                   }}
-                  className={`relative w-20 h-24 rounded-2xl overflow-hidden border-2 transition-all flex-shrink-0 ${
-                    activeImageIndex === idx 
-                      ? 'border-[#9B332C] ring-2 ring-[#9B332C]/30 shadow-md scale-105' 
+                  className={`relative w-20 h-24 rounded-2xl overflow-hidden border-2 transition-all flex-shrink-0 ${activeImageIndex === idx
+                      ? 'border-[#9B332C] ring-2 ring-[#9B332C]/30 shadow-md scale-105'
                       : 'border-[#D4AF37]/35 opacity-70 hover:opacity-100'
-                  }`}
+                    }`}
                 >
                   <picture className="w-full h-full block">
                     <source srcSet={resolveAvifImage(img)} type="image/avif" />
                     <source srcSet={resolveWebpImage(img)} type="image/webp" />
-                    <img 
-                      src={resolveProductImage(img)} 
-                      alt={`${product.name} ${idx}`} 
+                    <img
+                      src={resolveProductImage(img)}
+                      alt={`${product.name} ${idx}`}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-full object-cover" 
+                      className="w-full h-full object-cover"
                       onError={(e) => {
                         const target = e.currentTarget as HTMLImageElement;
                         if (!target.dataset.fallbackTried) {
@@ -291,7 +290,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold font-royal-title uppercase tracking-wider shadow-sm transition-colors"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
-                <span>+91 70143 05557</span>
+                <span>WhatsApp</span>
               </a>
             </div>
 
@@ -317,44 +316,40 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 <button
                   type="button"
                   onClick={() => setQuantity(product.moq)}
-                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${
-                    quantity === product.moq 
-                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm' 
+                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${quantity === product.moq
+                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm'
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
-                  }`}
+                    }`}
                 >
                   Catalogue MOQ
                 </button>
                 <button
                   type="button"
                   onClick={() => setQuantity(100)}
-                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${
-                    quantity === 100 
-                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm' 
+                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${quantity === 100
+                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm'
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
-                  }`}
+                    }`}
                 >
                   100 pcs (Bulk Batch)
                 </button>
                 <button
                   type="button"
                   onClick={() => setQuantity(200)}
-                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${
-                    quantity === 200 
-                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm' 
+                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${quantity === 200
+                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm'
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
-                  }`}
+                    }`}
                 >
                   200 pcs (Bulk Tier 3)
                 </button>
                 <button
                   type="button"
                   onClick={() => setQuantity(500)}
-                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${
-                    quantity === 500 
-                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm' 
+                  className={`text-[10px] font-mono px-2.5 py-1 rounded-full border transition-all ${quantity === 500
+                      ? 'bg-[#9B332C] text-white border-[#9B332C] font-bold shadow-sm'
                       : 'bg-[#F5EDE1] text-stone-700 border-[#D4AF37]/35 hover:border-[#9B332C]'
-                  }`}
+                    }`}
                 >
                   500+ pcs (Enterprise)
                 </button>
@@ -386,11 +381,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                         setSelectedColor(col);
                         if (variantImg) setActiveImageIndex(idx);
                       }}
-                      className={`pill-nav-btn text-xs flex items-center gap-2 ${
-                        selectedColor === col
+                      className={`pill-nav-btn text-xs flex items-center gap-2 ${selectedColor === col
                           ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
                           : ''
-                      }`}
+                        }`}
                     >
                       {variantImg && (
                         <img
@@ -422,11 +416,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                   <button
                     key={sz}
                     onClick={() => setSelectedSize(sz)}
-                    className={`pill-nav-btn text-xs ${
-                      selectedSize === sz
+                    className={`pill-nav-btn text-xs ${selectedSize === sz
                         ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
                         : ''
-                    }`}
+                      }`}
                   >
                     {sz}
                   </button>
@@ -450,7 +443,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
               className="w-full py-4 px-6 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 rounded-full shadow-lg transition-all font-royal-title"
             >
               <MessageCircle className="w-4 h-4 text-white" />
-              <span>Enquire Price on WhatsApp (+91 70143 05557)</span>
+              <span>WhatsApp</span>
             </a>
 
             <button
@@ -509,8 +502,8 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                 </div>
                 <div className="flex items-center gap-1.5 text-stone-700">
                   <FileText className="w-3.5 h-3.5 text-[#9B332C] shrink-0" />
-                  <button 
-                    type="button" 
+                  <button
+                    type="button"
                     onClick={() => openPolicyModal('privacy')}
                     className="hover:text-[#9B332C] underline text-left cursor-pointer font-medium"
                   >
@@ -528,41 +521,37 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
         <div className="flex items-center gap-2 border-b border-[#D4AF37]/25 pb-4 overflow-x-auto scrollbar-none relative z-10">
           <button
             onClick={() => setActiveTab('details')}
-            className={`pill-nav-btn ${
-              activeTab === 'details'
+            className={`pill-nav-btn ${activeTab === 'details'
                 ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
                 : ''
-            }`}
+              }`}
           >
             Craft Story &amp; Overview
           </button>
           <button
             onClick={() => setActiveTab('specs')}
-            className={`pill-nav-btn ${
-              activeTab === 'specs'
+            className={`pill-nav-btn ${activeTab === 'specs'
                 ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
                 : ''
-            }`}
+              }`}
           >
             Technical Specifications
           </button>
           <button
             onClick={() => setActiveTab('wholesale')}
-            className={`pill-nav-btn ${
-              activeTab === 'wholesale'
+            className={`pill-nav-btn ${activeTab === 'wholesale'
                 ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
                 : ''
-            }`}
+              }`}
           >
             MOQ Tiers &amp; Lead Times
           </button>
           <button
             onClick={() => setActiveTab('custom')}
-            className={`pill-nav-btn ${
-              activeTab === 'custom'
+            className={`pill-nav-btn ${activeTab === 'custom'
                 ? 'pill-nav-btn-active bg-[#9B332C] text-white border-[#9B332C]'
                 : ''
-            }`}
+              }`}
           >
             Custom Branding &amp; Care
           </button>
@@ -666,7 +655,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
                             className="inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800 font-bold underline"
                           >
                             <MessageCircle className="w-3.5 h-3.5" />
-                            <span>Enquire Price on WhatsApp</span>
+                            <span>WhatsApp</span>
                           </a>
                         </td>
                         <td className="p-3.5">{row.lead}</td>
@@ -740,7 +729,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
 
       {/* Lightbox Image Zoom Modal */}
       {isZoomOpen && (
-        <div 
+        <div
           id="product-zoom-modal"
           role="dialog"
           aria-modal="true"
@@ -748,19 +737,19 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
           onClick={() => setIsZoomOpen(false)}
           className="fixed inset-0 z-50 bg-black/90 p-4 sm:p-8 flex items-center justify-center animate-fade-in cursor-zoom-out"
         >
-          <button 
+          <button
             onClick={() => setIsZoomOpen(false)}
             className="absolute top-6 right-6 p-2 rounded-full bg-white/10 text-white hover:bg-white/20 transition-colors"
           >
             <X className="w-6 h-6" />
           </button>
           <picture className="max-h-[90vh] max-w-[90vw] flex items-center justify-center">
-            <source 
-              srcSet={resolveWebpImage(product.images[activeImageIndex] || product.images[0])} 
-              type="image/webp" 
+            <source
+              srcSet={resolveWebpImage(product.images[activeImageIndex] || product.images[0])}
+              type="image/webp"
             />
-            <img 
-              src={resolveProductImage(product.images[activeImageIndex] || product.images[0])} 
+            <img
+              src={resolveProductImage(product.images[activeImageIndex] || product.images[0])}
               alt={product.name}
               className="max-h-[90vh] max-w-[90vw] object-contain rounded-2xl shadow-2xl"
               onError={(e) => {
@@ -788,10 +777,10 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ slug, onNa
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 min-h-[44px] py-2.5 px-3 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase rounded-full shadow-md flex items-center justify-center gap-1.5 touch-manipulation"
-          title="Enquire Price on WhatsApp"
+          title="Chat on WhatsApp"
         >
           <MessageCircle className="w-4 h-4 shrink-0 text-white" />
-          <span className="truncate">WhatsApp Price</span>
+          <span className="truncate">WhatsApp</span>
         </a>
         <button
           onClick={handleAddToBasket}

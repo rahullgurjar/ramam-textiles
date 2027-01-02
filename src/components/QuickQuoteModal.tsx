@@ -12,7 +12,7 @@ import { PhoneInputWithCountry } from './PhoneInputWithCountry';
 
 export const QuickQuoteModal: React.FC = () => {
   const { isQuickQuoteOpen, closeQuickQuote, activeQuoteProduct, showToast } = useApp();
-  
+
   const [inquiryType, setInquiryType] = useState<'bulk' | 'sample' | 'swatch'>('bulk');
   const [name, setName] = useState('');
   const [company, setCompanyName] = useState('');
@@ -27,7 +27,7 @@ export const QuickQuoteModal: React.FC = () => {
 
   if (!isQuickQuoteOpen || !activeQuoteProduct) return null;
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
     const validation = validateComprehensiveLead({
@@ -48,7 +48,7 @@ export const QuickQuoteModal: React.FC = () => {
     }
 
     setFormError('');
-    submitToGoogleSheet({
+    const res = await submitToGoogleSheet({
       formType: 'Quick Quote & Sample Request',
       inquiryType,
       productSku: activeQuoteProduct.sku,
@@ -62,12 +62,18 @@ export const QuickQuoteModal: React.FC = () => {
       notes: notes || 'N/A',
       submittedAt: new Date().toISOString()
     });
+    if (!res.success) {
+      const err = res.error || 'Unable to submit quote request. Please try again.';
+      setFormError(err);
+      showToast(err, 'error');
+      return;
+    }
     setIsSubmitted(true);
     showToast(`Inquiry for ${activeQuoteProduct.name} received! Our Jaipur desk will reply shortly.`, 'success');
   };
 
   return (
-    <div 
+    <div
       id="quick-quote-modal"
       role="dialog"
       aria-modal="true"
@@ -75,7 +81,7 @@ export const QuickQuoteModal: React.FC = () => {
       className="fixed inset-0 z-50 overflow-y-auto bg-black/60 p-3 sm:p-4 flex items-center justify-center animate-fade-in font-royal-body"
     >
       <div className="w-full max-w-xl bg-[#FAF5EE] rounded-[24px] sm:rounded-[28px] shadow-2xl border border-[#D4AF37]/45 overflow-hidden max-h-[92vh] flex flex-col">
-        
+
         {/* Header */}
         <div className="p-5 bg-[#FAF0EB] text-[#241A16] border-b border-[#D4AF37]/35 flex items-center justify-between shadow-sm">
           <div className="flex items-center gap-2.5">
@@ -87,7 +93,7 @@ export const QuickQuoteModal: React.FC = () => {
               <span className="text-[10px] text-stone-600 font-medium">Direct Jaipur Atelier Manufacturer Desk</span>
             </div>
           </div>
-          <button 
+          <button
             onClick={closeQuickQuote}
             className="p-1.5 rounded-full text-stone-600 hover:text-white hover:bg-[#9B332C] transition-colors"
           >
@@ -144,9 +150,9 @@ export const QuickQuoteModal: React.FC = () => {
               <div className="p-3.5 bg-[#F5EDE1] rounded-2xl border border-[#D4AF37]/35 flex gap-3 shadow-sm">
                 <picture className="w-14 h-16 shrink-0 block">
                   <source srcSet={resolveWebpImage(activeQuoteProduct.images[0])} type="image/webp" />
-                  <img 
-                    src={resolveProductImage(activeQuoteProduct.images[0])} 
-                    alt={activeQuoteProduct.name} 
+                  <img
+                    src={resolveProductImage(activeQuoteProduct.images[0])}
+                    alt={activeQuoteProduct.name}
                     loading="lazy"
                     decoding="async"
                     className="w-14 h-16 object-cover rounded-xl border border-[#D4AF37]/30 shadow-sm"
@@ -180,33 +186,30 @@ export const QuickQuoteModal: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setInquiryType('bulk')}
-                    className={`py-2 px-3 rounded-full text-center font-bold font-royal-title transition-all border ${
-                      inquiryType === 'bulk' 
-                        ? 'bg-[#9B332C] text-white border-[#9B332C] shadow-sm' 
-                        : 'bg-[#F5EDE1] text-[#241A16] border-[#D4AF37]/35 hover:border-[#9B332C]'
-                    }`}
+                    className={`py-2 px-3 rounded-full text-center font-bold font-royal-title transition-all border ${inquiryType === 'bulk'
+                      ? 'bg-[#9B332C] text-white border-[#9B332C] shadow-sm'
+                      : 'bg-[#F5EDE1] text-[#241A16] border-[#D4AF37]/35 hover:border-[#9B332C]'
+                      }`}
                   >
                     Bulk Order
                   </button>
                   <button
                     type="button"
                     onClick={() => setInquiryType('sample')}
-                    className={`py-2 px-3 rounded-full text-center font-bold font-royal-title transition-all border ${
-                      inquiryType === 'sample' 
-                        ? 'bg-[#9B332C] text-white border-[#9B332C] shadow-sm' 
-                        : 'bg-[#F5EDE1] text-[#241A16] border-[#D4AF37]/35 hover:border-[#9B332C]'
-                    }`}
+                    className={`py-2 px-3 rounded-full text-center font-bold font-royal-title transition-all border ${inquiryType === 'sample'
+                      ? 'bg-[#9B332C] text-white border-[#9B332C] shadow-sm'
+                      : 'bg-[#F5EDE1] text-[#241A16] border-[#D4AF37]/35 hover:border-[#9B332C]'
+                      }`}
                   >
                     Proto-Sample
                   </button>
                   <button
                     type="button"
                     onClick={() => setInquiryType('swatch')}
-                    className={`py-2 px-3 rounded-full text-center font-bold font-royal-title transition-all border ${
-                      inquiryType === 'swatch' 
-                        ? 'bg-[#9B332C] text-white border-[#9B332C] shadow-sm' 
-                        : 'bg-[#F5EDE1] text-[#241A16] border-[#D4AF37]/35 hover:border-[#9B332C]'
-                    }`}
+                    className={`py-2 px-3 rounded-full text-center font-bold font-royal-title transition-all border ${inquiryType === 'swatch'
+                      ? 'bg-[#9B332C] text-white border-[#9B332C] shadow-sm'
+                      : 'bg-[#F5EDE1] text-[#241A16] border-[#D4AF37]/35 hover:border-[#9B332C]'
+                      }`}
                   >
                     Swatch Folder
                   </button>
@@ -217,50 +220,50 @@ export const QuickQuoteModal: React.FC = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                 <div>
                   <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Your Full Name *</label>
-                  <input 
-                    type="text" 
-                    value={name} 
+                  <input
+                    type="text"
+                    value={name}
                     onChange={e => {
                       setName(e.target.value);
                       if (formError) setFormError('');
-                    }} 
-                    placeholder="e.g. Radhika Sharma" 
-                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]" 
-                    required 
+                    }}
+                    placeholder="e.g. Radhika Sharma"
+                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"
+                    required
                   />
                 </div>
                 <div>
                   <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Company / Label Name <span className="text-stone-400 font-normal lowercase">(Optional)</span></label>
-                  <input 
-                    type="text" 
-                    value={company} 
-                    onChange={e => setCompanyName(e.target.value)} 
-                    placeholder="e.g. Jaipur Indigo Boutique" 
-                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]" 
+                  <input
+                    type="text"
+                    value={company}
+                    onChange={e => setCompanyName(e.target.value)}
+                    placeholder="e.g. Jaipur Indigo Boutique"
+                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"
                   />
                 </div>
                 <div className="sm:col-span-2">
                   <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Official Business Email Address *</label>
-                  <input 
-                    type="email" 
-                    value={email} 
+                  <input
+                    type="email"
+                    value={email}
                     onChange={e => {
                       setEmail(e.target.value);
                       if (formError) setFormError('');
-                    }} 
-                    placeholder="radhika@jaipurindigo.com" 
-                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]" 
-                    required 
+                    }}
+                    placeholder="radhika@jaipurindigo.com"
+                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"
+                    required
                   />
                 </div>
                 <div>
                   <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Estimated Quantity (Units) <span className="text-stone-400 font-normal lowercase">(Optional)</span></label>
-                  <input 
-                    type="number" 
-                    min={inquiryType === 'sample' ? 1 : activeQuoteProduct.moq} 
-                    value={quantity} 
-                    onChange={e => setQuantity(Number(e.target.value))} 
-                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]" 
+                  <input
+                    type="number"
+                    min={inquiryType === 'sample' ? 1 : activeQuoteProduct.moq}
+                    value={quantity}
+                    onChange={e => setQuantity(Number(e.target.value))}
+                    className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"
                   />
                 </div>
                 <div>
@@ -286,10 +289,10 @@ export const QuickQuoteModal: React.FC = () => {
 
               <div>
                 <label className="block text-[10px] font-bold text-[#241A16] uppercase mb-0.5 font-royal-title">Specific Requirements <span className="text-stone-400 font-normal lowercase">(Optional)</span></label>
-                <textarea 
-                  rows={2} 
-                  value={notes} 
-                  onChange={e => setNotes(e.target.value)} 
+                <textarea
+                  rows={2}
+                  value={notes}
+                  onChange={e => setNotes(e.target.value)}
                   placeholder="Mention custom colors, custom batch requirements, target FOB pricing..."
                   className="w-full px-3 py-2 bg-[#F5EDE1] border border-[#D4AF37]/35 rounded-xl text-xs text-[#241A16] focus:outline-none focus:border-[#9B332C] focus:bg-[#FAF5EE]"
                 ></textarea>
@@ -315,7 +318,7 @@ export const QuickQuoteModal: React.FC = () => {
                   className="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 rounded-full shadow transition-colors"
                 >
                   <MessageCircle className="w-4 h-4 text-white" />
-                  <span>Enquire Price Directly on WhatsApp</span>
+                  <span>WhatsApp</span>
                 </a>
               </div>
             </form>

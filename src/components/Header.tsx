@@ -553,7 +553,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, navigate }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-1.5 py-2.5 px-2.5 bg-white/80 border border-[#D4AF37]/30 rounded-xl text-[#165B46] hover:border-[#165B46] transition-colors"
-                  title="WhatsApp Jaipur Atelier (+91 70143 05557)"
+                  title="WhatsApp"
                 >
                   <MessageCircle className="w-3.5 h-3.5" />
                   <span>WhatsApp</span>

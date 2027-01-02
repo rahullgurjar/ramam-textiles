@@ -100,6 +100,8 @@ export async function submitToGoogleSheet(data: Record<string, any>): Promise<Su
     await fetch(url, {
       method: 'POST',
       mode: 'no-cors',
+      redirect: 'follow',
+      keepalive: true,
       headers: {
         'Content-Type': 'text/plain;charset=utf-8',
       },

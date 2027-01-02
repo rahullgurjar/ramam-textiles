@@ -387,12 +387,12 @@ export const App: React.FC = () => {
         href="https://wa.me/917014305557"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat on WhatsApp for Wholesale Catalogue"
-        title="Get Wholesale Catalogue on WhatsApp (+91 70143 05557)"
+        aria-label="Chat on WhatsApp"
+        title="Chat on WhatsApp"
         className="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl border border-emerald-400/50 transition-transform hover:scale-105 font-royal-title text-xs font-bold tracking-wider"
       >
         <MessageCircle className="w-5 h-5" />
-        <span className="hidden sm:inline">WhatsApp Catalogue</span>
+        <span>WhatsApp</span>
       </a>
 
       {/* Interactive Drawers & Modals (Lazy Loaded on Demand) */}

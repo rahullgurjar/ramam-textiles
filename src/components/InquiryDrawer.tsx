@@ -65,8 +65,9 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
     } catch (e) {}
   };
 
-  const handleSubmitOfficialRfq = (e: React.FormEvent) => {
+  const handleSubmitOfficialRfq = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
     setFormError(null);
 
     const validation = validateComprehensiveLead({
@@ -88,7 +89,7 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
 
     setIsSubmitting(true);
     const generatedId = `RFQ-RT-${Math.floor(100000 + Math.random() * 900000)}`;
-    submitToGoogleSheet({
+    const res = await submitToGoogleSheet({
       formType: 'Official Wholesale RFQ Drawer',
       rfqId: generatedId,
       name: contactName,
@@ -108,12 +109,17 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
       submittedAt: new Date().toISOString()
     });
 
-    setTimeout(() => {
-      setRfqSubmittedId(generatedId);
-      setIsSubmitting(false);
-      triggerConfetti();
-      showToast(`Quotation inquiry #${generatedId} submitted successfully!`, 'success');
-    }, 800);
+    setIsSubmitting(false);
+    if (!res.success) {
+      const err = res.error || 'Unable to submit quotation request. Please try again.';
+      setFormError(err);
+      showToast(err, 'error');
+      return;
+    }
+
+    setRfqSubmittedId(generatedId);
+    triggerConfetti();
+    showToast(`Quotation inquiry #${generatedId} submitted successfully!`, 'success');
   };
 
   const handlePrintQuotation = () => {
@@ -466,7 +472,7 @@ export const InquiryDrawer: React.FC<{ onNavigate: (path: string) => void }> = (
                       className="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 rounded-full shadow transition-colors"
                     >
                       <MessageCircle className="w-4 h-4 text-white" />
-                      <span>Enquire Prices on WhatsApp (+91 70143 05557)</span>
+                      <span>WhatsApp</span>
                     </a>
 
                     <a

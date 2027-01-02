@@ -22,8 +22,7 @@ export const JournalDetailPage: React.FC<JournalDetailPageProps> = ({ slug, onNa
   const article = getBlogArticleBySlug(slug) || JOURNAL_ARTICLES.find(a => a.slug === slug) || JOURNAL_ARTICLES[0];
   const allArticles = getPublishedArticles();
   const related = (allArticles.length > 0 ? allArticles : JOURNAL_ARTICLES).filter(a => a.slug !== article.slug).slice(0, 2);
-  const isBlogPath = typeof window !== 'undefined' && (window.location.pathname.includes('/blog') || window.location.pathname.includes('/blogs'));
-  const basePath = isBlogPath ? '/blog' : '/journal';
+  const basePath = '/blog';
   const getArticleUrl = (articleSlug: string) => `${basePath}/${articleSlug}`;
 
   const [openFaqIndex, setOpenFaqIndex] = React.useState<number | null>(0);
@@ -50,7 +49,7 @@ export const JournalDetailPage: React.FC<JournalDetailPageProps> = ({ slug, onNa
   }, [article]);
 
   usePageSEO({
-    title: `${article.title} | Ramam Textiles Journal`,
+    title: `${article.title} | Ramam Textiles`,
     description: article.excerpt,
     path: getArticleUrl(article.slug),
     image: article.coverImage

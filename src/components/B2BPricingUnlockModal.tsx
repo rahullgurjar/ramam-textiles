@@ -26,7 +26,7 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
 
   if (!isOpen) return null;
 
-  const handleUnlock = (e: React.FormEvent) => {
+  const handleUnlock = async (e: React.FormEvent) => {
     e.preventDefault();
 
     const validation = validateComprehensiveLead({
@@ -45,7 +45,7 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
     }
 
     setFormError('');
-    submitToGoogleSheet({
+    const res = await submitToGoogleSheet({
       formType: 'B2B Wholesale Price Tier Unlock',
       name,
       company: companyName || 'N/A',
@@ -55,6 +55,12 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
       country,
       buyerType,
     });
+    if (!res.success) {
+      const err = res.error || 'Unable to submit request. Please try again.';
+      setFormError(err);
+      showToast(err, 'error');
+      return;
+    }
 
     unlockB2BPricing({
       companyName: companyName.trim() || name.trim(),
@@ -65,7 +71,7 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
   };
 
   return (
-    <div 
+    <div
       id="b2b-pricing-modal"
       role="dialog"
       aria-modal="true"
@@ -82,7 +88,7 @@ export const B2BPricingUnlockModal: React.FC<B2BPricingUnlockModalProps> = ({ is
           >
             <X className="w-5 h-5" />
           </button>
-          
+
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#FAF0EB] border border-[#EACAC0] rounded-full text-[#9B332C] text-xs font-bold uppercase tracking-wider mb-3 font-royal-title">
             <Lock className="w-3.5 h-3.5 text-[#9B332C]" />
             <span>Jaipur B2B Wholesale Portal</span>

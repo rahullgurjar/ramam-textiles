@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { 
+import {
   Send, CheckCircle2, ShieldCheck,
   RotateCcw, Check, MessageSquare, AlertTriangle
 } from 'lucide-react';
@@ -81,7 +81,7 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
 
   const toggleProduct = (product: string) => {
     if (formError?.field === 'products') setFormError(null);
-    setSelectedProducts(prev => 
+    setSelectedProducts(prev =>
       prev.includes(product)
         ? (prev.length > 1 ? prev.filter(p => p !== product) : prev)
         : [...prev, product]
@@ -96,8 +96,9 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
     );
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
 
     // 1. Comprehensive Fake Details & Bot Detection
     const validation = validateComprehensiveLead({
@@ -125,7 +126,7 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
     const generatedId = `RT-BULK-${Math.floor(10000 + Math.random() * 90000)}`;
 
     // Submit inquiry directly to Google Sheets via Google Apps Script Web App
-    submitToGoogleSheet({
+    const res = await submitToGoogleSheet({
       enquiryId: generatedId,
       formType: 'Bulk Order Enquiry',
       fullName,
@@ -139,14 +140,18 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
       notes: notes || 'N/A',
     });
 
-    // Display confirmation & Reference ID
-    setTimeout(() => {
-      setEnquiryRefId(generatedId);
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-      showToast(`Bulk enquiry #${generatedId} submitted successfully! Our export desk will reply within 24 hours.`, 'success');
-      if (onSuccess) onSuccess();
-    }, 600);
+    setIsSubmitting(false);
+    if (!res.success) {
+      const err = res.error || 'Unable to submit enquiry. Please try again.';
+      setFormError({ message: err });
+      showToast(err, 'error');
+      return;
+    }
+
+    setEnquiryRefId(generatedId);
+    setIsSubmitted(true);
+    showToast(`Bulk enquiry #${generatedId} submitted successfully! Our export desk will reply within 24 hours.`, 'success');
+    if (onSuccess) onSuccess();
   };
 
   const handleReset = () => {
@@ -158,7 +163,7 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
   return (
     <div id={id} className={`w-full ${className}`}>
       <div className="bg-[#FAF5EE] rounded-[32px] sm:rounded-[36px] border border-[#D4AF37]/40 shadow-xl overflow-hidden relative">
-        
+
         {/* Subtle decorative Jaali corner accents */}
         <div className="absolute top-0 right-0 w-64 h-64 bg-jaipur-jaali opacity-5 pointer-events-none rounded-bl-full" />
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-jaipur-jaali opacity-5 pointer-events-none rounded-tr-full" />
@@ -170,11 +175,11 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
               <span className="w-2 h-2 rounded-full bg-[#9B332C] animate-pulse" />
               <span>Direct Jaipur Atelier Quotation Desk</span>
             </div>
-            
+
             <h2 className="font-playfair text-2xl sm:text-4xl font-bold text-[#241A16] tracking-tight">
               Submit Your Bulk Order / Wholesale Enquiry
             </h2>
-            
+
             <p className="text-stone-600 font-royal-body text-xs sm:text-sm leading-relaxed">
               Partner directly with our Jaipur manufacturing workshop. MOQ is different for every product — it is clearly mentioned with each product in our catalogue. Worldwide air express door delivery available.
             </p>
@@ -296,7 +301,7 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
                   autoComplete="off"
                 />
               </div>
-              
+
               {/* Step 1: Products of Interest (matching craftofpinkcity pill layout) */}
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
@@ -315,11 +320,10 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
                         key={product}
                         type="button"
                         onClick={() => toggleProduct(product)}
-                        className={`px-4 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
-                          isSelected
-                            ? 'bg-[#9B332C] text-[#FAF5EE] shadow-md ring-2 ring-[#9B332C]/25'
-                            : 'bg-white border border-[#D4AF37]/40 text-[#241A16] hover:border-[#9B332C]/60 hover:text-[#9B332C] hover:bg-[#FAF5EE]'
-                        }`}
+                        className={`px-4 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${isSelected
+                          ? 'bg-[#9B332C] text-[#FAF5EE] shadow-md ring-2 ring-[#9B332C]/25'
+                          : 'bg-white border border-[#D4AF37]/40 text-[#241A16] hover:border-[#9B332C]/60 hover:text-[#9B332C] hover:bg-[#FAF5EE]'
+                          }`}
                       >
                         <span className="font-bold flex items-center">{isSelected ? <Check className="w-3.5 h-3.5" /> : '+'}</span>
                         <span>{product}</span>
@@ -339,13 +343,12 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
                   </label>
                   <div className="space-y-2">
                     {VOLUME_TIERS.map(tier => (
-                      <label 
+                      <label
                         key={tier.id}
-                        className={`flex items-center justify-between p-3 rounded-xl border text-xs cursor-pointer transition-all ${
-                          volumeTier === tier.label
-                            ? 'bg-[#FAF0EB] border-[#9B332C] text-[#241A16] font-bold shadow-sm'
-                            : 'bg-white border-[#D4AF37]/35 text-stone-700 hover:border-stone-400'
-                        }`}
+                        className={`flex items-center justify-between p-3 rounded-xl border text-xs cursor-pointer transition-all ${volumeTier === tier.label
+                          ? 'bg-[#FAF0EB] border-[#9B332C] text-[#241A16] font-bold shadow-sm'
+                          : 'bg-white border-[#D4AF37]/35 text-stone-700 hover:border-stone-400'
+                          }`}
                       >
                         <div className="flex items-center gap-2.5">
                           <input
@@ -372,8 +375,8 @@ export const BulkOrderEnquiryForm: React.FC<BulkOrderEnquiryFormProps> = ({
                   </label>
                   <div className="bg-white border border-[#D4AF37]/35 rounded-xl p-3.5 space-y-2.5 shadow-sm">
                     {CUSTOMIZATION_OPTIONS.map(cust => (
-                      <label 
-                        key={cust.id} 
+                      <label
+                        key={cust.id}
                         className="flex items-center gap-2.5 text-xs text-stone-700 cursor-pointer select-none hover:text-[#241A16]"
                       >
                         <input

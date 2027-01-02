@@ -45,7 +45,7 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
     }
   };
 
-  const handleCatalogSubscribe = (e: React.FormEvent) => {
+  const handleCatalogSubscribe = async (e: React.FormEvent) => {
     e.preventDefault();
     const emailRes = validateEmailAddress(catalogEmail);
     if (!emailRes.isValid) {
@@ -56,10 +56,16 @@ export const Footer: React.FC<FooterProps> = ({ navigate }) => {
     }
 
     setCatalogError('');
-    submitToGoogleSheet({
+    const res = await submitToGoogleSheet({
       formType: 'Wholesale Catalog PDF Download',
       email: catalogEmail.trim(),
     });
+    if (!res.success) {
+      const err = res.error || 'Unable to submit request. Please try again.';
+      setCatalogError(err);
+      showToast(err, 'error');
+      return;
+    }
 
     setIsSubscribed(true);
     showToast('Success! The 2026 Wholesale Lookbook & Line Sheet has been sent to your email.', 'success');

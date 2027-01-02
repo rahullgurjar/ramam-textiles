@@ -31,11 +31,13 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
   const [inquiryType, setInquiryType] = useState('Wholesale Catalog & Pricing');
   const [message, setMessage] = useState('');
   const [botHoneypot, setBotHoneypot] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [formError, setFormError] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
 
     const validation = validateComprehensiveLead({
       name,
@@ -56,7 +58,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
     }
 
     setFormError('');
-    submitToGoogleSheet({
+    setIsSubmitting(true);
+    const res = await submitToGoogleSheet({
       formType: 'Contact Page Inquiry',
       name,
       company: company || 'N/A',
@@ -67,6 +70,14 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
       inquiryType,
       message: message || 'N/A',
     });
+    setIsSubmitting(false);
+
+    if (!res.success) {
+      const err = res.error || 'Failed to submit inquiry. Please try again.';
+      setFormError(err);
+      showToast(err, 'error');
+      return;
+    }
 
     setIsSubmitted(true);
     showToast('Your inquiry has been sent to our Jaipur export desk!', 'success');
@@ -130,10 +141,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition-colors"
-                      title="Chat on WhatsApp (+91 70143 05557)"
+                      title="Chat on WhatsApp"
                     >
                       <MessageSquare className="w-3.5 h-3.5" />
-                      <span>+91 70143 05557</span>
+                      <span>WhatsApp</span>
                       <ExternalLink className="w-3 h-3" />
                     </a>
                   </div>
@@ -363,10 +374,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
 
               <button
                 type="submit"
-                className="pill-btn-rose w-full py-4 text-xs font-bold uppercase tracking-widest rounded-full shadow-xl flex items-center justify-center gap-2"
+                disabled={isSubmitting}
+                className="pill-btn-rose w-full py-4 text-xs font-bold uppercase tracking-widest rounded-full shadow-xl flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer"
               >
                 <Send className="w-4 h-4" />
-                <span>Submit Inquiry to Jaipur Merchandiser</span>
+                <span>{isSubmitting ? 'Submitting Inquiry...' : 'Submit Inquiry to Jaipur Merchandiser'}</span>
               </button>
             </form>
           )}

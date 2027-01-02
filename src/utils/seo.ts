@@ -7,95 +7,117 @@ export interface SEOProps {
   image?: string;
 }
 
-export const DEFAULT_SEO: Record<string, { title: string; description: string }> = {
+export const DEFAULT_SEO: Record<string, { title: string; description: string; path?: string }> = {
   home: {
     title: 'Wholesale Hand Block Print Quilted Bags Manufacturer in Jaipur | Ramam Textiles',
-    description: 'Ramam Textiles, Jaipur — manufacturer of hand block print quilted bags, pouches and home textiles. Private label available, export to all countries. Ask for our wholesale catalogue.'
+    description: 'Ramam Textiles, Jaipur — manufacturer of hand block print quilted bags, pouches and home textiles. Private label available, export to all countries. Ask for our wholesale catalogue.',
+    path: '/'
   },
   shop: {
     title: 'Wholesale Hand Block Print Bags, Pouches & Home Textiles Catalog | Ramam Textiles',
-    description: 'Explore hand block print quilted tote bags, sling bags, vanity pouches, and home textiles. MOQ differs per product in our wholesale catalogue — direct from Jaipur manufacturer.'
+    description: 'Explore hand block print quilted tote bags, sling bags, vanity pouches, and home textiles. MOQ differs per product in our wholesale catalogue — direct from Jaipur manufacturer.',
+    path: '/shop'
   },
   collections: {
     title: 'Wholesale Hand Block Print Collections — Jaipur Manufacturer | Ramam Textiles',
-    description: 'Wholesale hand block print quilted bags, pouches, and home textiles from our Jaipur manufacturer studio for boutiques, resellers, and private label brands worldwide.'
+    description: 'Wholesale hand block print quilted bags, pouches, and home textiles from our Jaipur manufacturer studio for boutiques, resellers, and private label brands worldwide.',
+    path: '/collections'
   },
   customManufacturing: {
     title: 'Custom Private Label Quilted Bags & Pouches Manufacturer Jaipur | Ramam Textiles',
-    description: 'Custom hand block print quilted bags, pouches, and home textiles manufacturing with custom wooden block carving, own logo tags, and private label packaging in Jaipur.'
+    description: 'Custom hand block print quilted bags, pouches, and home textiles manufacturing with custom wooden block carving, own logo tags, and private label packaging in Jaipur.',
+    path: '/custom-manufacturing'
   },
   bulkEnquiry: {
     title: 'Bulk Order & Wholesale Quotation Request | Ramam Textiles',
-    description: 'Submit wholesale requirements for bulk hand block print quilted bags, pouches, and home textiles. MOQ differs per product — request catalogue and quote from Jaipur.'
+    description: 'Submit wholesale requirements for bulk hand block print quilted bags, pouches, and home textiles. MOQ differs per product — request catalogue and quote from Jaipur.',
+    path: '/bulk-enquiry'
   },
   wholesale: {
     title: 'Wholesale Block Print Bags & Pouches — Bulk Order, Private Label | Ramam Textiles Jaipur',
-    description: 'Wholesale hand block print quilted bags and pouches direct from Jaipur manufacturer for boutiques, resellers and brands. MOQ differs per product, private label available.'
+    description: 'Wholesale hand block print quilted bags and pouches direct from Jaipur manufacturer for boutiques, resellers and brands. MOQ differs per product, private label available.',
+    path: '/wholesale'
   },
   craftsmanship: {
     title: 'Bagru & Sanganer Hand Block Printing Heritage | Ramam Textiles',
-    description: 'Explore the 400-year-old artisanal process of hand block carving, botanical mud-resist Dabu dyeing, river washing, and sun curing for quilted bags and home textiles in Jaipur.'
+    description: 'Explore the 400-year-old artisanal process of hand block carving, botanical mud-resist Dabu dyeing, river washing, and sun curing for quilted bags and home textiles in Jaipur.',
+    path: '/craftsmanship'
   },
   about: {
     title: 'About Ramam Textiles | Hand Block Print Manufacturer in Jaipur',
-    description: 'Meet the Jaipur artisans and block printers behind Ramam Textiles, manufacturing hand block print quilted bags, pouches, and home textiles for global boutiques.'
+    description: 'Meet the Jaipur artisans and block printers behind Ramam Textiles, manufacturing hand block print quilted bags, pouches, and home textiles for global boutiques.',
+    path: '/about'
   },
   lookbook: {
     title: 'Editorial Lookbook — Quilted Bags, Pouches & Home Textiles | Ramam Textiles',
-    description: 'Visual lookbook of handcrafted quilted cotton tote bags, sling bags, vanity pouches, and home textiles styled in Jaipur.'
+    description: 'Visual lookbook of handcrafted quilted cotton tote bags, sling bags, vanity pouches, and home textiles styled in Jaipur.',
+    path: '/lookbook'
   },
   blog: {
     title: 'Jaipur Artisan Textile Blog & Sourcing Guides | Ramam Textiles',
-    description: 'Expert technical guides on Jaipur hand block printing, Bagru Dabu indigo dyeing, pure cotton quilting, and wholesale sourcing for boutiques and brands.'
+    description: 'Expert technical guides on Jaipur hand block printing, Bagru Dabu indigo dyeing, pure cotton quilting, and wholesale sourcing for boutiques and brands.',
+    path: '/blog'
   },
   journal: {
     title: 'Textile Sourcing Journal & Artisan Insights | Ramam Textiles',
-    description: 'Practical guides on sourcing pure Indian cotton, verifying authentic woodblock prints, caring for natural dyes, and private label wholesale ordering.'
+    description: 'Practical guides on sourcing pure Indian cotton, verifying authentic woodblock prints, caring for natural dyes, and private label wholesale ordering.',
+    path: '/blog'
   },
   contact: {
     title: 'Contact Jaipur Manufacturer — WhatsApp & Wholesale Desk | Ramam Textiles',
-    description: 'Contact Ramam Textiles in Jaipur, Rajasthan for wholesale quilted bags, pouches, and home textiles. Reach us on WhatsApp +91 70143 05557 or ramamtextiles@gmail.com.'
+    description: 'Contact Ramam Textiles in Jaipur, Rajasthan for wholesale quilted bags, pouches, and home textiles. Reach us on WhatsApp +91 70143 05557 or ramamtextiles@gmail.com.',
+    path: '/contact'
   },
   trackOrder: {
     title: 'Track Wholesale Consignment & Dispatch | Ramam Textiles',
-    description: 'Production and courier dispatch tracking for wholesale quilted bags, pouches, and home textiles shipped from Jaipur.'
+    description: 'Production and courier dispatch tracking for wholesale quilted bags, pouches, and home textiles shipped from Jaipur.',
+    path: '/track'
   },
   faq: {
     title: 'Wholesale FAQ & Buyer Guide — MOQ, Catalogue & Export | Ramam Textiles',
-    description: 'Answers on product-wise catalogue MOQ, custom designs, private label tags, payment terms, and worldwide shipping from our Jaipur workshop.'
+    description: 'Answers on product-wise catalogue MOQ, custom designs, private label tags, payment terms, and worldwide shipping from our Jaipur workshop.',
+    path: '/faq'
   },
   legal: {
     title: 'Customer Protection, Shipping Terms & Policies | Ramam Textiles',
-    description: 'Guidelines on international shipping, wholesale order policies, quality checks, and customer privacy at Ramam Textiles Jaipur.'
+    description: 'Guidelines on international shipping, wholesale order policies, quality checks, and customer privacy at Ramam Textiles Jaipur.',
+    path: '/privacy-policy'
   },
   admin: {
     title: 'Atelier Staff Console & Admin Portal | Ramam Textiles',
-    description: 'Authorized staff portal for catalog administration, editorial publishing, and order inquiry management at Ramam Textiles.'
+    description: 'Authorized staff portal for catalog administration, editorial publishing, and order inquiry management at Ramam Textiles.',
+    path: '/admin'
   },
   // Master SEO Clusters
   clusterBlockPrintFabrics: {
     title: 'Wholesale Hand Block Print Fabrics — Hand Block Print | Ramam Textiles',
-    description: 'Wholesale hand block print cotton fabrics direct from our Jaipur manufacturer workshop for boutiques, resellers, and brands with private label and custom block printing.'
+    description: 'Wholesale hand block print cotton fabrics direct from our Jaipur manufacturer workshop for boutiques, resellers, and brands with private label and custom block printing.',
+    path: '/collections/block-print-fabrics'
   },
   clusterApparelEthnicWear: {
     title: 'Wholesale Handcrafted Cotton Layers & Artisanal Styles — Hand Block Print | Ramam Textiles',
-    description: 'Wholesale hand block print cotton pouches, quilted accessories, and artisanal layers direct from Jaipur manufacturer for boutiques and resellers with private label options.'
+    description: 'Wholesale hand block print cotton pouches, quilted accessories, and artisanal layers direct from Jaipur manufacturer for boutiques and resellers with private label options.',
+    path: '/collections/apparel-ethnic-wear'
   },
   clusterCanvasToteBags: {
     title: 'Wholesale Quilted Tote & Sling Bags — Hand Block Print | Ramam Textiles',
-    description: 'Wholesale hand block print quilted tote bags, sling bags, and cotton carryalls from our Jaipur manufacturer for boutiques, resellers, and private label brands.'
+    description: 'Wholesale hand block print quilted tote bags, sling bags, and cotton carryalls from our Jaipur manufacturer for boutiques, resellers, and private label brands.',
+    path: '/collections/canvas-tote-bags'
   },
   clusterWholesaleBulkFabrics: {
     title: 'Wholesale Bulk Hand Block Print Textiles — Hand Block Print | Ramam Textiles',
-    description: 'Wholesale hand block print quilted bags, pouches, and home textiles direct from Jaipur manufacturer for boutiques, resellers, and bulk private label sourcing.'
+    description: 'Wholesale hand block print quilted bags, pouches, and home textiles direct from Jaipur manufacturer for boutiques, resellers, and bulk private label sourcing.',
+    path: '/collections/wholesale-bulk-fabrics'
   },
   clusterHomeLivingDecor: {
     title: 'Wholesale Block Print Home Textiles — Hand Block Print | Ramam Textiles',
-    description: 'Wholesale hand block print home textiles including cushion covers, table runners, placemats, and napkins from our Jaipur manufacturer for boutiques, resellers, and private label stores.'
+    description: 'Wholesale hand block print home textiles including cushion covers, table runners, placemats, and napkins from our Jaipur manufacturer for boutiques, resellers, and private label stores.',
+    path: '/collections/home-living-decor'
   },
   clusterCraftDiySupplies: {
     title: 'Wholesale Carved Wooden Printing Blocks & Craft Kits — Hand Block Print | Ramam Textiles',
-    description: 'Wholesale hand-carved wooden printing blocks and craft kits direct from our Jaipur manufacturer for boutiques, studios, resellers, and private label workshops.'
+    description: 'Wholesale hand-carved wooden printing blocks and craft kits direct from our Jaipur manufacturer for boutiques, studios, resellers, and private label workshops.',
+    path: '/collections/craft-diy-supplies'
   }
 };
 
@@ -144,25 +166,47 @@ export function getCanonicalUrl(rawPath: string = ''): string {
     }
   }
 
-  // Strip query strings and hash anchors
-  pathOnly = pathOnly.split('?')[0].split('#')[0];
+  // Strip repository base if present, query strings, hash anchors, and static file extensions
+  pathOnly = pathOnly.split('?')[0].split('#')[0].toLowerCase();
+  if (pathOnly.startsWith('/ramam-textiles')) {
+    pathOnly = pathOnly.slice('/ramam-textiles'.length) || '/';
+  }
+  pathOnly = pathOnly.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
 
   // Ensure leading slash
   if (!pathOnly.startsWith('/')) {
     pathOnly = '/' + pathOnly;
   }
 
+  // Remove trailing slash for non-root paths before alias matching
+  if (pathOnly.length > 1 && pathOnly.endsWith('/')) {
+    pathOnly = pathOnly.slice(0, -1);
+  }
+
   // Consolidate aliases to primary canonical paths
   if (pathOnly.startsWith('/blogs/')) {
     pathOnly = pathOnly.replace('/blogs/', '/blog/');
-  } else if (pathOnly === '/blogs') {
+  } else if (pathOnly === '/blogs' || pathOnly === '/journal') {
     pathOnly = '/blog';
   } else if (pathOnly.startsWith('/journal/')) {
     pathOnly = pathOnly.replace('/journal/', '/blog/');
-  } else if (pathOnly === '/journal') {
-    pathOnly = '/blog';
   } else if (pathOnly.startsWith('/bulk-order')) {
     pathOnly = pathOnly.replace('/bulk-order', '/bulk-enquiry');
+  } else if (
+    pathOnly === '/shipping' ||
+    pathOnly === '/delivery' ||
+    pathOnly === '/returns' ||
+    pathOnly === '/refunds'
+  ) {
+    pathOnly = '/shipping-returns';
+  } else if (pathOnly === '/privacy') {
+    pathOnly = '/privacy-policy';
+  } else if (pathOnly === '/terms') {
+    pathOnly = '/terms-conditions';
+  } else if (pathOnly === '/track-order') {
+    pathOnly = '/track';
+  } else if (pathOnly === '/staff') {
+    pathOnly = '/admin';
   }
 
   // Check root
@@ -170,12 +214,7 @@ export function getCanonicalUrl(rawPath: string = ''): string {
     return `${BASE_URL}/`;
   }
 
-  // Remove trailing slash for subpaths
-  if (pathOnly.endsWith('/')) {
-    pathOnly = pathOnly.slice(0, -1);
-  }
-
-  return `${BASE_URL}${pathOnly.toLowerCase()}`;
+  return `${BASE_URL}${pathOnly}`;
 }
 
 /**
@@ -239,13 +278,21 @@ export function updateCanonicalTag(path?: string, customCanonical?: string): str
 export function setPageSEO({ title, description, path = '', image = '/logo.png' }: SEOProps): void {
   if (typeof document === 'undefined') return;
 
-  const cleanPath = path ? (path.startsWith('/') ? path : '/' + path) : '/';
-  
+  const fallbackPath = typeof window !== 'undefined' ? window.location.pathname : '/';
+  const rawPath = path || fallbackPath;
+  const cleanPath = rawPath.startsWith('/') ? rawPath : '/' + rawPath;
+  const effectiveCanonicalFromPath = getCanonicalUrl(cleanPath);
+  const isPrivateRoute =
+    effectiveCanonicalFromPath.endsWith('/admin') ||
+    effectiveCanonicalFromPath.endsWith('/track');
+
   // Check if a published manual SEO override exists for this route
   let effectiveTitle = title;
   let effectiveDesc = description;
-  let effectiveCanonical = getCanonicalUrl(cleanPath);
-  let effectiveRobots = 'index, follow';
+  let effectiveCanonical = effectiveCanonicalFromPath;
+  let effectiveRobots = isPrivateRoute
+    ? 'noindex, nofollow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   let effectiveOgTitle = title;
   let effectiveOgDesc = description;
   let effectiveOgImage = image;

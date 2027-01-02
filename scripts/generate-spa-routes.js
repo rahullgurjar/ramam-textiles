@@ -121,16 +121,14 @@ const CORE_PAGE_SEO = {
     description: 'Archive index of Ramam Textiles Jaipur technical guides on hand block printing, Bagru Dabu indigo dyeing, quilted bags, and wholesale sourcing.',
     h1: 'Jaipur Artisan Textile Blog & Technical Sourcing Guides',
     snippet: 'Archive of Jaipur hand block printing guides and sourcing chronicles.',
-    canonicalRoute: '/blog',
-    robots: 'noindex, follow'
+    canonicalRoute: '/blog'
   },
   '/journal': {
     title: 'Artisan Textile Sourcing Journal | Ramam Textiles',
     description: 'Practical guides and deep dives on sourcing pure Indian cotton, discerning authentic woodblock prints, caring for botanical dyes, and private label wholesale ordering.',
     h1: 'Artisan Textile Insights & Global Sourcing Guides',
     snippet: 'Technical articles on pure Indian cotton, natural indigo vat chemistry, and wholesale textile sourcing from Jaipur.',
-    canonicalRoute: '/blog',
-    robots: 'noindex, follow'
+    canonicalRoute: '/blog'
   },
   '/about': {
     title: 'About Ramam Textiles | Hand Block Print Manufacturer in Jaipur',
@@ -338,8 +336,7 @@ JOURNAL_ARTICLES.forEach((art) => {
     image: imgUrl,
     schemaType: 'BlogPosting',
     articleData: art,
-    canonicalRoute: `/blog/${art.slug}`,
-    robots: 'noindex, follow'
+    canonicalRoute: `/blog/${art.slug}`
   });
 
   allRoutes.push({
@@ -351,8 +348,7 @@ JOURNAL_ARTICLES.forEach((art) => {
     image: imgUrl,
     schemaType: 'BlogPosting',
     articleData: art,
-    canonicalRoute: `/blog/${art.slug}`,
-    robots: 'noindex, follow'
+    canonicalRoute: `/blog/${art.slug}`
   });
 });
 
@@ -769,7 +765,7 @@ allRoutes.forEach((entry) => {
     bodyContent = `
       <section style="margin:24px 0;padding:22px;background:#FFFFFF;border:1px solid #E8DFD8;border-radius:10px;">
         <h2 style="font-family:Georgia,serif;font-size:20px;color:#241A16;margin-bottom:12px;font-weight:600;">Direct Jaipur Manufacturer Contact</h2>
-        <p style="font-size:15px;color:#554D47;margin:6px 0;"><strong>WhatsApp:</strong> <a href="https://wa.me/917014305557" style="color:#059669;font-weight:bold;text-decoration:none;">+91 70143 05557</a></p>
+        <p style="font-size:15px;color:#554D47;margin:6px 0;"><strong>WhatsApp:</strong> <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#059669;color:#FFFFFF;padding:8px 18px;border-radius:9999px;font-weight:bold;text-decoration:none;font-size:13px;">WhatsApp</a></p>
         <p style="font-size:15px;color:#554D47;margin:6px 0;"><strong>Email:</strong> <a href="mailto:ramamtextiles@gmail.com" style="color:#9B332C;text-decoration:none;">ramamtextiles@gmail.com</a></p>
         <p style="font-size:15px;color:#554D47;margin:6px 0;"><strong>Hours:</strong> Mon-Sat 9 AM-7 PM</p>
         <p style="font-size:15px;color:#554D47;margin:6px 0 16px 0;"><strong>Location:</strong> Jaipur, Rajasthan</p>
@@ -851,7 +847,7 @@ allRoutes.forEach((entry) => {
         <p style="margin:0;">&copy; ${new Date().getFullYear()} Ramam Textiles, Jaipur, Rajasthan, India. All rights reserved.</p>
         <p style="margin-top:6px;font-size:12px;color:#A0968E;">Authentic Jaipur hand block print quilted bags, pouches &amp; home textiles.<br />Direct wholesale manufacturer sourcing, private label options &amp; export to all countries.</p>
       </footer>
-      <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" aria-label="Get Catalogue on WhatsApp" style="position:fixed;bottom:20px;right:20px;z-index:9999;background:#059669;color:#FFFFFF;padding:12px 18px;border-radius:9999px;font-weight:700;font-size:13px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,0.2);">WhatsApp Catalogue</a>
+      <a href="https://wa.me/917014305557" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" style="position:fixed;bottom:20px;right:20px;z-index:9999;background:#059669;color:#FFFFFF;padding:12px 18px;border-radius:9999px;font-weight:700;font-size:13px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,0.2);">WhatsApp</a>
     </div>
   `;
 
