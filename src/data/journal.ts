@@ -2,6 +2,99 @@ import { JournalArticle } from '../types';
 
 export const JOURNAL_ARTICLES: JournalArticle[] = [
   {
+    id: "custom-woven-neck-labels-care-tags-export-compliance",
+    slug: "custom-woven-neck-labels-care-tags-export-compliance",
+    title: "Woven Labels, Care Tags & Origin Marking Rules for USA, UK & EU Imports",
+    category: "Logistics & Trade",
+    readTime: "8 min read",
+    publishedDate: "January 2, 2027",
+    excerpt: "Prevent customs holds on imported Indian cotton jackets and bags: mandatory RN/fiber content labels, country of origin, and woven tag stitching.",
+    coverImage: "/products/catalog/jacket-full-sleeve/v03.jpg",
+    author: {
+      name: "Export Documentation & Branding Desk",
+      role: "Compliance Specialist at Ramam Textiles",
+      bio: "Ensuring smooth private-label garment labeling, customs entry compliance, and polished unboxing finishes globally."
+    },
+    contentSections: [
+      {
+            heading: "Why Beautiful Unlabeled Apparel Gets Held at Destination Customs",
+            subheading: "Legal Textile Labeling Laws in US, UK & European Ports",
+            body: "First-time fashion founders often forget that customs inspectors care deeply about small sewn interior tags.\n\nEntering US FTC, UK, or EU jurisdictions without clear fiber composition and origin stamps risks costly re-labeling fines at port."
+      },
+      {
+            heading: "1. Four Mandatory Elements Every Export Label Needs",
+            subheading: "Protecting Smooth Border Clearance & Retail Trust",
+            body: "Building compliant woven tags directly into pre-production tech packs costs pennies per garment while protecting delivery timelines.",
+            bullets: [
+                  "Permanent \"Made in India\" country-of-origin marker visibly stitched inside",
+                  "Exact 100% Cotton shell + batting fiber disclosure on wash-care satin loops",
+                  "Care iconography (gentle cold wash, shade dry, low iron) for consumer longevity",
+                  "Your brand wordmark or US FTC RN / importer identifier cleanly woven in damask"
+            ]
+      },
+      {
+            heading: "2. Woven Damask Labels vs Printed Cotton Twill Tags",
+            subheading: "Matching Tag Aesthetics to Heritage Hand-Block Collections",
+            body: "High-density damask woven tags suit tailored reversible jackets cleanly with crisp edge folding.\n\nScreen-printed herringbone cotton twill labels lend an organic, artisanal touch inside pouches and totes."
+      },
+      {
+            quote: "Sewing compliant \"Made in India — 100% Cotton\" wash loops cleanly during Jaipur assembly saves weeks of warehouse rework once air freight lands.",
+            body: "Send your vector logo alongside your RFQ so we prepare private-label trim proofs immediately."
+      }
+],
+    tags: ["Private Label Tags","Apparel Import Compliance","Woven Brand Labels India","Custom Garment Export"],
+    table: {
+      caption: "Global Textile Labeling Requirements by Market",
+      headers: [
+            "Region",
+            "Mandatory Origin Mark",
+            "Key Required Tag Info"
+      ],
+      rows: [
+            [
+                  "United States (FTC/CBP)",
+                  "\"Made in India\" prominently placed",
+                  "Fiber %, Registered Name or RN#, Care guide"
+            ],
+            [
+                  "United Kingdom",
+                  "Country of origin if misleading otherwise",
+                  "EU/UK textile fiber names + clear washing symbols"
+            ],
+            [
+                  "European Union",
+                  "Recommended + strict safety/REACH",
+                  "Accurate standardized fiber composition in local language"
+            ],
+            [
+                  "Australia & Canada",
+                  "Accurate origin declaration",
+                  "Fiber %, importer/dealer ID, Bilingual (FR/EN for CA)"
+            ]
+      ]
+},
+    faqs: [
+      {
+            question: "Does Ramam Textiles handle custom woven neck labels and care tags in-house?",
+            answer: "Yes. We coordinate high-density woven main labels, printed cotton care loops, and cardstock swing tags directly in Jaipur from low batch minimums."
+      },
+      {
+            question: "Do quilted cotton bags and accessories also need origin labels?",
+            answer: "Yes. US CBP and international customs require bags (HS 4202) to carry a conspicuous permanent country-of-origin label sewn inside the lining."
+      },
+      {
+            question: "What artwork format should we supply for woven tags?",
+            answer: "Crisp vector AI, EPS, SVG, or high-resolution PDF files with Pantone color notes produce the sharpest jacquard loom weave."
+      }
+],
+    leadCta: {
+      title: "Prepare Retail-Ready Private Label Production in Jaipur",
+      description: "Get complete private-label jacket and bag manufacturing with compliant custom woven labels and swing tags.",
+      primaryBtnText: "Discuss Private Label Specs →",
+      primaryBtnLink: "/contact"
+}
+  },
+  {
     id: "private-label-quilted-dyson-airwrap-storage-case-supplier",
     slug: "private-label-quilted-dyson-airwrap-storage-case-supplier",
     title: "Sourcing Private-Label Quilted Hair Styler & Dyson Cases Direct From Jaipur",
